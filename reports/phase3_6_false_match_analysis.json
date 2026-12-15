@@ -1,0 +1,384 @@
+{
+  "beforeCount": 20,
+  "afterCount": 14,
+  "remaining": [
+    {
+      "id": "Q015",
+      "category": "friend_betrayal",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "My college roommate secretly shared my personal struggles to mock me in our group.",
+      "responseType": "GUIDANCE",
+      "situationType": "personal_discipline",
+      "topIncidentId": "INC_035",
+      "shlokaRef": "3.37.2",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_035 (Maricha warns Ravana that rulers who reject honest, unpalata)"
+      ]
+    },
+    {
+      "id": "Q020",
+      "category": "friend_betrayal",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "My business co-founder secretly diverted our client accounts to his private firm.",
+      "responseType": "GUIDANCE",
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_006",
+      "shlokaRef": "4.66.7",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_006 (Hanuman sits isolated by internal self-doubt until Jambavan )"
+      ]
+    },
+    {
+      "id": "Q021",
+      "category": "friend_betrayal",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Snehithulu nannu chinna choopu chusthunnaru, vallatho ela undali?",
+      "responseType": "GUIDANCE",
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_035",
+      "shlokaRef": "3.37.2",
+      "relevanceTier": "STRONG_THEMATIC_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_035 (Maricha warns Ravana that rulers who reject honest, unpalata)"
+      ]
+    },
+    {
+      "id": "Q045",
+      "category": "lack_of_confidence",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Pedda baadhyata icharu kani nenu cheyagalana ani sandeham ga undi.",
+      "responseType": "GUIDANCE",
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "relevanceTier": "STRONG_THEMATIC_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_011 (Meeting Bharata at Chitrakuta, Rama's immediate questions fo)"
+      ]
+    },
+    {
+      "id": "Q049",
+      "category": "lack_of_confidence",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Kotha responsibility teesukovalante dhairyam saripovatledhu.",
+      "responseType": "GUIDANCE",
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "relevanceTier": "STRONG_THEMATIC_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_011 (Meeting Bharata at Chitrakuta, Rama's immediate questions fo)"
+      ]
+    },
+    {
+      "id": "Q051",
+      "category": "insults_humiliation",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "Relatives keep taunting me at family gatherings because I earn less than my cousins.",
+      "responseType": "GUIDANCE",
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_016 (Sita gently persuades Rama that her duty and deepest wish li)"
+      ]
+    },
+    {
+      "id": "Q059",
+      "category": "relationship_misunderstanding",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Naa partner tho chinna apardham valla roju godavalu jaruguthunnayi.",
+      "responseType": "GUIDANCE",
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_016 (Sita gently persuades Rama that her duty and deepest wish li)"
+      ]
+    },
+    {
+      "id": "Q062",
+      "category": "relationship_misunderstanding",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "My partner apologized sincerely for a mistake, but I cannot let go of my hurt.",
+      "responseType": "GUIDANCE",
+      "situationType": "guilt_remorse",
+      "topIncidentId": "INC_022",
+      "shlokaRef": "4.5.17",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_022 (Introduced by Hanuman on Mount Rishyamuka, Rama and Sugriva )"
+      ]
+    },
+    {
+      "id": "Q064",
+      "category": "decision_confusion",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "I am torn between staying in a secure government job or joining an ethical startup.",
+      "responseType": "GUIDANCE",
+      "situationType": "general_life_confusion",
+      "topIncidentId": "EVT_BALA_042",
+      "shlokaRef": "1.42.13",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: EVT_BALA_042 (King Bhagiratha undertakes an almost impossible generational)"
+      ]
+    },
+    {
+      "id": "Q066",
+      "category": "decision_confusion",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Rendu kashtamaina margalalo edi enchukovalo teliyaka sandeham lo unnanu.",
+      "responseType": "GUIDANCE",
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_006",
+      "shlokaRef": "4.66.7",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_006 (Hanuman sits isolated by internal self-doubt until Jambavan )"
+      ]
+    },
+    {
+      "id": "Q075",
+      "category": "jealousy_comparison",
+      "language": "mixed",
+      "detectedLanguage": "mixed",
+      "question": "Social media lo friends success chusthe నాకు inferiority complex and jealousy vasthondi.",
+      "responseType": "GUIDANCE",
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_026",
+      "shlokaRef": "7.49.1",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_026 (Finding Sita weeping on the banks of Tamasa after her tragic)"
+      ]
+    },
+    {
+      "id": "Q076",
+      "category": "jealousy_comparison",
+      "language": "english",
+      "detectedLanguage": "mixed",
+      "question": "I compare my modest salary to my classmates' packages and feel worthless.",
+      "responseType": "GUIDANCE",
+      "situationType": "financial_debt",
+      "topIncidentId": "INC_049",
+      "shlokaRef": "5.13.52",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_049 (In Sundara Kanda, Sarga 13 (5.13.52): Hanuman's Unmatched Pe)"
+      ]
+    },
+    {
+      "id": "Q078",
+      "category": "workplace_pressure",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "Sixty-hour work weeks and constant urgent escalations have burned me out completely.",
+      "responseType": "GUIDANCE",
+      "situationType": "burnout_exhaustion",
+      "topIncidentId": "EVT_BALA_042",
+      "shlokaRef": "1.42.13",
+      "relevanceTier": "PARTIAL_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: EVT_BALA_042 (King Bhagiratha undertakes an almost impossible generational)"
+      ]
+    },
+    {
+      "id": "Q093",
+      "category": "fear_of_future",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "I cannot sleep because I keep imagining every worst-case scenario for my family.",
+      "responseType": "GUIDANCE",
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "relevanceTier": "STRONG_THEMATIC_MATCH",
+      "classification": "FALSE_MATCH",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": true,
+        "shlokaExistsOk": true,
+        "shlokaAlignOk": false,
+        "translationOk": true,
+        "lessonOk": true,
+        "langOk": true,
+        "iastOk": true
+      },
+      "notes": [
+        "Weak/unrelated thematic match: INC_016 (Sita gently persuades Rama that her duty and deepest wish li)"
+      ]
+    }
+  ]
+}

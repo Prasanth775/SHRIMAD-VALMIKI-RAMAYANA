@@ -1,0 +1,625 @@
+{
+  "generatedAt": "2026-12-09T10:22:21.812Z",
+  "phase": "Phase 5",
+  "language": "bn",
+  "totalSourceShlokas": 22742,
+  "totalUniqueCoordinates": 22681,
+  "missingCoordinates": 0,
+  "duplicateOccurrencesPreserved": 61,
+  "approvedTranslations": 56,
+  "explanatoryMeaningsCount": 12,
+  "summariesCount": 2,
+  "unverifiedPendingReview": 7,
+  "unavailableTranslations": 22604,
+  "counts": {
+    "approvedDirectTranslations": 56,
+    "explanatoryMeanings": 12,
+    "summaries": 2,
+    "unverifiedPendingReview": 7,
+    "translationUnavailable": 22604
+  },
+  "directCoveragePercent": 0.2469,
+  "explanatoryCoveragePercent": 0.0617,
+  "missingProvenanceCount": 0,
+  "perKandaCoverage": [
+    {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "totalUniqueCoordinates": 2173,
+      "approvedDirectTranslations": 9,
+      "explanatoryMeanings": 1,
+      "summaries": 0,
+      "unverifiedPendingReview": 1,
+      "translationUnavailable": 2162
+    },
+    {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "totalUniqueCoordinates": 4307,
+      "approvedDirectTranslations": 15,
+      "explanatoryMeanings": 0,
+      "summaries": 1,
+      "unverifiedPendingReview": 4,
+      "translationUnavailable": 4287
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "totalUniqueCoordinates": 2421,
+      "approvedDirectTranslations": 10,
+      "explanatoryMeanings": 0,
+      "summaries": 0,
+      "unverifiedPendingReview": 0,
+      "translationUnavailable": 2411
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "totalUniqueCoordinates": 2334,
+      "approvedDirectTranslations": 8,
+      "explanatoryMeanings": 4,
+      "summaries": 0,
+      "unverifiedPendingReview": 1,
+      "translationUnavailable": 2321
+    },
+    {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "totalUniqueCoordinates": 2810,
+      "approvedDirectTranslations": 7,
+      "explanatoryMeanings": 2,
+      "summaries": 0,
+      "unverifiedPendingReview": 1,
+      "translationUnavailable": 2800
+    },
+    {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "totalUniqueCoordinates": 5173,
+      "approvedDirectTranslations": 6,
+      "explanatoryMeanings": 1,
+      "summaries": 0,
+      "unverifiedPendingReview": 0,
+      "translationUnavailable": 5166
+    },
+    {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "totalUniqueCoordinates": 3463,
+      "approvedDirectTranslations": 1,
+      "explanatoryMeanings": 4,
+      "summaries": 1,
+      "unverifiedPendingReview": 0,
+      "translationUnavailable": 3457
+    }
+  ],
+  "auditedEntries": [
+    {
+      "coordinate": "1.1.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_001"
+    },
+    {
+      "coordinate": "1.2.15",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_002"
+    },
+    {
+      "coordinate": "1.22.12",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_010"
+    },
+    {
+      "coordinate": "1.22.13",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_022",
+      "reason": "Adds external context ('Protected by these mantras') from 1.22.12."
+    },
+    {
+      "coordinate": "1.26.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_007"
+    },
+    {
+      "coordinate": "1.26.5",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_057"
+    },
+    {
+      "coordinate": "1.26.25",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_009"
+    },
+    {
+      "coordinate": "1.42.13",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_042"
+    },
+    {
+      "coordinate": "1.49.17",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_049"
+    },
+    {
+      "coordinate": "1.76.6",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_076",
+      "reason": "Misattributes speaker ('Rama said:') when Parashurama is addressing Rama."
+    },
+    {
+      "coordinate": "1.76.7",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_041"
+    },
+    {
+      "coordinate": "2.7.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_039"
+    },
+    {
+      "coordinate": "2.19.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_012"
+    },
+    {
+      "coordinate": "2.19.22",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_019"
+    },
+    {
+      "coordinate": "2.22.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_AYODHYA_022"
+    },
+    {
+      "coordinate": "2.22.2",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_013"
+    },
+    {
+      "coordinate": "2.22.3",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_042"
+    },
+    {
+      "coordinate": "2.22.5",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_037"
+    },
+    {
+      "coordinate": "2.27.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_016"
+    },
+    {
+      "coordinate": "2.31.2",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_018",
+      "reason": "Translates a later verse in Sarga 31 (Lakshmana's vow to walk ahead), not 2.31.2."
+    },
+    {
+      "coordinate": "2.63.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_043"
+    },
+    {
+      "coordinate": "2.73.28",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_015"
+    },
+    {
+      "coordinate": "2.100.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_055"
+    },
+    {
+      "coordinate": "2.100.15",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_011"
+    },
+    {
+      "coordinate": "2.100.23",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_029"
+    },
+    {
+      "coordinate": "2.100.24",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_033",
+      "reason": "Translates 2.100.25 (one wise minister) instead of 2.100.24 (thousands of fools give no help)."
+    },
+    {
+      "coordinate": "2.100.48",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_031",
+      "reason": "General dharma paraphrase instead of 2.100.48 (agriculture and cattle-rearing livelihood)."
+    },
+    {
+      "coordinate": "2.100.58",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_036",
+      "reason": "Translates dharma/artha/kama balance instead of 2.100.58 (not releasing a caught thief for bribery)."
+    },
+    {
+      "coordinate": "2.109.13",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_053"
+    },
+    {
+      "coordinate": "2.112.21",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_020"
+    },
+    {
+      "coordinate": "2.112.26",
+      "classification": "summary",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_054",
+      "reason": "Replaces 'spoke thus to Bharata' with a summary of Rama's subsequent commitment to return."
+    },
+    {
+      "coordinate": "3.10.3",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_ARANYA_010"
+    },
+    {
+      "coordinate": "3.15.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_047"
+    },
+    {
+      "coordinate": "3.37.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_038"
+    },
+    {
+      "coordinate": "3.37.2",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_035"
+    },
+    {
+      "coordinate": "3.43.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_028"
+    },
+    {
+      "coordinate": "3.46.32",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_024"
+    },
+    {
+      "coordinate": "3.46.34",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_023"
+    },
+    {
+      "coordinate": "3.50.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_005"
+    },
+    {
+      "coordinate": "3.50.21",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_ARANYA_051"
+    },
+    {
+      "coordinate": "3.74.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_061"
+    },
+    {
+      "coordinate": "4.1.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_040"
+    },
+    {
+      "coordinate": "4.1.121",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_KISHKINDHA_001",
+      "reason": "Expands phrasing ('purposeful enthusiasm', 'energetic and determined person') beyond literal Sanskrit."
+    },
+    {
+      "coordinate": "4.5.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_059"
+    },
+    {
+      "coordinate": "4.5.17",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_022"
+    },
+    {
+      "coordinate": "4.5.18",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_025",
+      "reason": "Adds explanatory parenthetical '(for a seat)' and rearranges clauses."
+    },
+    {
+      "coordinate": "4.14.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_014"
+    },
+    {
+      "coordinate": "4.18.1",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_030",
+      "reason": "Shifts adjectives modifying Vali's speech onto Rama's reply as an explanatory bridge."
+    },
+    {
+      "coordinate": "4.18.18",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_056"
+    },
+    {
+      "coordinate": "4.30.1",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_027",
+      "reason": "Describes autumn sky/moon instead of 4.30.1 (Rama staying through the rainy season)."
+    },
+    {
+      "coordinate": "4.34.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_065"
+    },
+    {
+      "coordinate": "4.56.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_045"
+    },
+    {
+      "coordinate": "4.66.1",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_068",
+      "reason": "Adds explanatory clause ', awakening him to his latent power' not present in 4.66.1."
+    },
+    {
+      "coordinate": "4.66.7",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_001"
+    },
+    {
+      "coordinate": "5.1.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_075"
+    },
+    {
+      "coordinate": "5.11.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_044"
+    },
+    {
+      "coordinate": "5.11.41",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_SUNDARA_011"
+    },
+    {
+      "coordinate": "5.13.1",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_070",
+      "reason": "Adds explanatory suffix '— continuing his search without pause'."
+    },
+    {
+      "coordinate": "5.13.18",
+      "classification": "unverified",
+      "status": "pending_review",
+      "sourceReference": "authoring_shloka_meaning:INC_003",
+      "reason": "Omits first half of 5.13.18 and appends second half of 5.13.19."
+    },
+    {
+      "coordinate": "5.13.52",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_002",
+      "reason": "Omits first half-verse ('With his mind overcome by thought and grief, the monkey reflected')."
+    },
+    {
+      "coordinate": "5.13.58",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_004"
+    },
+    {
+      "coordinate": "5.21.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_052"
+    },
+    {
+      "coordinate": "5.52.13",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:EVT_SUNDARA_052"
+    },
+    {
+      "coordinate": "5.55.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_072"
+    },
+    {
+      "coordinate": "6.17.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_067"
+    },
+    {
+      "coordinate": "6.18.3",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_021"
+    },
+    {
+      "coordinate": "6.22.45",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_032"
+    },
+    {
+      "coordinate": "6.74.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_051"
+    },
+    {
+      "coordinate": "6.74.32",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_YUDDHA_074",
+      "reason": "Adds 'Mount Drona', 'celestial, life-saving' and omits 'illuminating the ten directions'."
+    },
+    {
+      "coordinate": "6.107.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_008"
+    },
+    {
+      "coordinate": "6.112.26",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_058"
+    },
+    {
+      "coordinate": "7.16.26",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_UTTARA_016",
+      "reason": "Adds context ('from Ravana's violent lifting') not in 7.16.26."
+    },
+    {
+      "coordinate": "7.49.1",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_026",
+      "reason": "Adds location ('by the Tamasa river') not present in 7.49.1."
+    },
+    {
+      "coordinate": "7.49.10",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_UTTARA_049",
+      "reason": "Omits 'hladayann iva tejasa' and adds 'fatherly'."
+    },
+    {
+      "coordinate": "7.53.1",
+      "classification": "direct_translation",
+      "status": "approved",
+      "sourceReference": "authoring_shloka_meaning:INC_060"
+    },
+    {
+      "coordinate": "7.68.1",
+      "classification": "explanatory_meaning",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:INC_034",
+      "reason": "Replaces 'shighram' (swiftly) with 'peacefully'."
+    },
+    {
+      "coordinate": "7.111.11",
+      "classification": "summary",
+      "status": "explanatory_only",
+      "sourceReference": "authoring_shloka_meaning:EVT_UTTARA_111",
+      "reason": "Paraphrases 'even a single sarga' as 'the Ramayana' and 'ten thousand Vajapeyas' as 'thousands'."
+    }
+  ],
+  "unverifiedEntries": [
+    {
+      "coordinate": "1.76.6",
+      "sourceReference": "authoring_shloka_meaning:EVT_BALA_076",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Misattributes speaker ('Rama said:') when Parashurama is addressing Rama."
+    },
+    {
+      "coordinate": "2.31.2",
+      "sourceReference": "authoring_shloka_meaning:INC_018",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Translates a later verse in Sarga 31 (Lakshmana's vow to walk ahead), not 2.31.2."
+    },
+    {
+      "coordinate": "2.100.24",
+      "sourceReference": "authoring_shloka_meaning:INC_033",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Translates 2.100.25 (one wise minister) instead of 2.100.24 (thousands of fools give no help)."
+    },
+    {
+      "coordinate": "2.100.48",
+      "sourceReference": "authoring_shloka_meaning:INC_031",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "General dharma paraphrase instead of 2.100.48 (agriculture and cattle-rearing livelihood)."
+    },
+    {
+      "coordinate": "2.100.58",
+      "sourceReference": "authoring_shloka_meaning:INC_036",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Translates dharma/artha/kama balance instead of 2.100.58 (not releasing a caught thief for bribery)."
+    },
+    {
+      "coordinate": "4.30.1",
+      "sourceReference": "authoring_shloka_meaning:INC_027",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Describes autumn sky/moon instead of 4.30.1 (Rama staying through the rainy season)."
+    },
+    {
+      "coordinate": "5.13.18",
+      "sourceReference": "authoring_shloka_meaning:INC_003",
+      "sourceFile": "data/translations/bn_authoring.json",
+      "reason": "Omits first half of 5.13.18 and appends second half of 5.13.19."
+    }
+  ]
+}

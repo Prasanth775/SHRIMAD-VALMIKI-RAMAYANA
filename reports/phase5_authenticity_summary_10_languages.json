@@ -1,0 +1,120 @@
+{
+  "generatedAt": "2026-12-09T10:22:19.301Z",
+  "phase": "Phase 5 - Translation Authenticity, Quality and Source Verification",
+  "totalLanguages": 10,
+  "totalSourceShlokas": 22742,
+  "totalUniqueCoordinates": 22681,
+  "totalDuplicateOccurrencesPerLanguage": 61,
+  "languages": {
+    "en": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 14,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22602,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0705,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "te": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 14,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22602,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0705,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "hi": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "ta": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "kn": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "bn": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "mr": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "gu": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "ml": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    },
+    "pa": {
+      "approvedDirectTranslations": 56,
+      "explanatoryMeanings": 12,
+      "summaries": 2,
+      "unverifiedPendingReview": 7,
+      "translationUnavailable": 22604,
+      "directCoveragePercent": 0.2469,
+      "explanatoryCoveragePercent": 0.0617,
+      "missingProvenanceCount": 0,
+      "duplicateOccurrencesPreserved": 61
+    }
+  }
+}

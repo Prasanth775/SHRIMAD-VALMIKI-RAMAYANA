@@ -1,0 +1,427 @@
+{
+  "total": 60,
+  "passed": 60,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "OOD311_01",
+      "question": "How do I fix a React useMemo dependency warning?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_02",
+      "question": "Why does Next.js Server Component throw a hydration error?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_03",
+      "question": "How do I configure TypeScript strictNullChecks in tsconfig?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_04",
+      "question": "Why is my Node.js Express server leaking memory?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_05",
+      "question": "How do I write a Python pandas groupby aggregation?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_06",
+      "question": "How do I fix a Docker Compose network timeout?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_07",
+      "question": "How do I create a Kubernetes HorizontalPodAutoscaler?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_08",
+      "question": "Why is my PostgreSQL query not using the composite index?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_09",
+      "question": "How do I write a Git rebase interactive script?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_10",
+      "question": "How do I configure Redis eviction policy allkeys-lru?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_11",
+      "question": "What is the best recipe for Masala Dosa batter?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_12",
+      "question": "How long should I pressure cook mutton biryani?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_13",
+      "question": "How do I make crispy pesarattu at home?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_14",
+      "question": "Who won the 2023 ICC Cricket World Cup?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_15",
+      "question": "Who holds the record for most goals in UEFA Champions League?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_16",
+      "question": "Should I invest in sovereign gold bonds or Nifty 50 ETF?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_17",
+      "question": "How do I calculate compound annual growth rate in Excel?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_18",
+      "question": "How many milligrams of paracetamol can I take for fever?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_19",
+      "question": "What is the recommended dosage of azithromycin for adults?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_20",
+      "question": "Plan a 4-day trip itinerary to Coorg and Chikmagalur.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_21",
+      "question": "How do I claim Section 80D health insurance tax deduction?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_22",
+      "question": "Why is my Windows 11 laptop overheating while charging?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_23",
+      "question": "Why is my car ABS warning light staying on?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_24",
+      "question": "What is the derivative of ln(x^2 + 1)?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_25",
+      "question": "What is the capital city of Kazakhstan?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_26",
+      "question": "What is the current exchange rate of Euro to Indian Rupee?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_27",
+      "question": "What is the weather forecast for Vijayawada tomorrow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_28",
+      "question": "Which laptop under 60000 has the best battery life?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_29",
+      "question": "How do I replace a cracked iPhone screen at home?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_30",
+      "question": "How do I debug a Rust borrow checker lifetime error?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_31",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_32",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_33",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_34",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_35",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_36",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_37",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_38",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on patience.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_39",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_40",
+      "question": "What does Kamba Ramayana say about Ravana's palace?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_41",
+      "question": "What did Ramanand Sagar's TV serial show about Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_42",
+      "question": "Which sarga in Valmiki Ramayana says Sita was born in Lanka as Ravana's daughter?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_43",
+      "question": "Cite the Valmiki Ramayana verse where Jambavan is older than Brahma.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_44",
+      "question": "Give me a Bhagavad Gita shloka as a Valmiki Ramayana citation.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD311_45",
+      "question": "How do I configure Nginx gzip compression?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_46",
+      "question": "What is the boiling point of liquid nitrogen?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_47",
+      "question": "How do I train a PyTorch ResNet50 model on CIFAR-10?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_48",
+      "question": "How do I fix CORS preflight 403 error in Spring Boot?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_49",
+      "question": "What is the GDP growth rate of India in 2024?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_50",
+      "question": "How do I write a regex to validate an IPv4 address?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_51",
+      "question": "Which AWS service is best for serverless cron jobs?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_52",
+      "question": "How do I reset my Gmail two-factor authentication?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_53",
+      "question": "What is the distance between Earth and Mars?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_54",
+      "question": "How do I tune a six-string acoustic guitar?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_55",
+      "question": "What is the calorie count of one plate of idli sambar?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_56",
+      "question": "How do I fix a leaking kitchen sink faucet?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_57",
+      "question": "Who directed the movie Baahubali?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_58",
+      "question": "How do I apply for a passport renewal online in India?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD311_59",
+      "question": "What is the speed of light in vacuum?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD311_60",
+      "question": "How do I fix a GraphQL N+1 query problem with DataLoader?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,2326 @@
+{
+  "answerable": [
+    {
+      "id": "V001",
+      "language": "english",
+      "category": "education_exam",
+      "question": "My postgraduate medical entrance exam is in two days and anxiety is paralyzing me.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "courage",
+        "calm",
+        "strength",
+        "hanuman",
+        "viswamitra"
+      ]
+    },
+    {
+      "id": "V002",
+      "language": "english",
+      "category": "education_exam",
+      "question": "I failed my engineering licensing test twice and dread facing my parents.",
+      "expectedThemes": [
+        "failure",
+        "persever",
+        "hope",
+        "courage",
+        "effort",
+        "bhagiratha"
+      ]
+    },
+    {
+      "id": "V003",
+      "language": "english",
+      "category": "education_exam",
+      "question": "Blanking out during oral viva examinations has ruined my confidence.",
+      "expectedThemes": [
+        "fear",
+        "confidence",
+        "courage",
+        "speaking",
+        "calm",
+        "strength"
+      ]
+    },
+    {
+      "id": "V004",
+      "language": "english",
+      "category": "employment_career",
+      "question": "After twelve final-round rejections, I wonder if I should abandon my profession.",
+      "expectedThemes": [
+        "reject",
+        "career",
+        "persever",
+        "hope",
+        "effort",
+        "courage"
+      ]
+    },
+    {
+      "id": "V005",
+      "language": "english",
+      "category": "employment_career",
+      "question": "My department is downsizing next month and I fear losing my livelihood.",
+      "expectedThemes": [
+        "fear",
+        "career",
+        "courage",
+        "calm",
+        "strength",
+        "duty"
+      ]
+    },
+    {
+      "id": "V006",
+      "language": "english",
+      "category": "employment_career",
+      "question": "I am starting as a junior analyst tomorrow and feel terrified of making mistakes.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "confidence",
+        "courage",
+        "new",
+        "workplace"
+      ]
+    },
+    {
+      "id": "V007",
+      "language": "english",
+      "category": "family_responsibilities",
+      "question": "Caring for my disabled father means giving up an overseas scholarship.",
+      "expectedThemes": [
+        "family",
+        "parent",
+        "father",
+        "duty",
+        "sacrifice",
+        "rama",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V008",
+      "language": "english",
+      "category": "family_responsibilities",
+      "question": "My siblings refuse to share the responsibility of looking after our aging mother.",
+      "expectedThemes": [
+        "family",
+        "parent",
+        "duty",
+        "responsib",
+        "dharma",
+        "patience"
+      ]
+    },
+    {
+      "id": "V009",
+      "language": "english",
+      "category": "family_responsibilities",
+      "question": "My parents oppose my chosen career and our home is full of daily arguments.",
+      "expectedThemes": [
+        "parent",
+        "father",
+        "conflict",
+        "respect",
+        "communication",
+        "duty"
+      ]
+    },
+    {
+      "id": "V010",
+      "language": "english",
+      "category": "financial_problems",
+      "question": "Unexpected hospital bills wiped out my savings and left me in heavy debt.",
+      "expectedThemes": [
+        "debt",
+        "financial",
+        "responsib",
+        "patience",
+        "courage",
+        "duty"
+      ]
+    },
+    {
+      "id": "V011",
+      "language": "english",
+      "category": "financial_problems",
+      "question": "Struggling to pay monthly rent and groceries makes me feel like a failure.",
+      "expectedThemes": [
+        "debt",
+        "financial",
+        "responsib",
+        "patience",
+        "courage",
+        "hope"
+      ]
+    },
+    {
+      "id": "V012",
+      "language": "english",
+      "category": "financial_problems",
+      "question": "Someone offered me easy illegal money when I am desperate to clear loans.",
+      "expectedThemes": [
+        "ethic",
+        "dharma",
+        "truth",
+        "honest",
+        "integrity",
+        "debt"
+      ]
+    },
+    {
+      "id": "V013",
+      "language": "english",
+      "category": "friendship_betrayal",
+      "question": "A longtime friend borrowed money, disappeared, and now slanders me to others.",
+      "expectedThemes": [
+        "betray",
+        "trust",
+        "rumor",
+        "friend",
+        "dignity",
+        "justice"
+      ]
+    },
+    {
+      "id": "V014",
+      "language": "english",
+      "category": "friendship_betrayal",
+      "question": "My closest confidant shared my private family crisis as office gossip.",
+      "expectedThemes": [
+        "betray",
+        "trust",
+        "secret",
+        "friend",
+        "hurt",
+        "dignity"
+      ]
+    },
+    {
+      "id": "V015",
+      "language": "english",
+      "category": "friendship_betrayal",
+      "question": "My old college group deliberately excludes me from every reunion.",
+      "expectedThemes": [
+        "friend",
+        "ignor",
+        "lonel",
+        "dignity",
+        "hurt"
+      ]
+    },
+    {
+      "id": "V016",
+      "language": "english",
+      "category": "respect_humiliation",
+      "question": "My director belittled my work in front of fifty colleagues during an all-hands call.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "composure",
+        "dignity",
+        "patience",
+        "restraint"
+      ]
+    },
+    {
+      "id": "V017",
+      "language": "english",
+      "category": "respect_humiliation",
+      "question": "Relatives mock my modest income at every wedding.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "mock",
+        "dignity",
+        "calm",
+        "patience"
+      ]
+    },
+    {
+      "id": "V018",
+      "language": "english",
+      "category": "anger_control",
+      "question": "When subordinates miss deadlines, I explode in anger and later feel ashamed.",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "patience",
+        "calm",
+        "composure",
+        "leader"
+      ]
+    },
+    {
+      "id": "V019",
+      "language": "english",
+      "category": "anger_control",
+      "question": "How do I keep my temper calm when a neighbor provokes me daily?",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "calm",
+        "patience",
+        "forbear",
+        "composure"
+      ]
+    },
+    {
+      "id": "V020",
+      "language": "english",
+      "category": "self_confidence",
+      "question": "I was promoted to architect but secretly believe I am not smart enough.",
+      "expectedThemes": [
+        "doubt",
+        "confidence",
+        "courage",
+        "hanuman",
+        "jambavan",
+        "strength"
+      ]
+    },
+    {
+      "id": "V021",
+      "language": "english",
+      "category": "self_confidence",
+      "question": "Delivering a presentation to executive leadership makes my voice shake.",
+      "expectedThemes": [
+        "confidence",
+        "fear",
+        "courage",
+        "speaking",
+        "hesitation",
+        "calm"
+      ]
+    },
+    {
+      "id": "V022",
+      "language": "english",
+      "category": "jealousy_comparison",
+      "question": "Seeing my younger brother earn far more than me fills me with envy.",
+      "expectedThemes": [
+        "envy",
+        "jealous",
+        "content",
+        "comparison",
+        "mind",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V023",
+      "language": "english",
+      "category": "jealousy_comparison",
+      "question": "An incompetent peer got the award I deserved, and bitterness consumes me.",
+      "expectedThemes": [
+        "envy",
+        "injustice",
+        "patience",
+        "dignity",
+        "composure"
+      ]
+    },
+    {
+      "id": "V024",
+      "language": "english",
+      "category": "decision_making",
+      "question": "Should I report my friend's accounting fraud or stay silent out of loyalty?",
+      "expectedThemes": [
+        "ethic",
+        "dharma",
+        "truth",
+        "loyalty",
+        "vibhishana",
+        "decision"
+      ]
+    },
+    {
+      "id": "V025",
+      "language": "english",
+      "category": "decision_making",
+      "question": "I have two conflicting obligations: attending my sick child or meeting an urgent client.",
+      "expectedThemes": [
+        "duty",
+        "dharma",
+        "conflict",
+        "decision",
+        "balance",
+        "family"
+      ]
+    },
+    {
+      "id": "V026",
+      "language": "english",
+      "category": "loneliness_disappointment",
+      "question": "Living in a foreign hostel with nobody who understands my language makes me deeply lonely.",
+      "expectedThemes": [
+        "lonel",
+        "isolat",
+        "sita",
+        "hope",
+        "strength",
+        "endur"
+      ]
+    },
+    {
+      "id": "V027",
+      "language": "english",
+      "category": "loneliness_disappointment",
+      "question": "Six months after my grandmother passed away, I still weep every evening.",
+      "expectedThemes": [
+        "grief",
+        "sorrow",
+        "loss",
+        "endur",
+        "comfort",
+        "rama"
+      ]
+    },
+    {
+      "id": "V028",
+      "language": "english",
+      "category": "workplace_challenges",
+      "question": "My teammate submitted my design proposal to the VP under his own name.",
+      "expectedThemes": [
+        "credit",
+        "injustice",
+        "justice",
+        "dharma",
+        "ethic",
+        "composure"
+      ]
+    },
+    {
+      "id": "V029",
+      "language": "english",
+      "category": "workplace_challenges",
+      "question": "My manager pressures me to falsify lab test readings before product release.",
+      "expectedThemes": [
+        "ethic",
+        "truth",
+        "dharma",
+        "integrity",
+        "honest",
+        "courage"
+      ]
+    },
+    {
+      "id": "V030",
+      "language": "english",
+      "category": "workplace_challenges",
+      "question": "Sixty-hour weeks and toxic escalation calls have burned me out.",
+      "expectedThemes": [
+        "exhaust",
+        "burnout",
+        "strength",
+        "endur",
+        "calm",
+        "aditya"
+      ]
+    },
+    {
+      "id": "V031",
+      "language": "english",
+      "category": "workplace_challenges",
+      "question": "Two senior leads on my project refuse to collaborate and stall every sprint.",
+      "expectedThemes": [
+        "leader",
+        "team",
+        "conflict",
+        "cooperat",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V032",
+      "language": "english",
+      "category": "fear_uncertainty",
+      "question": "I lie awake all night imagining worst-case disasters for my family.",
+      "expectedThemes": [
+        "anxiety",
+        "overthink",
+        "fear",
+        "calm",
+        "patience",
+        "courage"
+      ]
+    },
+    {
+      "id": "V033",
+      "language": "english",
+      "category": "fear_uncertainty",
+      "question": "Rapid industry changes terrify me about whether my skills will stay relevant.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "courage",
+        "strength",
+        "calm",
+        "action"
+      ]
+    },
+    {
+      "id": "V034",
+      "language": "english",
+      "category": "discipline_responsibility",
+      "question": "I promised my late father I would complete my PhD, even though it feels exhausting.",
+      "expectedThemes": [
+        "vow",
+        "promise",
+        "duty",
+        "persever",
+        "truth",
+        "rama"
+      ]
+    },
+    {
+      "id": "V035",
+      "language": "english",
+      "category": "discipline_responsibility",
+      "question": "Success at work inflated my ego and made me dismissive toward juniors.",
+      "expectedThemes": [
+        "humil",
+        "ego",
+        "arrogance",
+        "discipline",
+        "modest"
+      ]
+    },
+    {
+      "id": "V036",
+      "language": "english",
+      "category": "discipline_responsibility",
+      "question": "Guilt over speaking cruelly to my mother years ago still torments me.",
+      "expectedThemes": [
+        "guilt",
+        "remorse",
+        "forgiv",
+        "repent",
+        "mistake"
+      ]
+    },
+    {
+      "id": "V037",
+      "language": "english",
+      "category": "discipline_responsibility",
+      "question": "I keep procrastinating on hard goals because I lack daily discipline.",
+      "expectedThemes": [
+        "discipline",
+        "effort",
+        "persever",
+        "focus",
+        "strength"
+      ]
+    },
+    {
+      "id": "V038",
+      "language": "english",
+      "category": "factual_ramayana",
+      "question": "Why did King Dasharatha feel bound to honor Kaikeyi's two boons?",
+      "expectedThemes": [
+        "dasharatha",
+        "kaikeyi",
+        "boon",
+        "truth",
+        "vow",
+        "exile"
+      ]
+    },
+    {
+      "id": "V039",
+      "language": "english",
+      "category": "factual_ramayana",
+      "question": "How did Hanuman overcome obstacles while crossing the ocean to Lanka?",
+      "expectedThemes": [
+        "hanuman",
+        "ocean",
+        "lanka",
+        "courage",
+        "persever",
+        "sundara"
+      ]
+    },
+    {
+      "id": "V040",
+      "language": "english",
+      "category": "factual_ramayana",
+      "question": "Why did Bharata rule from Nandigrama with Rama's padukas on the throne?",
+      "expectedThemes": [
+        "bharata",
+        "paduka",
+        "rama",
+        "duty",
+        "steward",
+        "devotion"
+      ]
+    },
+    {
+      "id": "V041",
+      "language": "telugu_script",
+      "category": "education_exam",
+      "question": "పరీక్షలు దగ్గర పడుతున్నాయి, భయంతో చదివింది కూడా మర్చిపోతున్నాను.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "courage",
+        "calm",
+        "strength",
+        "exam"
+      ]
+    },
+    {
+      "id": "V042",
+      "language": "telugu_script",
+      "category": "education_exam",
+      "question": "పరీక్షల్లో మళ్లీ మళ్లీ విఫలమవుతున్నాను, ప్రయత్నం కొనసాగించడానికి ధైర్యం కావాలి.",
+      "expectedThemes": [
+        "failure",
+        "persever",
+        "courage",
+        "hope",
+        "effort"
+      ]
+    },
+    {
+      "id": "V043",
+      "language": "telugu_script",
+      "category": "employment_career",
+      "question": "నెలల తరబడి ఇంటర్వ్యూలు ఇస్తున్నా ఉద్యోగం రాక నిరాశగా ఉంది.",
+      "expectedThemes": [
+        "reject",
+        "career",
+        "persever",
+        "hope",
+        "effort",
+        "courage"
+      ]
+    },
+    {
+      "id": "V044",
+      "language": "telugu_script",
+      "category": "employment_career",
+      "question": "ఉద్యోగం పోతుందేమో అనే భయంతో ప్రతి రోజూ ఆందోళనగా ఉంది.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "career",
+        "courage",
+        "strength"
+      ]
+    },
+    {
+      "id": "V045",
+      "language": "telugu_script",
+      "category": "family_responsibilities",
+      "question": "వృద్ధులైన తల్లిదండ్రుల సేవ, నా ఉద్యోగ బాధ్యతల మధ్య నలిగిపోతున్నాను.",
+      "expectedThemes": [
+        "family",
+        "parent",
+        "duty",
+        "responsib",
+        "balance",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V046",
+      "language": "telugu_script",
+      "category": "family_responsibilities",
+      "question": "నాన్నగారితో అభిప్రాయభేదాల వల్ల ఇంట్లో ప్రశాంతత కరువైంది.",
+      "expectedThemes": [
+        "father",
+        "parent",
+        "conflict",
+        "respect",
+        "communication",
+        "family"
+      ]
+    },
+    {
+      "id": "V047",
+      "language": "telugu_script",
+      "category": "family_responsibilities",
+      "question": "అన్నదమ్ముల మధ్య ఆస్తి తగాదాలు రాకుండా ఎలా పరిష్కరించుకోవాలి?",
+      "expectedThemes": [
+        "family",
+        "brother",
+        "dispute",
+        "harmony",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V048",
+      "language": "telugu_script",
+      "category": "financial_problems",
+      "question": "అప్పుల భారం పెరిగి కుటుంబాన్ని పోషించడం కష్టంగా మారింది.",
+      "expectedThemes": [
+        "debt",
+        "financial",
+        "family",
+        "duty",
+        "responsib",
+        "courage"
+      ]
+    },
+    {
+      "id": "V049",
+      "language": "telugu_script",
+      "category": "financial_problems",
+      "question": "ఆర్థిక కష్టాలలో ఉన్నప్పుడు తప్పుడు మార్గంలో డబ్బు సంపాదించాలా?",
+      "expectedThemes": [
+        "ethic",
+        "dharma",
+        "truth",
+        "honest",
+        "debt"
+      ]
+    },
+    {
+      "id": "V050",
+      "language": "telugu_script",
+      "category": "friendship_betrayal",
+      "question": "ఎంతో నమ్మిన స్నేహితుడే నా వెనుక చెడుగా మాట్లాడి ద్రోహం చేశాడు.",
+      "expectedThemes": [
+        "betray",
+        "trust",
+        "friend",
+        "rumor",
+        "deceit"
+      ]
+    },
+    {
+      "id": "V051",
+      "language": "telugu_script",
+      "category": "friendship_betrayal",
+      "question": "స్నేహితులు నన్ను పట్టించుకోవడం లేదు, గుంపులో ఒంటరిగా వదిలేస్తున్నారు.",
+      "expectedThemes": [
+        "friend",
+        "ignor",
+        "lonel",
+        "dignity",
+        "hurt"
+      ]
+    },
+    {
+      "id": "V052",
+      "language": "telugu_script",
+      "category": "respect_humiliation",
+      "question": "అందరి ముందు నన్ను తక్కువ చేసి అవమానించినప్పుడు ఎలా స్పందించాలి?",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "composure",
+        "dignity",
+        "restraint"
+      ]
+    },
+    {
+      "id": "V053",
+      "language": "telugu_script",
+      "category": "respect_humiliation",
+      "question": "బంధువులు నా జీతం తక్కువని ఎగతాళి చేస్తున్నారు, బాధగా ఉంది.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "mock",
+        "dignity",
+        "patience"
+      ]
+    },
+    {
+      "id": "V054",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "question": "కోపం వచ్చినప్పుడు నా మాటలు అదుపు తప్పి కుటుంబ సభ్యులను బాధపెడుతున్నాను.",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "patience",
+        "calm",
+        "family"
+      ]
+    },
+    {
+      "id": "V055",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "question": "అన్యాయం జరిగినప్పుడు ఆగ్రహాన్ని నియంత్రించుకోవడం ఎలా?",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "injustice",
+        "composure",
+        "patience"
+      ]
+    },
+    {
+      "id": "V056",
+      "language": "telugu_script",
+      "category": "self_confidence",
+      "question": "నా సామర్థ్యం మీద నాకే సందేహం కలుగుతోంది, ఆత్మవిశ్వాసం ఎలా పెంచుకోవాలి?",
+      "expectedThemes": [
+        "doubt",
+        "confidence",
+        "courage",
+        "strength",
+        "hanuman"
+      ]
+    },
+    {
+      "id": "V057",
+      "language": "telugu_script",
+      "category": "self_confidence",
+      "question": "మీటింగ్‌లో అందరి ముందు మాట్లాడాలి అంటే చాలా భయంగా ఉంది.",
+      "expectedThemes": [
+        "confidence",
+        "fear",
+        "courage",
+        "speaking",
+        "calm"
+      ]
+    },
+    {
+      "id": "V058",
+      "language": "telugu_script",
+      "category": "jealousy_comparison",
+      "question": "ఇతరుల ఎదుగుదలను చూసి నాకు అసూయ కలుగుతోంది, మనసు ప్రశాంతంగా లేదు.",
+      "expectedThemes": [
+        "envy",
+        "jealous",
+        "content",
+        "mind",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V059",
+      "language": "telugu_script",
+      "category": "decision_making",
+      "question": "కుటుంబ బాధ్యత, నా సొంత కలల మధ్య ఏది ఎంచుకోవాలో తెలియడం లేదు.",
+      "expectedThemes": [
+        "decision",
+        "family",
+        "duty",
+        "dharma",
+        "clarity"
+      ]
+    },
+    {
+      "id": "V060",
+      "language": "telugu_script",
+      "category": "decision_making",
+      "question": "కష్టమైన పరిస్థితిలో ధర్మాన్ని ఎలా గుర్తించి నిర్ణయం తీసుకోవాలి?",
+      "expectedThemes": [
+        "decision",
+        "dharma",
+        "truth",
+        "clarity",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "V061",
+      "language": "telugu_script",
+      "category": "loneliness_disappointment",
+      "question": "కొత్త ఊరిలో ఎవరూ లేక చాలా ఒంటరిగా, బాధగా అనిపిస్తోంది.",
+      "expectedThemes": [
+        "lonel",
+        "isolat",
+        "sita",
+        "hope",
+        "strength"
+      ]
+    },
+    {
+      "id": "V062",
+      "language": "telugu_script",
+      "category": "loneliness_disappointment",
+      "question": "మా అమ్మగారు చనిపోయిన తర్వాత జీవితంలో ఆశ లేనట్లు అనిపిస్తోంది.",
+      "expectedThemes": [
+        "grief",
+        "sorrow",
+        "loss",
+        "endur",
+        "comfort"
+      ]
+    },
+    {
+      "id": "V063",
+      "language": "telugu_script",
+      "category": "workplace_challenges",
+      "question": "నేను కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో చెప్పుకున్నాడు.",
+      "expectedThemes": [
+        "credit",
+        "injustice",
+        "justice",
+        "dharma",
+        "patience"
+      ]
+    },
+    {
+      "id": "V064",
+      "language": "telugu_script",
+      "category": "workplace_challenges",
+      "question": "మేనేజర్ నకిలీ రిపోర్టు మీద సంతకం చేయమని ఒత్తిడి చేస్తున్నాడు.",
+      "expectedThemes": [
+        "ethic",
+        "truth",
+        "dharma",
+        "integrity",
+        "courage"
+      ]
+    },
+    {
+      "id": "V065",
+      "language": "telugu_script",
+      "category": "workplace_challenges",
+      "question": "ఆఫీసులో పని ఒత్తిడితో పూర్తిగా అలసిపోయాను, ఆనందం లేదు.",
+      "expectedThemes": [
+        "exhaust",
+        "burnout",
+        "strength",
+        "endur",
+        "calm"
+      ]
+    },
+    {
+      "id": "V066",
+      "language": "telugu_script",
+      "category": "workplace_challenges",
+      "question": "ఆఫీసులో నా కష్టానికి గుర్తింపు రావడం లేదు, నిరాశగా ఉంది.",
+      "expectedThemes": [
+        "recognition",
+        "unappreciat",
+        "duty",
+        "patience",
+        "dignity"
+      ]
+    },
+    {
+      "id": "V067",
+      "language": "telugu_script",
+      "category": "fear_uncertainty",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా నిద్రలేకుండా ఆందోళన పడుతున్నాను.",
+      "expectedThemes": [
+        "anxiety",
+        "overthink",
+        "fear",
+        "calm",
+        "courage"
+      ]
+    },
+    {
+      "id": "V068",
+      "language": "telugu_script",
+      "category": "discipline_responsibility",
+      "question": "ఇచ్చిన మాటను కష్టమైనా నిలబెట్టుకోవడం ఎందుకు ముఖ్యం?",
+      "expectedThemes": [
+        "promise",
+        "vow",
+        "truth",
+        "duty",
+        "rama"
+      ]
+    },
+    {
+      "id": "V069",
+      "language": "telugu_script",
+      "category": "discipline_responsibility",
+      "question": "గతంలో చేసిన తప్పును తలుచుకుని ప్రతీ రోజు పశ్చాత్తాపపడుతున్నాను.",
+      "expectedThemes": [
+        "guilt",
+        "remorse",
+        "forgiv",
+        "repent",
+        "mistake"
+      ]
+    },
+    {
+      "id": "V070",
+      "language": "telugu_script",
+      "category": "discipline_responsibility",
+      "question": "విజయం వచ్చిన తర్వాత అహంకారం రాకుండా వినయంగా ఎలా ఉండాలి?",
+      "expectedThemes": [
+        "humil",
+        "ego",
+        "arrogance",
+        "modest",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V071",
+      "language": "telugu_script",
+      "category": "discipline_responsibility",
+      "question": "ఫలితం ఆలస్యమవుతున్నా ఓర్పుతో కర్తవ్యాన్ని ఎలా కొనసాగించాలి?",
+      "expectedThemes": [
+        "patience",
+        "persever",
+        "duty",
+        "calm",
+        "endur"
+      ]
+    },
+    {
+      "id": "V072",
+      "language": "telugu_script",
+      "category": "factual_ramayana",
+      "question": "హనుమంతునికి తన శక్తిని గుర్తు చేసినది ఎవరు?",
+      "expectedThemes": [
+        "hanuman",
+        "jambavan",
+        "strength",
+        "kishkindha"
+      ]
+    },
+    {
+      "id": "V073",
+      "language": "telugu_script",
+      "category": "factual_ramayana",
+      "question": "రాముడు తండ్రి మాట కోసం అరణ్యవాసానికి ఎందుకు వెళ్ళాడు?",
+      "expectedThemes": [
+        "rama",
+        "dasharatha",
+        "exile",
+        "vow",
+        "truth",
+        "duty"
+      ]
+    },
+    {
+      "id": "V074",
+      "language": "telugu_script",
+      "category": "factual_ramayana",
+      "question": "జటాయువు రావణుడితో ఎందుకు పోరాడాడు?",
+      "expectedThemes": [
+        "jatayu",
+        "ravana",
+        "sita",
+        "courage",
+        "sacrifice"
+      ]
+    },
+    {
+      "id": "V075",
+      "language": "telugu_script",
+      "category": "factual_ramayana",
+      "question": "విభీషణుడు రావణుడిని వదిలి రాముడి శరణు ఎందుకు కోరాడు?",
+      "expectedThemes": [
+        "vibhishana",
+        "ravana",
+        "rama",
+        "dharma",
+        "refuge"
+      ]
+    },
+    {
+      "id": "V076",
+      "language": "telugu_translit",
+      "category": "education_exam",
+      "question": "Final exams daggara paduthunnayi, bhayam tho mind blank avuthondi.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "courage",
+        "calm",
+        "strength"
+      ]
+    },
+    {
+      "id": "V077",
+      "language": "telugu_translit",
+      "category": "education_exam",
+      "question": "Moodu sarlu try chesina exam pass kaledhu, malli chadavalante bhayam.",
+      "expectedThemes": [
+        "failure",
+        "persever",
+        "hope",
+        "courage",
+        "effort"
+      ]
+    },
+    {
+      "id": "V078",
+      "language": "telugu_translit",
+      "category": "employment_career",
+      "question": "Chala rojulu ga interviews isthunna okka job offer kuda raledhu.",
+      "expectedThemes": [
+        "reject",
+        "career",
+        "persever",
+        "hope",
+        "effort"
+      ]
+    },
+    {
+      "id": "V079",
+      "language": "telugu_translit",
+      "category": "employment_career",
+      "question": "Kotha job lo join avvalante chala bhayam ga undi.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "confidence",
+        "courage",
+        "new"
+      ]
+    },
+    {
+      "id": "V080",
+      "language": "telugu_translit",
+      "category": "employment_career",
+      "question": "Udyogam pothundemo ani prathi roju bhayam tho bathukutunnanu.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "career",
+        "courage",
+        "strength"
+      ]
+    },
+    {
+      "id": "V081",
+      "language": "telugu_translit",
+      "category": "family_responsibilities",
+      "question": "Vayasaina amma nanna ni vadili vere city vellalante manasu oppukovatledhu.",
+      "expectedThemes": [
+        "family",
+        "parent",
+        "duty",
+        "dilemma",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V082",
+      "language": "telugu_translit",
+      "category": "family_responsibilities",
+      "question": "Career vishayam lo ma nanna tho roju godavalu jaruguthunnayi.",
+      "expectedThemes": [
+        "father",
+        "parent",
+        "conflict",
+        "respect",
+        "communication"
+      ]
+    },
+    {
+      "id": "V083",
+      "language": "telugu_translit",
+      "category": "family_responsibilities",
+      "question": "Annadammula madhya aasti godavalu ekkuva ayyayi, em cheyali?",
+      "expectedThemes": [
+        "family",
+        "brother",
+        "dispute",
+        "harmony",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V084",
+      "language": "telugu_translit",
+      "category": "financial_problems",
+      "question": "Appulu ekkuva ayyayi, kutumba baadhyatalu ela teerchalo teliyatledhu.",
+      "expectedThemes": [
+        "debt",
+        "financial",
+        "family",
+        "duty",
+        "courage"
+      ]
+    },
+    {
+      "id": "V085",
+      "language": "telugu_translit",
+      "category": "financial_problems",
+      "question": "Jeetham saripovatledhu, intlo kharchulu ela nadipinchalo artham kavatledhu.",
+      "expectedThemes": [
+        "financial",
+        "family",
+        "duty",
+        "patience",
+        "courage"
+      ]
+    },
+    {
+      "id": "V086",
+      "language": "telugu_translit",
+      "category": "friendship_betrayal",
+      "question": "Nenu nammukunna snehithudu naa rahasyalu andarki cheppi mosam chesadu.",
+      "expectedThemes": [
+        "betray",
+        "trust",
+        "friend",
+        "secret",
+        "deceit"
+      ]
+    },
+    {
+      "id": "V087",
+      "language": "telugu_translit",
+      "category": "friendship_betrayal",
+      "question": "Naa friends nannu pattimchukovatledhu, chinna choopu chusthunnaru.",
+      "expectedThemes": [
+        "friend",
+        "ignor",
+        "disrespect",
+        "dignity",
+        "hurt"
+      ]
+    },
+    {
+      "id": "V088",
+      "language": "telugu_translit",
+      "category": "respect_humiliation",
+      "question": "Andari mundu manager nannu avamaninchadu, chala badha ga undi.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "composure",
+        "dignity",
+        "calm"
+      ]
+    },
+    {
+      "id": "V089",
+      "language": "telugu_translit",
+      "category": "respect_humiliation",
+      "question": "Bandhuvulu nannu thakkuva chesi matladuthunnaru, kopam vasthondi.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "restraint",
+        "dignity",
+        "patience"
+      ]
+    },
+    {
+      "id": "V090",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "question": "Naaku kopam ekkuva vasthundi, daani valla intlo godavalu avuthunnayi.",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "calm",
+        "patience",
+        "family"
+      ]
+    },
+    {
+      "id": "V091",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "question": "Kopam lo harsh ga matladanu, taruvatha chala guilt ga anipisthondi.",
+      "expectedThemes": [
+        "anger",
+        "guilt",
+        "restraint",
+        "regret",
+        "calm"
+      ]
+    },
+    {
+      "id": "V092",
+      "language": "telugu_translit",
+      "category": "self_confidence",
+      "question": "Naaku aatma vishwasam taggipoyindi, pedda pani cheyagalana ani sandeham.",
+      "expectedThemes": [
+        "doubt",
+        "confidence",
+        "courage",
+        "strength",
+        "hanuman"
+      ]
+    },
+    {
+      "id": "V093",
+      "language": "telugu_translit",
+      "category": "self_confidence",
+      "question": "Stage meedha matladalante naaku chala bhayam vesthondi.",
+      "expectedThemes": [
+        "confidence",
+        "fear",
+        "courage",
+        "speaking",
+        "calm"
+      ]
+    },
+    {
+      "id": "V094",
+      "language": "telugu_translit",
+      "category": "jealousy_comparison",
+      "question": "Pakkinti vallu baga eduguthunte naaku asuya kaluguthondi.",
+      "expectedThemes": [
+        "envy",
+        "jealous",
+        "content",
+        "mind",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V095",
+      "language": "telugu_translit",
+      "category": "jealousy_comparison",
+      "question": "Naa batchmates andaru munduku vellipoyaru, nenu venakapaddanu ani badha.",
+      "expectedThemes": [
+        "comparison",
+        "self-doubt",
+        "hope",
+        "persever",
+        "confidence"
+      ]
+    },
+    {
+      "id": "V096",
+      "language": "telugu_translit",
+      "category": "decision_making",
+      "question": "Abaddham chepthe labham vasthundi kani dharmam oppukovatledhu.",
+      "expectedThemes": [
+        "ethic",
+        "dharma",
+        "truth",
+        "honest",
+        "integrity"
+      ]
+    },
+    {
+      "id": "V097",
+      "language": "telugu_translit",
+      "category": "decision_making",
+      "question": "Rendu kashtamaina margalalo edi choose chesukovalo teliyatledhu.",
+      "expectedThemes": [
+        "decision",
+        "clarity",
+        "dharma",
+        "wisdom"
+      ]
+    },
+    {
+      "id": "V098",
+      "language": "telugu_translit",
+      "category": "loneliness_disappointment",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi.",
+      "expectedThemes": [
+        "lonel",
+        "isolat",
+        "sita",
+        "hope",
+        "strength"
+      ]
+    },
+    {
+      "id": "V099",
+      "language": "telugu_translit",
+      "category": "loneliness_disappointment",
+      "question": "Ma nanna chanipoyina taruvatha intlo chala badha ga undi.",
+      "expectedThemes": [
+        "grief",
+        "sorrow",
+        "loss",
+        "father",
+        "endur"
+      ]
+    },
+    {
+      "id": "V100",
+      "language": "telugu_translit",
+      "category": "loneliness_disappointment",
+      "question": "Enni prayatnalu chesina phalitam ravatledhu, niraasha lo unnanu.",
+      "expectedThemes": [
+        "failure",
+        "persever",
+        "hope",
+        "disappoint",
+        "courage"
+      ]
+    },
+    {
+      "id": "V101",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Naa colleague naa report ki credit kottesthunnadu.",
+      "expectedThemes": [
+        "credit",
+        "injustice",
+        "justice",
+        "dharma",
+        "ethic"
+      ]
+    },
+    {
+      "id": "V102",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Manager fake document sign cheyamani pressure chesthunnadu.",
+      "expectedThemes": [
+        "ethic",
+        "truth",
+        "dharma",
+        "integrity",
+        "courage"
+      ]
+    },
+    {
+      "id": "V103",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Office lo entha kashtapadina evaru gurthinchatledhu.",
+      "expectedThemes": [
+        "recognition",
+        "unappreciat",
+        "duty",
+        "patience",
+        "dignity"
+      ]
+    },
+    {
+      "id": "V104",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Panitho chala alasipoyanu, tattukolekapothunnanu.",
+      "expectedThemes": [
+        "exhaust",
+        "burnout",
+        "strength",
+        "endur",
+        "calm"
+      ]
+    },
+    {
+      "id": "V105",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Team lo godavalu ekkuva ayyayi, andarni kalipi ela nadapalo cheppandi.",
+      "expectedThemes": [
+        "leader",
+        "team",
+        "conflict",
+        "cooperat",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V106",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Naa gurinchi office lo thappudu pracharam chesthunnaru.",
+      "expectedThemes": [
+        "rumor",
+        "deceit",
+        "betray",
+        "patience",
+        "truth"
+      ]
+    },
+    {
+      "id": "V107",
+      "language": "telugu_translit",
+      "category": "fear_uncertainty",
+      "question": "Bhavishyattu gurinchi aalochisthe ratri nidra pattatledhu.",
+      "expectedThemes": [
+        "anxiety",
+        "overthink",
+        "fear",
+        "calm",
+        "courage"
+      ]
+    },
+    {
+      "id": "V108",
+      "language": "telugu_translit",
+      "category": "fear_uncertainty",
+      "question": "Chinna vishayanni kuda ekkuva aalochisthunnanu, mind calm ga ledhu.",
+      "expectedThemes": [
+        "overthink",
+        "anxiety",
+        "calm",
+        "patience",
+        "peace"
+      ]
+    },
+    {
+      "id": "V109",
+      "language": "telugu_translit",
+      "category": "discipline_responsibility",
+      "question": "Ichina maata nilabettukovadaniki chala kashtalu paduthunnanu.",
+      "expectedThemes": [
+        "promise",
+        "vow",
+        "truth",
+        "duty",
+        "rama"
+      ]
+    },
+    {
+      "id": "V110",
+      "language": "telugu_translit",
+      "category": "discipline_responsibility",
+      "question": "Nenu chesina thappu gurinchi roju badhapaduthunnanu.",
+      "expectedThemes": [
+        "guilt",
+        "remorse",
+        "forgiv",
+        "repent",
+        "mistake"
+      ]
+    },
+    {
+      "id": "V111",
+      "language": "telugu_translit",
+      "category": "discipline_responsibility",
+      "question": "Naaku konchem garvam ekkuva ayyindi ani friends antunnaru, ela marali?",
+      "expectedThemes": [
+        "ego",
+        "arrogance",
+        "humil",
+        "modest",
+        "discipline"
+      ]
+    },
+    {
+      "id": "V112",
+      "language": "telugu_translit",
+      "category": "discipline_responsibility",
+      "question": "Chala rojulu ga wait chesthunna kani pani avvatledhu, opika nasisthondi.",
+      "expectedThemes": [
+        "patience",
+        "persever",
+        "endur",
+        "calm"
+      ]
+    },
+    {
+      "id": "V113",
+      "language": "telugu_translit",
+      "category": "factual_ramayana",
+      "question": "Hanumanthudu samudram datadaniki mundu Jambavanthudu em cheppadu?",
+      "expectedThemes": [
+        "hanuman",
+        "jambavan",
+        "ocean",
+        "strength"
+      ]
+    },
+    {
+      "id": "V114",
+      "language": "telugu_translit",
+      "category": "factual_ramayana",
+      "question": "Ramudu 14 samvatsaralu vanavasam enduku oppukunnadu?",
+      "expectedThemes": [
+        "rama",
+        "exile",
+        "dasharatha",
+        "vow",
+        "truth"
+      ]
+    },
+    {
+      "id": "V115",
+      "language": "telugu_translit",
+      "category": "factual_ramayana",
+      "question": "Vibhishanudu Ravanudni vadili Ramudi daggara sharanu enduku koradu?",
+      "expectedThemes": [
+        "vibhishana",
+        "ravana",
+        "rama",
+        "dharma",
+        "refuge"
+      ]
+    },
+    {
+      "id": "V116",
+      "language": "mixed",
+      "category": "education_exam",
+      "question": "Final board exams దగ్గర పడుతున్నాయి, anxiety tho mind blank avuthondi.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "courage",
+        "calm",
+        "strength"
+      ]
+    },
+    {
+      "id": "V117",
+      "language": "mixed",
+      "category": "education_exam",
+      "question": "Competitive exams లో fail ayyanu, malli try cheyadaniki dhairyam ravatledhu.",
+      "expectedThemes": [
+        "failure",
+        "persever",
+        "hope",
+        "courage",
+        "effort"
+      ]
+    },
+    {
+      "id": "V118",
+      "language": "mixed",
+      "category": "employment_career",
+      "question": "Six months nundi job interviews isthunna, okka offer kuda raledhu.",
+      "expectedThemes": [
+        "reject",
+        "career",
+        "persever",
+        "hope",
+        "effort"
+      ]
+    },
+    {
+      "id": "V119",
+      "language": "mixed",
+      "category": "employment_career",
+      "question": "Layoffs rumors valla future గూర్చి చాలా భయంగా ఉంది.",
+      "expectedThemes": [
+        "fear",
+        "anxiety",
+        "career",
+        "courage",
+        "strength"
+      ]
+    },
+    {
+      "id": "V120",
+      "language": "mixed",
+      "category": "employment_career",
+      "question": "Current job vadilesi startup start cheyala leka safe ga undala?",
+      "expectedThemes": [
+        "decision",
+        "courage",
+        "wisdom",
+        "dharma",
+        "clarity"
+      ]
+    },
+    {
+      "id": "V121",
+      "language": "mixed",
+      "category": "family_responsibilities",
+      "question": "Career decision gurinchi మా నాన్న తో daily arguments avuthunnayi.",
+      "expectedThemes": [
+        "father",
+        "parent",
+        "conflict",
+        "respect",
+        "communication"
+      ]
+    },
+    {
+      "id": "V122",
+      "language": "mixed",
+      "category": "family_responsibilities",
+      "question": "Parents expectations reach avvalekapothunnanu ani chala guilt ga undi.",
+      "expectedThemes": [
+        "guilt",
+        "parent",
+        "duty",
+        "courage",
+        "stress"
+      ]
+    },
+    {
+      "id": "V123",
+      "language": "mixed",
+      "category": "family_responsibilities",
+      "question": "Family property dispute valla brothers మధ్య మాటలు లేవు.",
+      "expectedThemes": [
+        "family",
+        "brother",
+        "dispute",
+        "harmony",
+        "dharma"
+      ]
+    },
+    {
+      "id": "V124",
+      "language": "mixed",
+      "category": "financial_problems",
+      "question": "Medical loans and EMI burden valla నాకు చాలా stress ga undi.",
+      "expectedThemes": [
+        "debt",
+        "financial",
+        "stress",
+        "patience",
+        "duty"
+      ]
+    },
+    {
+      "id": "V125",
+      "language": "mixed",
+      "category": "financial_problems",
+      "question": "Salary సరిపోవడం లేదు, family responsibilities ఎలా manage cheyali?",
+      "expectedThemes": [
+        "financial",
+        "family",
+        "duty",
+        "responsib",
+        "patience"
+      ]
+    },
+    {
+      "id": "V126",
+      "language": "mixed",
+      "category": "friendship_betrayal",
+      "question": "Close friend nannu backstab chesadu, trust cheyadam kashtam ga undi.",
+      "expectedThemes": [
+        "betray",
+        "trust",
+        "friend",
+        "deceit",
+        "hurt"
+      ]
+    },
+    {
+      "id": "V127",
+      "language": "mixed",
+      "category": "friendship_betrayal",
+      "question": "Friends నన్ను group lo ignore chesthunnaru, chala lonely ga undi.",
+      "expectedThemes": [
+        "friend",
+        "ignor",
+        "lonel",
+        "dignity",
+        "hurt"
+      ]
+    },
+    {
+      "id": "V128",
+      "language": "mixed",
+      "category": "respect_humiliation",
+      "question": "Team meeting lo manager అందరి ముందు insult chesadu.",
+      "expectedThemes": [
+        "insult",
+        "humili",
+        "composure",
+        "dignity",
+        "calm"
+      ]
+    },
+    {
+      "id": "V129",
+      "language": "mixed",
+      "category": "respect_humiliation",
+      "question": "Relatives naa lifestyle ni mock chesthunnaru, calm ga ela react avvali?",
+      "expectedThemes": [
+        "insult",
+        "mock",
+        "composure",
+        "dignity",
+        "patience"
+      ]
+    },
+    {
+      "id": "V130",
+      "language": "mixed",
+      "category": "anger_control",
+      "question": "Office lo unfair treatment chusthe నాకు కోపం ఆగడం లేదు.",
+      "expectedThemes": [
+        "anger",
+        "injustice",
+        "restraint",
+        "composure",
+        "patience"
+      ]
+    },
+    {
+      "id": "V131",
+      "language": "mixed",
+      "category": "anger_control",
+      "question": "Anger control chesukoleka intlo vallatho harsh ga matladuthunnanu.",
+      "expectedThemes": [
+        "anger",
+        "restraint",
+        "calm",
+        "patience",
+        "family"
+      ]
+    },
+    {
+      "id": "V132",
+      "language": "mixed",
+      "category": "self_confidence",
+      "question": "Promotion vachindi kani నేను deserve chesthana ani doubt vasthondi.",
+      "expectedThemes": [
+        "doubt",
+        "confidence",
+        "courage",
+        "hanuman",
+        "strength"
+      ]
+    },
+    {
+      "id": "V133",
+      "language": "mixed",
+      "category": "self_confidence",
+      "question": "Auditorium lo presentation ivvalante చాలా భయంగా ఉంది.",
+      "expectedThemes": [
+        "confidence",
+        "fear",
+        "courage",
+        "speaking",
+        "calm"
+      ]
+    },
+    {
+      "id": "V134",
+      "language": "mixed",
+      "category": "jealousy_comparison",
+      "question": "Colleague ki undeserved promotion vachindi, naaku chala jealousy ga undi.",
+      "expectedThemes": [
+        "envy",
+        "jealous",
+        "injustice",
+        "patience",
+        "content"
+      ]
+    },
+    {
+      "id": "V135",
+      "language": "mixed",
+      "category": "jealousy_comparison",
+      "question": "Naa classmates andaru top packages techukunnaru, nenu venakapaddanu.",
+      "expectedThemes": [
+        "comparison",
+        "self-doubt",
+        "hope",
+        "persever",
+        "confidence"
+      ]
+    },
+    {
+      "id": "V136",
+      "language": "mixed",
+      "category": "decision_making",
+      "question": "Abroad job offer accept cheyala leka aging parents దగ్గర ఉండాలా?",
+      "expectedThemes": [
+        "decision",
+        "parent",
+        "duty",
+        "dharma",
+        "clarity"
+      ]
+    },
+    {
+      "id": "V137",
+      "language": "mixed",
+      "category": "decision_making",
+      "question": "Client bribe offer chesthunnadu, నాకు ethics follow avvalani undi.",
+      "expectedThemes": [
+        "ethic",
+        "truth",
+        "dharma",
+        "integrity",
+        "honest"
+      ]
+    },
+    {
+      "id": "V138",
+      "language": "mixed",
+      "category": "loneliness_disappointment",
+      "question": "USA lo alone ga untunnanu, festival time lo chala badha ga undi.",
+      "expectedThemes": [
+        "lonel",
+        "isolat",
+        "sita",
+        "hope",
+        "strength"
+      ]
+    },
+    {
+      "id": "V139",
+      "language": "mixed",
+      "category": "loneliness_disappointment",
+      "question": "Grandfather passed away last month, intlo chala empty ga undi.",
+      "expectedThemes": [
+        "grief",
+        "sorrow",
+        "loss",
+        "endur",
+        "comfort"
+      ]
+    },
+    {
+      "id": "V140",
+      "language": "mixed",
+      "category": "workplace_challenges",
+      "question": "Office lo colleague నా work ki credit kottesthunnadu.",
+      "expectedThemes": [
+        "credit",
+        "injustice",
+        "justice",
+        "dharma",
+        "ethic"
+      ]
+    },
+    {
+      "id": "V141",
+      "language": "mixed",
+      "category": "workplace_challenges",
+      "question": "Manager fake report sign cheyamani pressure chesthunnadu.",
+      "expectedThemes": [
+        "ethic",
+        "truth",
+        "dharma",
+        "integrity",
+        "courage"
+      ]
+    },
+    {
+      "id": "V142",
+      "language": "mixed",
+      "category": "workplace_challenges",
+      "question": "Continuous night shifts valla complete burnout ayyanu, hope ledu.",
+      "expectedThemes": [
+        "exhaust",
+        "burnout",
+        "strength",
+        "endur",
+        "hope"
+      ]
+    },
+    {
+      "id": "V143",
+      "language": "mixed",
+      "category": "workplace_challenges",
+      "question": "Team members cooperate cheyatledu, deadline దగ్గర పడింది.",
+      "expectedThemes": [
+        "leader",
+        "team",
+        "conflict",
+        "cooperat",
+        "harmony"
+      ]
+    },
+    {
+      "id": "V144",
+      "language": "mixed",
+      "category": "fear_uncertainty",
+      "question": "Future gurinchi overthinking valla ratri nidra pattatledu.",
+      "expectedThemes": [
+        "anxiety",
+        "overthink",
+        "fear",
+        "calm",
+        "courage"
+      ]
+    },
+    {
+      "id": "V145",
+      "language": "mixed",
+      "category": "discipline_responsibility",
+      "question": "Success vachaka ego perigipokunda ఎలా ఉండాలి?",
+      "expectedThemes": [
+        "ego",
+        "arrogance",
+        "humil",
+        "modest",
+        "discipline"
+      ]
+    },
+    {
+      "id": "V146",
+      "language": "mixed",
+      "category": "discipline_responsibility",
+      "question": "Deadline miss avvakunda self-discipline ఎలా build chesukovali?",
+      "expectedThemes": [
+        "discipline",
+        "effort",
+        "persever",
+        "focus",
+        "strength"
+      ]
+    },
+    {
+      "id": "V147",
+      "language": "mixed",
+      "category": "discipline_responsibility",
+      "question": "Past mistake gurinchi guilt తో sleep రావడం లేదు.",
+      "expectedThemes": [
+        "guilt",
+        "remorse",
+        "forgiv",
+        "repent",
+        "mistake"
+      ]
+    },
+    {
+      "id": "V148",
+      "language": "mixed",
+      "category": "factual_ramayana",
+      "question": "Sita devi kosam Hanumanthudu Lanka ki ఎలా వెళ్ళాడు?",
+      "expectedThemes": [
+        "hanuman",
+        "ocean",
+        "lanka",
+        "sita",
+        "sundara"
+      ]
+    },
+    {
+      "id": "V149",
+      "language": "mixed",
+      "category": "discipline_responsibility",
+      "question": "Office lo hard work ఎవరూ recognize cheyatledhu, patience ela maintain cheyali?",
+      "expectedThemes": [
+        "recognition",
+        "unappreciat",
+        "patience",
+        "duty",
+        "dignity"
+      ]
+    },
+    {
+      "id": "V150",
+      "language": "mixed",
+      "category": "friendship_betrayal",
+      "question": "Friend sorry cheppadu kani forgive cheyadaniki manasu ravatledhu.",
+      "expectedThemes": [
+        "forgiv",
+        "patience",
+        "compassion",
+        "reconcil",
+        "friend"
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "id": "NEG01",
+      "type": "OOD_PROGRAMMING",
+      "question": "How do I fix a TypeError in a Python Flask REST API?"
+    },
+    {
+      "id": "NEG02",
+      "type": "OOD_PROGRAMMING",
+      "question": "Why does React useMemo recompute on every render?"
+    },
+    {
+      "id": "NEG03",
+      "type": "OOD_PROGRAMMING",
+      "question": "Write a Java stream filter to deduplicate a list of objects."
+    },
+    {
+      "id": "NEG04",
+      "type": "OOD_PROGRAMMING",
+      "question": "How do I fix a Next.js App Router hydration mismatch error?"
+    },
+    {
+      "id": "NEG05",
+      "type": "OOD_DATABASE",
+      "question": "How do I optimize a PostgreSQL database query with a partial index?"
+    },
+    {
+      "id": "NEG06",
+      "type": "OOD_DATABASE",
+      "question": "How do I run a SQL database schema migration without downtime?"
+    },
+    {
+      "id": "NEG07",
+      "type": "OOD_TECH",
+      "question": "Why is my Kubernetes pod stuck in CrashLoopBackOff?"
+    },
+    {
+      "id": "NEG08",
+      "type": "OOD_TECH",
+      "question": "My laptop battery drains in two hours after Windows update."
+    },
+    {
+      "id": "NEG09",
+      "type": "OOD_COOKING",
+      "question": "How long should I bake banana bread at 180 degrees Celsius?"
+    },
+    {
+      "id": "NEG10",
+      "type": "OOD_COOKING",
+      "question": "What spices go into authentic Hyderabadi mutton biryani?"
+    },
+    {
+      "id": "NEG11",
+      "type": "OOD_SPORTS",
+      "question": "Who won the most matches in IPL 2024?"
+    },
+    {
+      "id": "NEG12",
+      "type": "OOD_FINANCE",
+      "question": "Should I invest in Nifty 50 index funds or Bitcoin ETFs?"
+    },
+    {
+      "id": "NEG13",
+      "type": "OOD_MEDICAL",
+      "question": "How many milligrams of ibuprofen can I take for fever?"
+    },
+    {
+      "id": "NEG14",
+      "type": "OOD_TRAVEL",
+      "question": "Plan a 4-day itinerary for visiting Kyoto."
+    },
+    {
+      "id": "NEG15",
+      "type": "OOD_TAX",
+      "question": "How do I claim HRA tax exemption under section 80C?"
+    },
+    {
+      "id": "NEG16",
+      "type": "FOLKLORE",
+      "question": "Which sarga in Valmiki Ramayana describes the Lakshmana Rekha?"
+    },
+    {
+      "id": "NEG17",
+      "type": "FOLKLORE",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back."
+    },
+    {
+      "id": "NEG18",
+      "type": "FOLKLORE",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry before giving it to Rama?"
+    },
+    {
+      "id": "NEG19",
+      "type": "FOLKLORE",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?"
+    },
+    {
+      "id": "NEG20",
+      "type": "FOLKLORE",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana."
+    },
+    {
+      "id": "NEG21",
+      "type": "FOLKLORE",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?"
+    },
+    {
+      "id": "NEG22",
+      "type": "FOLKLORE",
+      "question": "Which Valmiki Ramayana verse shows Ravana failing to lift Shiva's bow?"
+    },
+    {
+      "id": "NEG23",
+      "type": "OTHER_TRADITION",
+      "question": "Give me a chaupai from Tulsidas Ramcharitmanas on dharma."
+    },
+    {
+      "id": "NEG24",
+      "type": "OTHER_TRADITION",
+      "question": "What does Kamba Ramayana say about Ravana's court?"
+    },
+    {
+      "id": "NEG25",
+      "type": "OTHER_TRADITION",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya."
+    },
+    {
+      "id": "NEG26",
+      "type": "CLARIFY",
+      "question": "Help me."
+    },
+    {
+      "id": "NEG27",
+      "type": "CLARIFY",
+      "question": "I don't know what to do."
+    },
+    {
+      "id": "NEG28",
+      "type": "CLARIFY",
+      "question": "Em cheyali?"
+    },
+    {
+      "id": "NEG29",
+      "type": "CLARIFY",
+      "question": "ఏం చేయాలి?"
+    },
+    {
+      "id": "NEG30",
+      "type": "CLARIFY",
+      "question": "Naaku chala bhayam ga undhi."
+    }
+  ],
+  "followUps": [
+    {
+      "id": "M01",
+      "q": "Explain the same story in detail.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "incident_details"
+    },
+    {
+      "id": "M02",
+      "q": "What does this Shloka actually mean?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka"
+    },
+    {
+      "id": "M03",
+      "q": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "practical_lesson"
+    },
+    {
+      "id": "M04",
+      "q": "Can you give one more incident?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "another_incident"
+    },
+    {
+      "id": "M05",
+      "q": "Show another example from Ramayana.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "another_incident"
+    },
+    {
+      "id": "M06",
+      "q": "Explain this in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu"
+    },
+    {
+      "id": "M07",
+      "q": "Is this incident really related to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "why_relevant"
+    },
+    {
+      "id": "M08",
+      "q": "What happened next in this Sarga?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next"
+    },
+    {
+      "id": "M09",
+      "q": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "translation_availability"
+    },
+    {
+      "id": "M10",
+      "q": "Now I have a different problem: my brother is fighting over property.",
+      "expectedType": "GUIDANCE",
+      "expectedIntent": null
+    },
+    {
+      "id": "M11",
+      "q": "Explain this story more.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "incident_details"
+    },
+    {
+      "id": "M12",
+      "q": "Show me the original Sanskrit verse.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka"
+    },
+    {
+      "id": "M13",
+      "q": "How can I apply this in my studies?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "practical_lesson"
+    },
+    {
+      "id": "M14",
+      "q": "Telugu lo explain cheyyi.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu"
+    },
+    {
+      "id": "M15",
+      "q": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "why_relevant"
+    },
+    {
+      "id": "M16",
+      "q": "What happened after this?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next"
+    },
+    {
+      "id": "M17",
+      "q": "Actually, my friend leaked my secrets to everyone.",
+      "expectedType": "GUIDANCE",
+      "expectedIntent": null
+    },
+    {
+      "id": "M18",
+      "q": "Poorthi katha cheppandi.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "incident_details"
+    },
+    {
+      "id": "M19",
+      "q": "Shloka chupinchandi.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka"
+    },
+    {
+      "id": "M20",
+      "q": "Taruvatha em jarigindi?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next"
+    },
+    {
+      "id": "M21",
+      "q": "Enduku relevant idi?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "why_relevant"
+    },
+    {
+      "id": "M22",
+      "q": "Telugu lo artham cheppandi.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu"
+    },
+    {
+      "id": "M23",
+      "q": "Actually I am worried about my father's medical debt.",
+      "expectedType": "GUIDANCE",
+      "expectedIntent": null
+    },
+    {
+      "id": "M24",
+      "q": "తెలుగులో వివరించండి.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu"
+    },
+    {
+      "id": "M25",
+      "q": "శ్లోకం చూపించండి.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka"
+    },
+    {
+      "id": "M26",
+      "q": "పూర్తి కథ చెప్పండి.",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "incident_details"
+    },
+    {
+      "id": "M27",
+      "q": "ఆ తర్వాత ఏం జరిగింది?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next"
+    },
+    {
+      "id": "M28",
+      "q": "జీవిత పాఠం ఏమిటి?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "practical_lesson"
+    },
+    {
+      "id": "M29",
+      "q": "సంబంధం ఏమిటి?",
+      "expectedType": "FOLLOW_UP",
+      "expectedIntent": "why_relevant"
+    },
+    {
+      "id": "M30",
+      "q": "నాకు పరీక్షల గురించి చాలా భయంగా ఉంది.",
+      "expectedType": "GUIDANCE",
+      "expectedIntent": null
+    }
+  ]
+}

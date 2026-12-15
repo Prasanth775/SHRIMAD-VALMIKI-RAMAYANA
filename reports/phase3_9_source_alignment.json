@@ -1,0 +1,606 @@
+{
+  "totalSampled": 60,
+  "allInCorpus": true,
+  "records": [
+    {
+      "id": "U39_E01",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_E02",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "shlokaRef": "6.107.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Then, exhausted in battle and standing in deep thought on the field, Rama beheld Ravana standing before him, ready for combat."
+    },
+    {
+      "id": "U39_E03",
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "shlokaRef": "4.18.18",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Understand this as the reason why you have been slain by me: you lived with your living brother's wife, abandoning the eternal law of righteousness."
+    },
+    {
+      "id": "U39_E04",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E05",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_E07",
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.48",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Have you provided for their livelihood by protecting them and removing hardships? A king must guard everyone in his realm according to dharma."
+    },
+    {
+      "id": "U39_E09",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.3",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy."
+    },
+    {
+      "id": "U39_E10",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "shlokaRef": "3.37.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare."
+    },
+    {
+      "id": "U39_E11",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E13",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "shlokaRef": "1.26.5",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared."
+    },
+    {
+      "id": "U39_E15",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Approaching Lakshmana, his dear brother and devoted friend, self-possessed Rama, upholding courage, spoke these gentle words."
+    },
+    {
+      "id": "U39_E16",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_E17",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "shlokaRef": "6.107.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Then, exhausted in battle and standing in deep thought on the field, Rama beheld Ravana standing before him, ready for combat."
+    },
+    {
+      "id": "U39_E18",
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "shlokaRef": "4.18.18",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Understand this as the reason why you have been slain by me: you lived with your living brother's wife, abandoning the eternal law of righteousness."
+    },
+    {
+      "id": "U39_E19",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E20",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_E22",
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.48",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Have you provided for their livelihood by protecting them and removing hardships? A king must guard everyone in his realm according to dharma."
+    },
+    {
+      "id": "U39_E24",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.3",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy."
+    },
+    {
+      "id": "U39_E25",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "shlokaRef": "3.37.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare."
+    },
+    {
+      "id": "U39_E26",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E28",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "shlokaRef": "1.26.5",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared."
+    },
+    {
+      "id": "U39_E30",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Approaching Lakshmana, his dear brother and devoted friend, self-possessed Rama, upholding courage, spoke these gentle words."
+    },
+    {
+      "id": "U39_E31",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_E32",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "shlokaRef": "6.107.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Then, exhausted in battle and standing in deep thought on the field, Rama beheld Ravana standing before him, ready for combat."
+    },
+    {
+      "id": "U39_E33",
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "shlokaRef": "4.18.18",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Understand this as the reason why you have been slain by me: you lived with your living brother's wife, abandoning the eternal law of righteousness."
+    },
+    {
+      "id": "U39_E34",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E35",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_E37",
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.48",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Have you provided for their livelihood by protecting them and removing hardships? A king must guard everyone in his realm according to dharma."
+    },
+    {
+      "id": "U39_E39",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.3",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy."
+    },
+    {
+      "id": "U39_E40",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "shlokaRef": "3.37.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare."
+    },
+    {
+      "id": "U39_E41",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E43",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "shlokaRef": "1.26.5",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared."
+    },
+    {
+      "id": "U39_E45",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Approaching Lakshmana, his dear brother and devoted friend, self-possessed Rama, upholding courage, spoke these gentle words."
+    },
+    {
+      "id": "U39_E46",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_E47",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "shlokaRef": "6.107.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Then, exhausted in battle and standing in deep thought on the field, Rama beheld Ravana standing before him, ready for combat."
+    },
+    {
+      "id": "U39_E48",
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "shlokaRef": "4.18.18",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Understand this as the reason why you have been slain by me: you lived with your living brother's wife, abandoning the eternal law of righteousness."
+    },
+    {
+      "id": "U39_E49",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E50",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_E52",
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.48",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Have you provided for their livelihood by protecting them and removing hardships? A king must guard everyone in his realm according to dharma."
+    },
+    {
+      "id": "U39_E54",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.3",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy."
+    },
+    {
+      "id": "U39_E55",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "shlokaRef": "3.37.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare."
+    },
+    {
+      "id": "U39_E56",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "shlokaRef": "1.42.13",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years."
+    },
+    {
+      "id": "U39_E58",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "shlokaRef": "1.26.5",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared."
+    },
+    {
+      "id": "U39_E60",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.2",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Approaching Lakshmana, his dear brother and devoted friend, self-possessed Rama, upholding courage, spoke these gentle words."
+    },
+    {
+      "id": "U39_TS01",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_TS02",
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "shlokaRef": "4.30.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With Sugriva having entered his palace and the sky freed from rain-clouds, Rama spent those rainy nights tormented by longing for Sita and grief at her absence."
+    },
+    {
+      "id": "U39_TS04",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?"
+    },
+    {
+      "id": "U39_TS05",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_TS06",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?"
+    },
+    {
+      "id": "U39_TS08",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "shlokaRef": "2.22.3",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Suppressing anger and grief, relying on steadfast fortitude alone, casting aside humiliation, embrace supreme joy."
+    },
+    {
+      "id": "U39_TS11",
+      "incidentId": "INC_054",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "shlokaRef": "2.112.26",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Giving his solemn word thus, Rama embraced Bharata with deep affection and also embraced Shatrughna, then reaffirmed his commitment to return."
+    },
+    {
+      "id": "U39_TS12",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?"
+    },
+    {
+      "id": "U39_TS13",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "shlokaRef": "5.13.52",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "As long as I do not see the renowned Sita, wife of Rama, I shall continue searching this city of Lanka again and again."
+    },
+    {
+      "id": "U39_TS14",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "shlokaRef": "1.26.5",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "For the welfare of cows and the learned, for the welfare of the land, and to execute the command of you whose greatness is immeasurable, O Vishvamitra, I am fully prepared."
+    },
+    {
+      "id": "U39_TS15",
+      "incidentId": "EVT_BALA_002",
+      "kanda": "Bala Kanda",
+      "sarga": "2",
+      "shlokaRef": "1.2.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "O hunter, may you never achieve lasting renown, since you have slain one of this loving pair of Krauncha birds infatuated with joy."
+    },
+    {
+      "id": "U39_TS16",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "shlokaRef": "1.22.12",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Receive these sacred mantras, Bala and Atibala; by mastering them, neither fatigue, nor illness, nor deterioration of vigor shall ever touch you."
+    },
+    {
+      "id": "U39_TS17",
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "shlokaRef": "4.30.1",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "With Sugriva having entered his palace and the sky freed from rain-clouds, Rama spent those rainy nights tormented by longing for Sita and grief at her absence."
+    },
+    {
+      "id": "U39_TS19",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?"
+    },
+    {
+      "id": "U39_TS20",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "shlokaRef": "3.46.32",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "'O auspicious one, why do you wander alone in these dreadful forests frequented by rakshasas?' — thus was Vaidehi praised by the wicked-minded Ravana."
+    },
+    {
+      "id": "U39_TS21",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "shlokaRef": "2.100.15",
+      "inCorpus": true,
+      "verificationStatus": "Verified",
+      "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?"
+    }
+  ]
+}

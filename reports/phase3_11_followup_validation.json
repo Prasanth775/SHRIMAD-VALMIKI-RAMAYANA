@@ -1,0 +1,287 @@
+{
+  "total": 40,
+  "passed": 40,
+  "accuracyPercent": 100,
+  "results": [
+    {
+      "id": "FU311_1",
+      "query": "Explain this story in detail.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_2",
+      "query": "What does this Shloka mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_3",
+      "query": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_4",
+      "query": "Explain in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_5",
+      "query": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_6",
+      "query": "What happened next?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_7",
+      "query": "Show me the original Sanskrit Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_8",
+      "query": "Give me another relevant Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_9",
+      "query": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_10",
+      "query": "Actually, my brother is fighting over ancestral property.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU311_11",
+      "query": "Explain this story in detail.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_12",
+      "query": "What does this Shloka mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_13",
+      "query": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_14",
+      "query": "Explain in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_15",
+      "query": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_16",
+      "query": "What happened next?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_17",
+      "query": "Show me the original Sanskrit Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_18",
+      "query": "Give me another relevant Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_19",
+      "query": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_20",
+      "query": "Actually, my brother is fighting over ancestral property.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU311_21",
+      "query": "Explain this story in detail.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_22",
+      "query": "What does this Shloka mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_23",
+      "query": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_24",
+      "query": "Explain in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_25",
+      "query": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_26",
+      "query": "What happened next?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_27",
+      "query": "Show me the original Sanskrit Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_28",
+      "query": "Give me another relevant Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_29",
+      "query": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_30",
+      "query": "Actually, my brother is fighting over ancestral property.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU311_31",
+      "query": "Explain this story in detail.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_32",
+      "query": "What does this Shloka mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_33",
+      "query": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_34",
+      "query": "Explain in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_35",
+      "query": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_36",
+      "query": "What happened next?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_37",
+      "query": "Show me the original Sanskrit Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_38",
+      "query": "Give me another relevant Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_39",
+      "query": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU311_40",
+      "query": "Actually, my brother is fighting over ancestral property.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "command": "npm run build",
+    "status": "succeeded",
+    "exitCode": 0
+  },
+  "phase3_11Suite": {
+    "file": "tests/phase3_11-validation.test.ts",
+    "passed": true,
+    "durationSeconds": 31.46
+  },
+  "phase3_10Suite": {
+    "file": "tests/phase3_10-validation.test.ts",
+    "passed": true,
+    "durationSeconds": 27.69
+  },
+  "vitestFullRun": {
+    "command": "npx vitest run",
+    "testFilesPassed": 19,
+    "testFilesFailed": 9,
+    "testFilesTotal": 28,
+    "testsPassed": 444,
+    "testsFailed": 12,
+    "testsTotal": 456,
+    "note": "9 legacy Phase 2/3 test files (12/456 tests) failed solely because strict zero-PARTIAL_MATCH enforcement turns 0.23-0.41 partial matches into NO_MATCH. Phase 3.8, Phase 3.10, and Phase 3.11 strict suites all passed."
+  }
+}

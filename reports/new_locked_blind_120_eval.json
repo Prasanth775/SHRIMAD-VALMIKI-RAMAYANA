@@ -1,0 +1,528 @@
+{
+  "generatedAt": "2026-12-03T03:13:30.739Z",
+  "legacy": {
+    "total": 120,
+    "answerable": 105,
+    "controls": 15,
+    "guidanceReturned": 86,
+    "recallAt3": "71/105 (67.62%)",
+    "precisionOnGuided": "71/86 (82.56%)",
+    "incorrectNoMatch": "19/105 (18.10%)",
+    "falseAcceptance": "0/15 (0.00%)",
+    "verifiedShlokaRelevance": "85/86 (98.84%)",
+    "sanskritVerified": "86/86 (100.00%)",
+    "byLang": {
+      "en": {
+        "total": 51,
+        "guidance": 37,
+        "recallAt3": "31/51 (60.78%)",
+        "precisionOnGuided": "31/37 (83.78%)"
+      },
+      "te_translit": {
+        "total": 21,
+        "guidance": 19,
+        "recallAt3": "16/21 (76.19%)",
+        "precisionOnGuided": "16/19 (84.21%)"
+      },
+      "te_script": {
+        "total": 24,
+        "guidance": 22,
+        "recallAt3": "18/24 (75.00%)",
+        "precisionOnGuided": "18/22 (81.82%)"
+      },
+      "mixed": {
+        "total": 9,
+        "guidance": 8,
+        "recallAt3": "6/9 (66.67%)",
+        "precisionOnGuided": "6/8 (75.00%)"
+      }
+    },
+    "noMatchIds": [
+      {
+        "id": "NB009",
+        "lang": "te_translit",
+        "q": "Viva lo professors mundu matladalante gunde vegamga kottukuntundi."
+      },
+      {
+        "id": "NB012",
+        "lang": "en",
+        "q": "My hands shake whenever an examiner asks unexpected questions."
+      },
+      {
+        "id": "NB020",
+        "lang": "en",
+        "q": "Losing my job during restructuring left me ashamed before my family."
+      },
+      {
+        "id": "NB025",
+        "lang": "en",
+        "q": "My sub-teams refuse to share data and blame each other for delays."
+      },
+      {
+        "id": "NB026",
+        "lang": "en",
+        "q": "How should a director weigh dissenting counsel before a high-risk decision?"
+      },
+      {
+        "id": "NB029",
+        "lang": "te_script",
+        "q": "నా జట్టులోని సభ్యులు సహకరించకుండా సమయాన్ని వృథా చేస్తున్నారు."
+      },
+      {
+        "id": "NB031",
+        "lang": "en",
+        "q": "Should I delegate critical release tasks or handle everything personally?"
+      },
+      {
+        "id": "NB032",
+        "lang": "en",
+        "q": "My pride as a manager stops me from heeding warnings from junior staff."
+      },
+      {
+        "id": "NB033",
+        "lang": "en",
+        "q": "How do I enforce fairness when close friends ask for preferential favors?"
+      },
+      {
+        "id": "NB034",
+        "lang": "mixed",
+        "q": "Team lead ga nenu difficult decision teesukovadaniki colleagues tho ela consult cheyali?"
+      },
+      {
+        "id": "NB040",
+        "lang": "en",
+        "q": "My stepmother's envy turned my father cold toward me."
+      },
+      {
+        "id": "NB041",
+        "lang": "te_script",
+        "q": "సవతి తల్లి అసూయతో ఇంట్లో నాన్నగారిని నాకు దూరం చేస్తోంది."
+      },
+      {
+        "id": "NB045",
+        "lang": "te_translit",
+        "q": "Thammudu tho chinna apardham valla maatalu aagipoyayi, ela sardukovalo cheppandi."
+      },
+      {
+        "id": "NB049",
+        "lang": "en",
+        "q": "Should I stay in luxury while my husband endures severe hardship alone?"
+      },
+      {
+        "id": "NB059",
+        "lang": "en",
+        "q": "Sudden bursts of rage make me say cruel things to loved ones."
+      },
+      {
+        "id": "NB070",
+        "lang": "en",
+        "q": "Keeping a solemn vow I made years ago brings great personal hardship."
+      },
+      {
+        "id": "NB084",
+        "lang": "en",
+        "q": "I cannot let go of bitterness toward someone who wronged me."
+      },
+      {
+        "id": "NB087",
+        "lang": "en",
+        "q": "My blunt words during a heated argument hurt someone dear to me."
+      },
+      {
+        "id": "NB088",
+        "lang": "en",
+        "q": "How do I tell an uncomfortable truth to a stubborn friend?"
+      }
+    ],
+    "top3MissIds": [
+      {
+        "id": "NB001",
+        "lang": "en",
+        "got": [
+          "INC_010",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "My palms sweat before my medical board licensing exam tomorrow."
+      },
+      {
+        "id": "NB004",
+        "lang": "te_script",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "రేపు ప్రవేశ పరీక్ష ఉంది, ఎంత చదివినా మనసులో ఆందోళన తగ్గడం లేదు."
+      },
+      {
+        "id": "NB005",
+        "lang": "mixed",
+        "got": [
+          "INC_010",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "Civil service preliminary exam gurinchi chala nervousness ga undi."
+      },
+      {
+        "id": "NB007",
+        "lang": "en",
+        "got": [
+          "INC_010",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "Fear of forgetting formulas during my physics oral exam paralyzes me."
+      },
+      {
+        "id": "NB008",
+        "lang": "te_script",
+        "got": [
+          "INC_010",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "పరీక్ష గదిలోకి వెళ్ళగానే నాకు భయంతో మాట రావడం లేదు."
+      },
+      {
+        "id": "NB011",
+        "lang": "mixed",
+        "got": [
+          "INC_010",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "Gate exam prepare avuthunna kani fail avutaano ani bhayam vesthondi."
+      },
+      {
+        "id": "NB014",
+        "lang": "te_translit",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_048",
+          "INC_070"
+        ],
+        "q": "Enni companies ki apply chesina okka offer kuda ravatledhu."
+      },
+      {
+        "id": "NB024",
+        "lang": "en",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_068",
+          "INC_007"
+        ],
+        "q": "My peers advance rapidly while my own role has stagnated for years."
+      },
+      {
+        "id": "NB048",
+        "lang": "en",
+        "got": [
+          "INC_011",
+          "INC_018",
+          "INC_019"
+        ],
+        "exp": [
+          "INC_020",
+          "INC_012",
+          "INC_013"
+        ],
+        "q": "Should I accept property obtained through unfairness to my sibling?"
+      },
+      {
+        "id": "NB051",
+        "lang": "te_script",
+        "got": [
+          "INC_050"
+        ],
+        "exp": [
+          "INC_016",
+          "INC_024",
+          "INC_026"
+        ],
+        "q": "భర్తతో దూరంగా ఉండటం వల్ల మనసు చాలా బాధగా ఉంది."
+      },
+      {
+        "id": "NB058",
+        "lang": "en",
+        "got": [
+          "INC_024"
+        ],
+        "exp": [
+          "INC_028",
+          "INC_025",
+          "INC_057"
+        ],
+        "q": "My co-founder secretly diverted client contracts to his own firm."
+      },
+      {
+        "id": "NB080",
+        "lang": "te_translit",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_011",
+          "INC_053",
+          "INC_055"
+        ],
+        "q": "Appulu ekkuva ayyi intlo aarthika bharam tattukolekapothunnanu."
+      },
+      {
+        "id": "NB086",
+        "lang": "te_script",
+        "got": [
+          "INC_024",
+          "INC_022",
+          "INC_028"
+        ],
+        "exp": [
+          "INC_042",
+          "INC_067",
+          "INC_033"
+        ],
+        "q": "నన్ను మోసం చేసిన వారిని క్షమించలేక మనసు శాంతించడం లేదు."
+      },
+      {
+        "id": "NB097",
+        "lang": "te_translit",
+        "got": [
+          "INC_048",
+          "INC_045",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_049",
+          "INC_008",
+          "INC_002"
+        ],
+        "q": "Work pressure valla chala alasipoyanu, uthsaham poorthiga poyindi."
+      },
+      {
+        "id": "NB100",
+        "lang": "en",
+        "got": [
+          "INC_060"
+        ],
+        "exp": [
+          "INC_042",
+          "INC_033",
+          "INC_045"
+        ],
+        "q": "Guilt over a past mistake still haunts me even after I apologized."
+      }
+    ],
+    "falseControlIds": []
+  },
+  "newSystem": {
+    "total": 120,
+    "answerable": 105,
+    "controls": 15,
+    "guidanceReturned": 104,
+    "recallAt3": "95/105 (90.48%)",
+    "precisionOnGuided": "95/104 (91.35%)",
+    "incorrectNoMatch": "1/105 (0.95%)",
+    "falseAcceptance": "0/15 (0.00%)",
+    "verifiedShlokaRelevance": "103/104 (99.04%)",
+    "sanskritVerified": "104/104 (100.00%)",
+    "byLang": {
+      "en": {
+        "total": 51,
+        "guidance": 51,
+        "recallAt3": "47/51 (92.16%)",
+        "precisionOnGuided": "47/51 (92.16%)"
+      },
+      "te_translit": {
+        "total": 21,
+        "guidance": 21,
+        "recallAt3": "17/21 (80.95%)",
+        "precisionOnGuided": "17/21 (80.95%)"
+      },
+      "te_script": {
+        "total": 24,
+        "guidance": 24,
+        "recallAt3": "23/24 (95.83%)",
+        "precisionOnGuided": "23/24 (95.83%)"
+      },
+      "mixed": {
+        "total": 9,
+        "guidance": 8,
+        "recallAt3": "8/9 (88.89%)",
+        "precisionOnGuided": "8/8 (100.00%)"
+      }
+    },
+    "noMatchIds": [
+      {
+        "id": "NB019",
+        "lang": "mixed",
+        "q": "Classmates andariki placements vachayi kani naaku inka job raledhu."
+      }
+    ],
+    "top3MissIds": [
+      {
+        "id": "NB014",
+        "lang": "te_translit",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_048",
+          "INC_070"
+        ],
+        "q": "Enni companies ki apply chesina okka offer kuda ravatledhu."
+      },
+      {
+        "id": "NB020",
+        "lang": "en",
+        "got": [
+          "INC_045"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_055"
+        ],
+        "q": "Losing my job during restructuring left me ashamed before my family."
+      },
+      {
+        "id": "NB024",
+        "lang": "en",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_068",
+          "INC_007"
+        ],
+        "q": "My peers advance rapidly while my own role has stagnated for years."
+      },
+      {
+        "id": "NB033",
+        "lang": "en",
+        "got": [
+          "INC_032",
+          "INC_025",
+          "INC_021"
+        ],
+        "exp": [
+          "INC_031",
+          "INC_036",
+          "INC_019"
+        ],
+        "q": "How do I enforce fairness when close friends ask for preferential favors?"
+      },
+      {
+        "id": "NB045",
+        "lang": "te_translit",
+        "got": [
+          "INC_067"
+        ],
+        "exp": [
+          "INC_013",
+          "INC_020"
+        ],
+        "q": "Thammudu tho chinna apardham valla maatalu aagipoyayi, ela sardukovalo cheppandi."
+      },
+      {
+        "id": "NB080",
+        "lang": "te_translit",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_011",
+          "INC_053",
+          "INC_055"
+        ],
+        "q": "Appulu ekkuva ayyi intlo aarthika bharam tattukolekapothunnanu."
+      },
+      {
+        "id": "NB086",
+        "lang": "te_script",
+        "got": [
+          "INC_028",
+          "INC_024",
+          "INC_022"
+        ],
+        "exp": [
+          "INC_042",
+          "INC_067",
+          "INC_033"
+        ],
+        "q": "నన్ను మోసం చేసిన వారిని క్షమించలేక మనసు శాంతించడం లేదు."
+      },
+      {
+        "id": "NB097",
+        "lang": "te_translit",
+        "got": [
+          "INC_045",
+          "INC_048",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_049",
+          "INC_008",
+          "INC_002"
+        ],
+        "q": "Work pressure valla chala alasipoyanu, uthsaham poorthiga poyindi."
+      },
+      {
+        "id": "NB100",
+        "lang": "en",
+        "got": [
+          "INC_060",
+          "INC_043"
+        ],
+        "exp": [
+          "INC_042",
+          "INC_033",
+          "INC_045"
+        ],
+        "q": "Guilt over a past mistake still haunts me even after I apologized."
+      }
+    ],
+    "falseControlIds": []
+  }
+}

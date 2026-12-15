@@ -1,0 +1,26 @@
+{
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "command": "npm run build",
+    "status": "succeeded",
+    "exitCode": 0
+  },
+  "phase3_10Suite": {
+    "file": "tests/phase3_10-validation.test.ts",
+    "passed": true
+  },
+  "vitestFullRun": {
+    "command": "npx vitest run",
+    "testFilesPassed": 17,
+    "testFilesFailed": 10,
+    "testFilesTotal": 27,
+    "testsPassed": 442,
+    "testsFailed": 13,
+    "testsTotal": 455,
+    "note": "10 legacy Phase 2/3 test files (13/455 tests) failed because strict removal of PARTIAL_MATCH turned 0.23-0.41 partial matches into NO_MATCH."
+  }
+}

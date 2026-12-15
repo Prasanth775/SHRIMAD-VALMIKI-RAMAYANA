@@ -1,0 +1,57 @@
+{
+  "totalEvaluated": 150,
+  "inDomainUnderstoodCount": 150,
+  "v066TeluguFixVerified": true,
+  "v066Details": {
+    "id": "V066",
+    "language": "telugu_script",
+    "category": "workplace_challenges",
+    "question": "ఆఫీసులో నా కష్టానికి గుర్తింపు రావడం లేదు, నిరాశగా ఉంది.",
+    "responseType": "GUIDANCE",
+    "situationType": "job_rejection",
+    "topIncidentId": "INC_050",
+    "shlokaRef": "4.30.1",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "classification": "FULL_PASS",
+    "dimensions": {
+      "A_intent": true,
+      "B_relevance": true,
+      "C_authenticity": true,
+      "D_shlokaExists": true,
+      "E_shlokaAlign": true,
+      "F_translation": true,
+      "G_lesson": true,
+      "H_language": true,
+      "I_complete": true,
+      "J_honestAbstention": true
+    },
+    "notes": []
+  },
+  "v077Details": {
+    "id": "V077",
+    "language": "telugu_translit",
+    "category": "education_exam",
+    "question": "Moodu sarlu try chesina exam pass kaledhu, malli chadavalante bhayam.",
+    "responseType": "GUIDANCE",
+    "situationType": "repeated_failure_perseverance",
+    "topIncidentId": "INC_010",
+    "shlokaRef": "1.22.12",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "classification": "FALSE_MATCH",
+    "dimensions": {
+      "A_intent": true,
+      "B_relevance": false,
+      "C_authenticity": true,
+      "D_shlokaExists": true,
+      "E_shlokaAlign": false,
+      "F_translation": true,
+      "G_lesson": true,
+      "H_language": true,
+      "I_complete": true,
+      "J_honestAbstention": true
+    },
+    "notes": [
+      "Unrelated/superficial match: INC_010 (Sage Viswamitra teaches sacred mental disciplines to Rama an)"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": "v2.0.0",
+  "timestamp": "2026-12-01T13:43:55.393Z",
+  "trainingDurationMs": 181,
+  "note": "MLP is an engineered-feature 14->16->8->1 MLP over pair similarity/compatibility features, distinct from an end-to-end Transformer Cross-Encoder.",
+  "datasetSizes": {
+    "train": 91,
+    "val": 24,
+    "test": 20
+  },
+  "models": {
+    "logistic_regression": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        }
+      },
+      "test": {
+        "accuracy": 0.95,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "confusionMatrix": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 15,
+          "fn": 1
+        }
+      }
+    },
+    "mlp_engineered_features": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        }
+      },
+      "test": {
+        "accuracy": 0.9,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.75,
+        "confusionMatrix": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 15,
+          "fn": 2
+        }
+      }
+    },
+    "boosted_stumps": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        }
+      },
+      "test": {
+        "accuracy": 0.95,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "confusionMatrix": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 15,
+          "fn": 1
+        }
+      }
+    }
+  }
+}

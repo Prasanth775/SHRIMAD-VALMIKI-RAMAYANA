@@ -1,0 +1,222 @@
+[
+  {
+    "id": "P3_01",
+    "incidentId": "INC_010",
+    "kanda": "Bala Kanda",
+    "sarga": "22",
+    "shlokaRef": "1.22.12",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "maṃtra grāmam gṛhāṇa tvam balām atibalām tathā |na śramo na "
+  },
+  {
+    "id": "P3_02",
+    "incidentId": "INC_042",
+    "kanda": "Ayodhya Kanda",
+    "sarga": "22",
+    "shlokaRef": "2.22.3",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "nigṛhya roṣaṃ śokaṃ ca khairyamāśritya kevalam |avamānam nir"
+  },
+  {
+    "id": "P3_03",
+    "incidentId": "INC_010",
+    "kanda": "Bala Kanda",
+    "sarga": "22",
+    "shlokaRef": "1.22.12",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "maṃtra grāmam gṛhāṇa tvam balām atibalām tathā |na śramo na "
+  },
+  {
+    "id": "P3_04",
+    "incidentId": "INC_010",
+    "kanda": "Bala Kanda",
+    "sarga": "22",
+    "shlokaRef": "1.22.12",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "maṃtra grāmam gṛhāṇa tvam balām atibalām tathā |na śramo na "
+  },
+  {
+    "id": "P3_05",
+    "incidentId": "INC_011",
+    "kanda": "Ayodhya Kanda",
+    "sarga": "100",
+    "shlokaRef": "2.100.15",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "iṣvastravarasampannamarthaśāstraviśāradam |sudhanvānamupādhy"
+  },
+  {
+    "id": "P3_06",
+    "incidentId": "INC_012",
+    "kanda": "Ayodhya Kanda",
+    "sarga": "19",
+    "shlokaRef": "2.19.1",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "DIRECT_MATCH",
+    "iastSample": "tat apriyam amitraghnaḥ vacanam maraṇa upamam |śrutvā na viv"
+  },
+  {
+    "id": "P3_07",
+    "incidentId": "INC_022",
+    "kanda": "Kishkindha Kanda",
+    "sarga": "5",
+    "shlokaRef": "4.5.17",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "anyonyam abhivīkṣantau na tṛptim abhijagmatuḥ |tvam vayasyo'"
+  },
+  {
+    "id": "P3_08",
+    "incidentId": "INC_022",
+    "kanda": "Kishkindha Kanda",
+    "sarga": "5",
+    "shlokaRef": "4.5.17",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "DIRECT_MATCH",
+    "iastSample": "anyonyam abhivīkṣantau na tṛptim abhijagmatuḥ |tvam vayasyo'"
+  },
+  {
+    "id": "P3_09",
+    "incidentId": "EVT_BALA_076",
+    "kanda": "Bala Kanda",
+    "sarga": "76",
+    "shlokaRef": "1.76.6",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "brāhmaṇo asi iti pūjyo me viśvāmitra kṛtena ca |tasmāt śakto"
+  },
+  {
+    "id": "P3_10",
+    "incidentId": "EVT_BALA_076",
+    "kanda": "Bala Kanda",
+    "sarga": "76",
+    "shlokaRef": "1.76.6",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "brāhmaṇo asi iti pūjyo me viśvāmitra kṛtena ca |tasmāt śakto"
+  },
+  {
+    "id": "P3_11",
+    "incidentId": "INC_010",
+    "kanda": "Bala Kanda",
+    "sarga": "22",
+    "shlokaRef": "1.22.12",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "maṃtra grāmam gṛhāṇa tvam balām atibalām tathā |na śramo na "
+  },
+  {
+    "id": "P3_12",
+    "incidentId": "INC_010",
+    "kanda": "Bala Kanda",
+    "sarga": "22",
+    "shlokaRef": "1.22.12",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "maṃtra grāmam gṛhāṇa tvam balām atibalām tathā |na śramo na "
+  },
+  {
+    "id": "P3_13",
+    "incidentId": "INC_057",
+    "kanda": "Bala Kanda",
+    "sarga": "26",
+    "shlokaRef": "1.26.5",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "go brāhmaṇa hitārthāya deśasya ca hitāya ca |tava caiva apra"
+  },
+  {
+    "id": "P3_14",
+    "incidentId": "INC_057",
+    "kanda": "Bala Kanda",
+    "sarga": "26",
+    "shlokaRef": "1.26.5",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "go brāhmaṇa hitārthāya deśasya ca hitāya ca |tava caiva apra"
+  },
+  {
+    "id": "P3_15",
+    "incidentId": "INC_048",
+    "kanda": "Yuddha Kanda",
+    "sarga": "107",
+    "shlokaRef": "6.107.1",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "|| ādityahṛdayaprārambhaḥ ||tato yuddhapariśrantaṃ samare ci"
+  },
+  {
+    "id": "P3_16",
+    "incidentId": "INC_048",
+    "kanda": "Yuddha Kanda",
+    "sarga": "107",
+    "shlokaRef": "6.107.1",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "|| ādityahṛdayaprārambhaḥ ||tato yuddhapariśrantaṃ samare ci"
+  },
+  {
+    "id": "P3_17",
+    "incidentId": "INC_011",
+    "kanda": "Ayodhya Kanda",
+    "sarga": "100",
+    "shlokaRef": "2.100.15",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "iṣvastravarasampannamarthaśāstraviśāradam |sudhanvānamupādhy"
+  },
+  {
+    "id": "P3_18",
+    "incidentId": "INC_011",
+    "kanda": "Ayodhya Kanda",
+    "sarga": "100",
+    "shlokaRef": "2.100.15",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "iṣvastravarasampannamarthaśāstraviśāradam |sudhanvānamupādhy"
+  },
+  {
+    "id": "P3_19",
+    "incidentId": "INC_048",
+    "kanda": "Yuddha Kanda",
+    "sarga": "107",
+    "shlokaRef": "6.107.1",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "|| ādityahṛdayaprārambhaḥ ||tato yuddhapariśrantaṃ samare ci"
+  },
+  {
+    "id": "P3_20",
+    "incidentId": "INC_049",
+    "kanda": "Sundara Kanda",
+    "sarga": "13",
+    "shlokaRef": "5.13.52",
+    "inCorpus": true,
+    "verificationStatus": "Verified",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "iastSample": "dhyāna śokā parīta ātmā cintayām āsa vānaraḥ |yāvat sītām na"
+  }
+]

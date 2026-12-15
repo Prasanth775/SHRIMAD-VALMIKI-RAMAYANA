@@ -1,0 +1,20 @@
+{
+  "partialMatchLocationsFound": {
+    "lib": [
+      "lib/phase2/contextual-ranker.ts (PARTIAL_MATCH category, threshold 0.23, passesThreshold check)",
+      "lib/phase3/response-validator.ts (PARTIAL_RELEVANCE decision)"
+    ],
+    "tests": [
+      "tests/phase3_8-validation.test.ts (reports PARTIAL_MATCH separately)"
+    ]
+  },
+  "hardcodingCheck": {
+    "fixedQuestionToIncidentMappings": 0,
+    "testIdExceptions": 0,
+    "hardcodedAnswers": 0
+  },
+  "architecturalFindings": [
+    "Under Phase 3.9 strict EXACT_MATCH policy (rejecting PARTIAL_MATCH), 118/245 (48.2%) answerable questions drop to NO_MATCH because contextualScore falls in 0.23-0.41 when modern institutional terms lack literal overlap with ancient Valmiki Sarga text.",
+    "checkNotInValmikiSource() in lib/nlp/question-understanding.ts missed Bhagavad Gita cross-scripture requests (OOD39_45) and false Valmiki factual assumptions (OOD39_43 Sita as Ravana's daughter, OOD39_44 Jambavan older than Brahma)."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-09T10:00:34.885Z",
+  "strictLocalOnly": true,
+  "sourcesEvaluated": [
+    {
+      "source": "data/ValmikiRamayana/*.json",
+      "role": "Immutable Sanskrit source corpus",
+      "totalRows": 22742,
+      "uniqueCoordinates": 22681,
+      "duplicateRows": 61,
+      "translationsIncluded": 0
+    },
+    {
+      "source": "lib/phase2/incident-understanding.ts (supportingShlokaEvidence + primary)",
+      "role": "Verified EN/TE shloka translations matched by Kanda.Sarga.Shloka",
+      "exactCoordinatesYielded": {
+        "en": 77,
+        "te": 77
+      }
+    },
+    {
+      "source": "lib/knowledge/factual-knowledge-base.ts (FACTUAL_EVENTS_KNOWLEDGE_BASE)",
+      "role": "Verified single-verse EN/TE translations with Sanskrit overlap >= 0.55",
+      "newExactCoordinatesAdded": 2
+    },
+    {
+      "source": "data/translations/{lang}_authoring.json (single-ref approved shlokaMeaning)",
+      "role": "Approved shlokaMeaning translations across 10 languages",
+      "exactCoordinatesYieldedPerNonEnTeLang": 77
+    },
+    {
+      "source": "data/ValmikiRamayanaSupplement/*.json",
+      "role": "Supplemental Sanskrit-only verses (no translations present)",
+      "translationsIncluded": 0
+    }
+  ]
+}

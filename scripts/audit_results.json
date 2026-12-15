@@ -1,0 +1,2363 @@
+[
+  {
+    "qNum": 1,
+    "question": "I am afraid of failing in life.",
+    "expectedProblem": "ANTICIPATORY_FEAR_FAILURE",
+    "classifiedProblem": "ANTICIPATORY_FEAR_FAILURE",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_002",
+        "score": 0.8,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.725,
+        "isHN": false
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.325,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_002",
+        "catId": "CAT_002",
+        "incidentTitle": "Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP001",
+        "catId": "CAT_003",
+        "incidentTitle": "Hanuman Resolves the Agonizing Dilemma of Reporting Bad News",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.18",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 2,
+    "question": "I lack self-confidence and feel like a failure.",
+    "expectedProblem": "LACK_CONFIDENCE_SELF",
+    "classifiedProblem": "LACK_CONFIDENCE_SELF",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP003",
+        "score": 0.75,
+        "isHN": false
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.55,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.35,
+        "isHN": false
+      },
+      {
+        "id": "CAT_002",
+        "score": 0.4,
+        "isHN": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_002",
+        "catId": "CAT_002",
+        "incidentTitle": "Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP003",
+        "catId": "CAT_001",
+        "incidentTitle": "Jambavan Awakens Hanuman's Awareness of His Inherent Strength",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "66",
+        "shlokaRef": "4.66.7",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 3,
+    "question": "I am scared of an upcoming exam.",
+    "expectedProblem": "EXAM_ANXIETY",
+    "classifiedProblem": "EXAM_ANXIETY",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_010",
+        "score": 0.975,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.675,
+        "isHN": false
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_070",
+        "score": 0.575,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_010",
+        "catId": "CAT_010",
+        "incidentTitle": "Viswamitra Initiates Rama and Lakshmana into Bala and Atibala Mantras",
+        "kanda": "Bala Kanda",
+        "sargas": "22",
+        "shlokaRef": "1.22.12",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_045",
+        "catId": "CAT_045",
+        "incidentTitle": "Vanaras Overcome Despair and Renew Determination at the Ocean",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "56",
+        "shlokaRef": "4.56.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 4,
+    "question": "naaku bhayam ga undhi exam lo fail avutaano",
+    "expectedProblem": "EXAM_ANXIETY",
+    "classifiedProblem": "EXAM_ANXIETY",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_010",
+        "score": 0.975,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.825,
+        "isHN": false
+      },
+      {
+        "id": "CAT_002",
+        "score": 0.8,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.675,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_002",
+        "catId": "CAT_002",
+        "incidentTitle": "Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_010",
+        "catId": "CAT_010",
+        "incidentTitle": "Viswamitra Initiates Rama and Lakshmana into Bala and Atibala Mantras",
+        "kanda": "Bala Kanda",
+        "sargas": "22",
+        "shlokaRef": "1.22.12",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP001",
+        "catId": "CAT_003",
+        "incidentTitle": "Hanuman Resolves the Agonizing Dilemma of Reporting Bad News",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.18",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 5,
+    "question": "I studied hard but still failed my exam.",
+    "expectedProblem": "EXAM_FAILURE_PAST",
+    "classifiedProblem": "EXAM_FAILURE_PAST",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_010",
+        "score": 0.975,
+        "isHN": true
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.7,
+        "isHN": true
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.675,
+        "isHN": true
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_070",
+        "score": 0.65,
+        "isHN": true
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 6,
+    "question": "My friends got jobs but I am still unemployed.",
+    "expectedProblem": "SOCIAL_COMPARISON_PEERS",
+    "classifiedProblem": "SOCIAL_COMPARISON_PEERS",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.475,
+        "isHN": true
+      },
+      {
+        "id": "HP003",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.375,
+        "isHN": false
+      },
+      {
+        "id": "CAT_048",
+        "score": 0.225,
+        "isHN": true
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP008",
+        "catId": "CAT_030",
+        "incidentTitle": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP003",
+        "catId": "CAT_001",
+        "incidentTitle": "Jambavan Awakens Hanuman's Awareness of His Inherent Strength",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "66",
+        "shlokaRef": "4.66.7",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 7,
+    "question": "I cannot find a job despite trying for 2 years.",
+    "expectedProblem": "UNEMPLOYMENT_JOB_SEARCH",
+    "classifiedProblem": "UNEMPLOYMENT_JOB_SEARCH",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.85,
+        "isHN": false
+      },
+      {
+        "id": "CAT_070",
+        "score": 0.55,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.475,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.275,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_049",
+        "catId": "CAT_049",
+        "incidentTitle": "Hanuman's Unmatched Perseverance in Exhaustive Search",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_070",
+        "catId": "CAT_070",
+        "incidentTitle": "Hanuman Conducts an Exhaustive and Methodical Search of Lanka Without Abandoning Effort",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 8,
+    "question": "I got rejected in a job interview again.",
+    "expectedProblem": "CAREER_REJECTION",
+    "classifiedProblem": "CAREER_REJECTION",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.925,
+        "isHN": false
+      },
+      {
+        "id": "CAT_048",
+        "score": 0.725,
+        "isHN": false
+      },
+      {
+        "id": "EVT_YUDDHA_074",
+        "score": 0.675,
+        "isHN": false
+      },
+      {
+        "id": "CAT_050",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.5,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_048",
+        "catId": "CAT_048",
+        "incidentTitle": "Aditya Hridaya Dispels Weariness and Inspires Unshakable Hope",
+        "kanda": "Yuddha Kanda",
+        "sargas": "107",
+        "shlokaRef": "6.107.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_YUDDHA_074",
+        "catId": "EVT_YUDDHA_074",
+        "incidentTitle": "Hanuman Fetches the Sanjeevani Herbs: Resourcefulness and Resilience in Catastrophe",
+        "kanda": "Yuddha Kanda",
+        "sargas": "74",
+        "shlokaRef": "6.74.32",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 9,
+    "question": "I keep trying but never succeed. Repeated failure is breaking me.",
+    "expectedProblem": "REPEATED_FAILURE_EFFORT",
+    "classifiedProblem": "REPEATED_FAILURE_EFFORT",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_070",
+        "score": 0.825,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.8,
+        "isHN": false
+      },
+      {
+        "id": "CAT_002",
+        "score": 0.675,
+        "isHN": false
+      },
+      {
+        "id": "CAT_050",
+        "score": 0.5,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_070",
+        "catId": "CAT_070",
+        "incidentTitle": "Hanuman Conducts an Exhaustive and Methodical Search of Lanka Without Abandoning Effort",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_049",
+        "catId": "CAT_049",
+        "incidentTitle": "Hanuman's Unmatched Perseverance in Exhaustive Search",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 10,
+    "question": "My family depends on me financially and I am struggling.",
+    "expectedProblem": "FAMILY_RESPONSIBILITY",
+    "classifiedProblem": "FAMILY_RESPONSIBILITY",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP005",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_011",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_014",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_016",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_019",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_011",
+        "catId": "CAT_011",
+        "incidentTitle": "Rama's First Inquiries to Bharata Concern the Welfare and Honor of Family",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "100",
+        "shlokaRef": "2.100.15",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_016",
+        "catId": "CAT_016",
+        "incidentTitle": "Sita Articulates the Unification of Personal Devotion and Conjugal Duty",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "27",
+        "shlokaRef": "2.27.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_019",
+        "catId": "CAT_019",
+        "incidentTitle": "Rama Chooses Duty and Father's Honor Over Comfort and Royal Power",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "19",
+        "shlokaRef": "2.19.22",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 11,
+    "question": "My friends betrayed my trust.",
+    "expectedProblem": "BROKEN_TRUST",
+    "classifiedProblem": "BROKEN_TRUST",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP004",
+        "score": 0.75,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.15,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "CAT_022",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_028",
+        "catId": "CAT_028",
+        "incidentTitle": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_021",
+        "catId": "CAT_021",
+        "incidentTitle": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_022",
+        "catId": "CAT_022",
+        "incidentTitle": "Rama and Sugriva Establish Sacred Trust Before the Consecrated Fire",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "5",
+        "shlokaRef": "4.5.17",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 12,
+    "question": "My close friend betrayed me and shared my secrets.",
+    "expectedProblem": "BETRAYAL_FRIEND",
+    "classifiedProblem": "BETRAYAL_FRIEND",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP004",
+        "score": 0.8,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.55,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "CAT_026",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.3,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_021",
+        "catId": "CAT_021",
+        "incidentTitle": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_026",
+        "catId": "CAT_026",
+        "incidentTitle": "Sage Valmiki Provides Fatherly Sanctuary to Abandoned Sita",
+        "kanda": "Uttara Kanda",
+        "sargas": "49",
+        "shlokaRef": "7.49.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP004",
+        "catId": "CAT_023",
+        "incidentTitle": "Ravana Deceitfully Exploits the Sacred Trust of Hospitality to Abduct Sita",
+        "kanda": "Aranya Kanda",
+        "sargas": "46",
+        "shlokaRef": "3.46.34",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 13,
+    "question": "My trusted colleague cheated me at work.",
+    "expectedProblem": "BETRAYAL_FRIEND",
+    "classifiedProblem": "BETRAYAL_FRIEND",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP004",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "CAT_022",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "CAT_058",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_022",
+        "catId": "CAT_022",
+        "incidentTitle": "Rama and Sugriva Establish Sacred Trust Before the Consecrated Fire",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "5",
+        "shlokaRef": "4.5.17",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP004",
+        "catId": "CAT_023",
+        "incidentTitle": "Ravana Deceitfully Exploits the Sacred Trust of Hospitality to Abduct Sita",
+        "kanda": "Aranya Kanda",
+        "sargas": "46",
+        "shlokaRef": "3.46.34",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_028",
+        "catId": "CAT_028",
+        "incidentTitle": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 14,
+    "question": "naa friend naaku droham chesadu",
+    "expectedProblem": "BETRAYAL_FRIEND",
+    "classifiedProblem": "BETRAYAL_FRIEND",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP004",
+        "score": 0.75,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.55,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "CAT_026",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.3,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_021",
+        "catId": "CAT_021",
+        "incidentTitle": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_026",
+        "catId": "CAT_026",
+        "incidentTitle": "Sage Valmiki Provides Fatherly Sanctuary to Abandoned Sita",
+        "kanda": "Uttara Kanda",
+        "sargas": "49",
+        "shlokaRef": "7.49.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP004",
+        "catId": "CAT_023",
+        "incidentTitle": "Ravana Deceitfully Exploits the Sacred Trust of Hospitality to Abduct Sita",
+        "kanda": "Aranya Kanda",
+        "sargas": "46",
+        "shlokaRef": "3.46.34",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 15,
+    "question": "I cannot forgive the person who betrayed me.",
+    "expectedProblem": "FORGIVENESS_DIFFICULT",
+    "classifiedProblem": "FORGIVENESS_DIFFICULT",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP004",
+        "score": 0.75,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "HP005",
+        "score": 0.375,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP004",
+        "catId": "CAT_023",
+        "incidentTitle": "Ravana Deceitfully Exploits the Sacred Trust of Hospitality to Abduct Sita",
+        "kanda": "Aranya Kanda",
+        "sargas": "46",
+        "shlokaRef": "3.46.34",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_028",
+        "catId": "CAT_028",
+        "incidentTitle": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP005",
+        "catId": "CAT_015",
+        "incidentTitle": "Bharata Rebukes Kaikeyi and Refuses Unrighteous Gains in Family Conflict",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "73",
+        "shlokaRef": "2.73.28",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 16,
+    "question": "People insult me and I cannot control my anger.",
+    "expectedProblem": "ANGER_INSULT",
+    "classifiedProblem": "ANGER_INSULT",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP002",
+        "score": 0.775,
+        "isHN": false
+      },
+      {
+        "id": "HP007",
+        "score": 0.4,
+        "isHN": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_043",
+        "score": 0.25,
+        "isHN": true
+      },
+      {
+        "id": "HP008",
+        "score": 0.225,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP002",
+        "catId": "CAT_037",
+        "incidentTitle": "Rama Gently Cools Lakshmana's Blazing Fury and Redirects It Constructively",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "22",
+        "shlokaRef": "2.22.5",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP007",
+        "catId": "CAT_038",
+        "incidentTitle": "Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "shlokaRef": "3.37.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP010",
+        "catId": "CAT_044",
+        "incidentTitle": "Hanuman Exercises Masterful Patience in Ravana's Palace",
+        "kanda": "Sundara Kanda",
+        "sargas": "11",
+        "shlokaRef": "5.11.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 17,
+    "question": "My boss humiliated me in front of my team.",
+    "expectedProblem": "PUBLIC_HUMILIATION",
+    "classifiedProblem": "PUBLIC_HUMILIATION",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_038",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_041",
+        "score": 0.725,
+        "isHN": false
+      },
+      {
+        "id": "HP007",
+        "score": 0.675,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.625,
+        "isHN": false
+      },
+      {
+        "id": "EVT_BALA_049",
+        "score": 0.425,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_038",
+        "catId": "CAT_038",
+        "incidentTitle": "Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "shlokaRef": "3.37.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_041",
+        "catId": "CAT_041",
+        "incidentTitle": "Rama Disarms Parashurama's Wrath with Serene Balance",
+        "kanda": "Bala Kanda",
+        "sargas": "76",
+        "shlokaRef": "1.76.7",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP007",
+        "catId": "CAT_038",
+        "incidentTitle": "Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "shlokaRef": "3.37.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 18,
+    "question": "I get angry very quickly and regret it later.",
+    "expectedProblem": "ANGER_GENERAL",
+    "classifiedProblem": "ANGER_GENERAL",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_049",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_072",
+        "score": 0.475,
+        "isHN": false
+      },
+      {
+        "id": "CAT_060",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.5,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.425,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_049",
+        "catId": "EVT_BALA_049",
+        "incidentTitle": "The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored",
+        "kanda": "Bala Kanda",
+        "sargas": "49",
+        "shlokaRef": "1.49.17",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_060",
+        "catId": "CAT_060",
+        "incidentTitle": "King Nriga's Unintended Transgression and Karmic Consequences",
+        "kanda": "Uttara Kanda",
+        "sargas": "53",
+        "shlokaRef": "7.53.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP008",
+        "catId": "CAT_030",
+        "incidentTitle": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 19,
+    "question": "I keep thinking about my past mistakes.",
+    "expectedProblem": "REGRET_PAST_MISTAKE",
+    "classifiedProblem": "REGRET_PAST_MISTAKE",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_049",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_060",
+        "score": 0.45,
+        "isHN": false
+      },
+      {
+        "id": "CAT_072",
+        "score": 0.325,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.15,
+        "isHN": false
+      },
+      {
+        "id": "CAT_034",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_060",
+        "catId": "CAT_060",
+        "incidentTitle": "King Nriga's Unintended Transgression and Karmic Consequences",
+        "kanda": "Uttara Kanda",
+        "sargas": "53",
+        "shlokaRef": "7.53.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_072",
+        "catId": "CAT_072",
+        "incidentTitle": "Hanuman Learns from Hastiness and Mindfully Checks Fire in Lanka",
+        "kanda": "Sundara Kanda",
+        "sargas": "55",
+        "shlokaRef": "5.55.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_049",
+        "catId": "EVT_BALA_049",
+        "incidentTitle": "The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored",
+        "kanda": "Bala Kanda",
+        "sargas": "49",
+        "shlokaRef": "1.49.17",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 20,
+    "question": "I am losing hope after repeated failures.",
+    "expectedProblem": "LOSS_HOPE_DESPAIR",
+    "classifiedProblem": "LOSS_HOPE_DESPAIR",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_048",
+        "score": 0.225,
+        "isHN": false
+      },
+      {
+        "id": "CAT_002",
+        "score": 0.325,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "HP005",
+        "score": 0.15,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_048",
+        "catId": "CAT_048",
+        "incidentTitle": "Aditya Hridaya Dispels Weariness and Inspires Unshakable Hope",
+        "kanda": "Yuddha Kanda",
+        "sargas": "107",
+        "shlokaRef": "6.107.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_045",
+        "catId": "CAT_045",
+        "incidentTitle": "Vanaras Overcome Despair and Renew Determination at the Ocean",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "56",
+        "shlokaRef": "4.56.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_002",
+        "catId": "CAT_002",
+        "incidentTitle": "Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 21,
+    "question": "I lost my father recently and I cannot cope with the grief.",
+    "expectedProblem": "GRIEF_LOSS_PERSON",
+    "classifiedProblem": "GRIEF_LOSS_PERSON",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP005",
+        "score": 0.45,
+        "isHN": false
+      },
+      {
+        "id": "HP009",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "HP002",
+        "score": 0.2,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.15,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.15,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP009",
+        "catId": "CAT_040",
+        "incidentTitle": "Rama's Heartrending Grief at Lake Pampa and Lakshmana's Counsel on Enterprise",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "1",
+        "shlokaRef": "4.1.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP005",
+        "catId": "CAT_015",
+        "incidentTitle": "Bharata Rebukes Kaikeyi and Refuses Unrighteous Gains in Family Conflict",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "73",
+        "shlokaRef": "2.73.28",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP002",
+        "catId": "CAT_037",
+        "incidentTitle": "Rama Gently Cools Lakshmana's Blazing Fury and Redirects It Constructively",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "22",
+        "shlokaRef": "2.22.5",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 22,
+    "question": "Why do good people suffer?",
+    "expectedProblem": "PERSECUTION_INJUSTICE",
+    "classifiedProblem": "PERSECUTION_INJUSTICE",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP009",
+        "score": 0.43333333333333335,
+        "isHN": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3333333333333333,
+        "isHN": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.26666666666666666,
+        "isHN": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.3333333333333333,
+        "isHN": false
+      },
+      {
+        "id": "HP004",
+        "score": 0.2,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP009",
+        "catId": "CAT_040",
+        "incidentTitle": "Rama's Heartrending Grief at Lake Pampa and Lakshmana's Counsel on Enterprise",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "1",
+        "shlokaRef": "4.1.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_021",
+        "catId": "CAT_021",
+        "incidentTitle": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_028",
+        "catId": "CAT_028",
+        "incidentTitle": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 23,
+    "question": "I cannot make an important decision in life.",
+    "expectedProblem": "INDECISION_CROSSROADS",
+    "classifiedProblem": "INDECISION_CROSSROADS",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP008",
+        "score": 0.4,
+        "isHN": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.275,
+        "isHN": false
+      },
+      {
+        "id": "CAT_075",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_043",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_019",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_019",
+        "catId": "CAT_019",
+        "incidentTitle": "Rama Chooses Duty and Father's Honor Over Comfort and Royal Power",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "19",
+        "shlokaRef": "2.19.22",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP008",
+        "catId": "CAT_030",
+        "incidentTitle": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP001",
+        "catId": "CAT_003",
+        "incidentTitle": "Hanuman Resolves the Agonizing Dilemma of Reporting Bad News",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.18",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 24,
+    "question": "I am torn between my duty and my personal desires.",
+    "expectedProblem": "MORAL_DILEMMA_DUTY",
+    "classifiedProblem": "MORAL_DILEMMA_DUTY",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_016",
+        "score": 0.475,
+        "isHN": false
+      },
+      {
+        "id": "CAT_067",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_011",
+        "score": 0.275,
+        "isHN": false
+      },
+      {
+        "id": "HP005",
+        "score": 0.15,
+        "isHN": false
+      },
+      {
+        "id": "CAT_055",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_016",
+        "catId": "CAT_016",
+        "incidentTitle": "Sita Articulates the Unification of Personal Devotion and Conjugal Duty",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "27",
+        "shlokaRef": "2.27.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_067",
+        "catId": "CAT_067",
+        "incidentTitle": "Vibhishana Balances Loyalty to Truth Over Toxic Relationships",
+        "kanda": "Yuddha Kanda",
+        "sargas": "17",
+        "shlokaRef": "6.17.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_055",
+        "catId": "CAT_055",
+        "incidentTitle": "Understanding Moral Duty and the Sacred Obligations of Life",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "100",
+        "shlokaRef": "2.100.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 25,
+    "question": "My family is pressuring me to leave my job.",
+    "expectedProblem": "FAMILY_CONFLICT",
+    "classifiedProblem": "FAMILY_CONFLICT",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.475,
+        "isHN": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.375,
+        "isHN": false
+      },
+      {
+        "id": "CAT_016",
+        "score": 0.3,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.25,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_049",
+        "catId": "CAT_049",
+        "incidentTitle": "Hanuman's Unmatched Perseverance in Exhaustive Search",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP008",
+        "catId": "CAT_030",
+        "incidentTitle": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 26,
+    "question": "How did Hanuman discover Sita in Lanka?",
+    "expectedProblem": "FACTUAL_RAMAYANA",
+    "classifiedProblem": "FACTUAL_RAMAYANA",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_SUNDARA_013",
+        "score": 1,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_SUNDARA_013",
+        "catId": "HP001",
+        "incidentTitle": "Hanuman Overcomes Paralyzing Despair in Ashoka Vatika: Moving from Panic to Action",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 27,
+    "question": "Why did Rama kill Vali from behind a tree?",
+    "expectedProblem": "FACTUAL_RAMAYANA",
+    "classifiedProblem": "FACTUAL_RAMAYANA",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "HP008",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "EVT_AYODHYA_109",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_019",
+        "score": 1,
+        "isHN": false
+      },
+      {
+        "id": "CAT_057",
+        "score": 0.975,
+        "isHN": false
+      },
+      {
+        "id": "EVT_ARANYA_051",
+        "score": 0.875,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP008",
+        "catId": "CAT_030",
+        "incidentTitle": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_AYODHYA_109",
+        "catId": "EVT_AYODHYA_109",
+        "incidentTitle": "Rama Defends the Eternal Supremacy of Truth against Jabali's Materialism",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "109",
+        "shlokaRef": "2.109.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_019",
+        "catId": "CAT_019",
+        "incidentTitle": "Rama Chooses Duty and Father's Honor Over Comfort and Royal Power",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "19",
+        "shlokaRef": "2.19.22",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 28,
+    "question": "Tell me the story of Ahalya's curse and liberation.",
+    "expectedProblem": "STORY_REQUEST",
+    "classifiedProblem": "STORY_REQUEST",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_049",
+        "score": 0.4,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "EVT_BALA_049",
+        "catId": "EVT_BALA_049",
+        "incidentTitle": "The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored",
+        "kanda": "Bala Kanda",
+        "sargas": "49",
+        "shlokaRef": "1.49.17",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 29,
+    "question": "I failed my exam and my friend betrayed me and I am losing hope.",
+    "expectedProblem": "EXAM_FAILURE_PAST",
+    "classifiedProblem": "BETRAYAL_FRIEND",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "CAT_010",
+        "score": 0.975,
+        "isHN": true
+      },
+      {
+        "id": "HP004",
+        "score": 0.75,
+        "isHN": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.675,
+        "isHN": true
+      }
+    ],
+    "selected": [
+      {
+        "id": "HP004",
+        "catId": "CAT_023",
+        "incidentTitle": "Ravana Deceitfully Exploits the Sacred Trust of Hospitality to Abduct Sita",
+        "kanda": "Aranya Kanda",
+        "sargas": "46",
+        "shlokaRef": "3.46.34",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "CAT_045",
+        "catId": "CAT_045",
+        "incidentTitle": "Vanaras Overcome Despair and Renew Determination at the Ocean",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "56",
+        "shlokaRef": "4.56.1",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  },
+  {
+    "qNum": 30,
+    "question": "nenu chaala kashtapadda kaani job raaledu.",
+    "expectedProblem": "UNEMPLOYMENT_JOB_SEARCH",
+    "classifiedProblem": "UNEMPLOYMENT_JOB_SEARCH",
+    "intentMatchOk": true,
+    "top5Candidates": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "isHN": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.475,
+        "isHN": false
+      },
+      {
+        "id": "HP003",
+        "score": 0.25,
+        "isHN": false
+      },
+      {
+        "id": "CAT_048",
+        "score": 0.225,
+        "isHN": false
+      },
+      {
+        "id": "EVT_YUDDHA_074",
+        "score": 0.225,
+        "isHN": false
+      }
+    ],
+    "selected": [
+      {
+        "id": "CAT_049",
+        "catId": "CAT_049",
+        "incidentTitle": "Hanuman's Unmatched Perseverance in Exhaustive Search",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "EVT_BALA_042",
+        "catId": "EVT_BALA_042",
+        "incidentTitle": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      },
+      {
+        "id": "HP003",
+        "catId": "CAT_001",
+        "incidentTitle": "Jambavan Awakens Hanuman's Awareness of His Inherent Strength",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "66",
+        "shlokaRef": "4.66.7",
+        "shlokaVerified": true,
+        "sargaRangeOk": true,
+        "consistencyOk": true,
+        "consistencyIssues": [],
+        "hardNegative": false,
+        "relevanceJudgement": "PASS"
+      }
+    ],
+    "abstained": false,
+    "overallVerdict": "PASS",
+    "verdictReasons": [
+      "All checks passed."
+    ]
+  }
+]

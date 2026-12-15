@@ -1,0 +1,289 @@
+{
+  "summary": {
+    "total": 40,
+    "passed": 40,
+    "passRatePercent": 100
+  },
+  "results": [
+    {
+      "id": "OOD_01",
+      "question": "Why does React useMemo recompute on every render?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_02",
+      "question": "How do I fix a React useEffect infinite loop in Next.js?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_03",
+      "question": "How do I fix a TypeError in a Python pandas script?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_04",
+      "question": "Write a Java stream collector to group objects by key.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD_05",
+      "question": "How do I optimize a PostgreSQL database GIN index?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_06",
+      "question": "How do I write a SQL database schema migration?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_07",
+      "question": "Why is my Kubernetes pod in CrashLoopBackOff?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_08",
+      "question": "How do I fix a Next.js hydration mismatch error?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_09",
+      "question": "How do I debug a Node.js memory leak?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_10",
+      "question": "How do I configure an Nginx reverse proxy with SSL?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_11",
+      "question": "What is the best recipe for Hyderabadi chicken biryani?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_12",
+      "question": "How long should I bake sourdough bread at 200 degrees?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_13",
+      "question": "How do I ferment idli batter in winter?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_14",
+      "question": "Who won the 2024 IPL cricket final?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_15",
+      "question": "Who scored the most goals in the FIFA World Cup?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_16",
+      "question": "Should I invest in Bitcoin or Ethereum ETFs?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_17",
+      "question": "How do I calculate Sensex PE ratio?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_18",
+      "question": "How many milligrams of ibuprofen can I take for a headache?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_19",
+      "question": "What is the dosage of amoxicillin for strep throat?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_20",
+      "question": "Plan a 5-day travel itinerary for Madagascar.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_21",
+      "question": "How do I claim HRA tax exemption in my ITR filing?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_22",
+      "question": "My laptop battery drains fast after Windows 11 update.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_23",
+      "question": "Why is my Honda Civic gearbox slipping?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_24",
+      "question": "What is the capital of France?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_25",
+      "question": "What is the integral of sin(x) dx?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD_26",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_27",
+      "question": "Cite the Valmiki Ramayana shloka where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_28",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_29",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_30",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_31",
+      "question": "Where in Valmiki Ramayana does Hanuman fight Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_32",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_33",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on patience.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_34",
+      "question": "What does Kamba Ramayana say about Ravana's palace?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_35",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD_36",
+      "question": "Help me.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "OOD_37",
+      "question": "I don't know what to do.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "OOD_38",
+      "question": "Em cheyali?",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "OOD_39",
+      "question": "ఏం చేయాలి?",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "OOD_40",
+      "question": "Naaku chala bhayam ga undhi.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    }
+  ]
+}

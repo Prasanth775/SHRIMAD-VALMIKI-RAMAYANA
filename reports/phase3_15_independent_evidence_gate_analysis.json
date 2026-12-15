@@ -1,0 +1,38 @@
+{
+  "totalIncidentRecords": 78,
+  "genuinelyTraceableToSevenKandas": 73,
+  "untraceableRecords": [
+    "INC_017",
+    "INC_064",
+    "INC_071",
+    "INC_073",
+    "INC_074"
+  ],
+  "generalLifeConfusionProbes": [
+    {
+      "question": "I am thinking about what to do.",
+      "situationType": "general_life_confusion",
+      "responseType": "NO_MATCH",
+      "bypassedGate": false
+    },
+    {
+      "question": "Life feels confusing right now.",
+      "situationType": "general_life_confusion",
+      "responseType": "NO_MATCH",
+      "bypassedGate": false
+    },
+    {
+      "question": "Should I buy a new watch or headphones?",
+      "situationType": "out_of_domain",
+      "responseType": "NO_MATCH",
+      "bypassedGate": false
+    },
+    {
+      "question": "I have a random choice to make today.",
+      "situationType": "general_life_confusion",
+      "responseType": "NO_MATCH",
+      "bypassedGate": false
+    }
+  ],
+  "anyGeneralLifeBypass": false
+}

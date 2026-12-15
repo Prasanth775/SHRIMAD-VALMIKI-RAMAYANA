@@ -1,0 +1,29 @@
+{
+  "vitestFullSuite": {
+    "command": "npx vitest run",
+    "testFilesPassed": 28,
+    "testFilesFailed": 0,
+    "testFilesTotal": 28,
+    "testsPassed": 456,
+    "testsFailed": 0,
+    "testsTotal": 456,
+    "exitCode": 0,
+    "durationSeconds": 135.22
+  },
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "command": "npm run build",
+    "status": "succeeded",
+    "exitCode": 0
+  },
+  "shlokaAlignmentAudit": {
+    "totalAudited": 30,
+    "fullChainVerifiedCount": 30,
+    "verificationPercent": 100,
+    "acceptedPartialMatchCount": 0
+  }
+}

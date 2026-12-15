@@ -1,0 +1,186 @@
+{
+  "total": 20,
+  "passed": 19,
+  "results": [
+    {
+      "id": "FU01",
+      "query": "Explain this story in more detail.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "incident_details",
+      "actualIntent": "incident_details",
+      "passed": true
+    },
+    {
+      "id": "FU02",
+      "query": "What does this Shloka mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka",
+      "actualIntent": "show_original_shloka",
+      "passed": true
+    },
+    {
+      "id": "FU03",
+      "query": "How can I apply this in my job?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "practical_lesson",
+      "actualIntent": "practical_lesson",
+      "passed": true
+    },
+    {
+      "id": "FU04",
+      "query": "Give me another relevant Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "another_incident",
+      "actualIntent": "another_incident",
+      "passed": true
+    },
+    {
+      "id": "FU05",
+      "query": "Explain this in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu",
+      "actualIntent": "explain_in_telugu",
+      "passed": true
+    },
+    {
+      "id": "FU06",
+      "query": "Why is this incident relevant to my problem?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "why_relevant",
+      "actualIntent": "why_relevant",
+      "passed": true
+    },
+    {
+      "id": "FU07",
+      "query": "What happened after this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next",
+      "actualIntent": "what_happened_next",
+      "passed": true
+    },
+    {
+      "id": "FU08",
+      "query": "Show me the original Sanskrit verse.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka",
+      "actualIntent": "show_original_shloka",
+      "passed": true
+    },
+    {
+      "id": "FU09",
+      "query": "Is the Telugu translation available?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "translation_availability",
+      "actualIntent": "translation_availability",
+      "passed": true
+    },
+    {
+      "id": "FU10",
+      "query": "Now I have a different problem: my brother refuses to talk to me over property.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "expectedIntent": null,
+      "actualIntent": null,
+      "passed": true
+    },
+    {
+      "id": "FU11",
+      "query": "Explain this story more.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "incident_details",
+      "actualIntent": "incident_details",
+      "passed": true
+    },
+    {
+      "id": "FU12",
+      "query": "Is there another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "another_incident",
+      "actualIntent": "another_incident_unavailable",
+      "passed": false
+    },
+    {
+      "id": "FU13",
+      "query": "How can I apply this in my studies?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "practical_lesson",
+      "actualIntent": "practical_lesson",
+      "passed": true
+    },
+    {
+      "id": "FU14",
+      "query": "Telugu lo explain cheyyi.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "explain_in_telugu",
+      "actualIntent": "explain_in_telugu",
+      "passed": true
+    },
+    {
+      "id": "FU15",
+      "query": "What happened next in this Sarga?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next",
+      "actualIntent": "what_happened_next",
+      "passed": true
+    },
+    {
+      "id": "FU16",
+      "query": "Actually, my boss insulted me in front of clients today.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "expectedIntent": null,
+      "actualIntent": null,
+      "passed": true
+    },
+    {
+      "id": "FU17",
+      "query": "Inkoka story cheppandi.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "another_incident",
+      "actualIntent": "another_incident",
+      "passed": true
+    },
+    {
+      "id": "FU18",
+      "query": "Shloka chupinchandi.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "show_original_shloka",
+      "actualIntent": "show_original_shloka",
+      "passed": true
+    },
+    {
+      "id": "FU19",
+      "query": "Taruvatha em jarigindi?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "expectedIntent": "what_happened_next",
+      "actualIntent": "what_happened_next",
+      "passed": true
+    },
+    {
+      "id": "FU20",
+      "query": "Actually I am worried about my father's medical debt.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "expectedIntent": null,
+      "actualIntent": null,
+      "passed": true
+    }
+  ]
+}

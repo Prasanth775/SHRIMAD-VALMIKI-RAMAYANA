@@ -1,0 +1,2810 @@
+{
+  "generatedAt": "2026-12-09T09:40:54.423Z",
+  "strictLocalOnly": true,
+  "originalSourceDirectory": "data/ValmikiRamayana",
+  "totalOriginalShlokas": 22742,
+  "totalUniqueCoordinates": 22681,
+  "duplicateCoordinatesCount": 61,
+  "duplicateCoordinatesSample": [
+    {
+      "coordinate": "3.34.1",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.2",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.3",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.4",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.5",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.6",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.7",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.8",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.9",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.10",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.11",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.12",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.13",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.14",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.15",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.16",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.17",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.18",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.19",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.20",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.21",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.22",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.23",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.24",
+      "count": 2
+    },
+    {
+      "coordinate": "3.34.25",
+      "count": 2
+    }
+  ],
+  "malformedRecordsCount": 0,
+  "malformedRecords": [],
+  "perKandaCounts": [
+    {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "slug": "bala-kanda",
+      "fileName": "1_balakanda.json",
+      "sargaCount": 74,
+      "shlokaCount": 2173,
+      "uniqueCoordinateCount": 2173,
+      "duplicateCoordinateCount": 0,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 100
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 60
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 59
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 69,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 73,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 74,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 75,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 76,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 77,
+          "shlokaCount": 29
+        }
+      ]
+    },
+    {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "slug": "ayodhya-kanda",
+      "fileName": "2_ayodhyakanda.json",
+      "sargaCount": 119,
+      "shlokaCount": 4307,
+      "uniqueCoordinateCount": 4307,
+      "duplicateCoordinateCount": 0,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 66
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 114
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 68
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 55
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 63
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 61
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 102
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 56
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 79
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 69,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 70,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 71,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 72,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 73,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 74,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 75,
+          "shlokaCount": 65
+        },
+        {
+          "sargaNumber": 76,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 77,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 78,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 79,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 80,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 81,
+          "shlokaCount": 16
+        },
+        {
+          "sargaNumber": 82,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 83,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 84,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 85,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 86,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 87,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 88,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 89,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 90,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 91,
+          "shlokaCount": 83
+        },
+        {
+          "sargaNumber": 92,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 93,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 94,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 95,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 96,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 97,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 98,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 99,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 100,
+          "shlokaCount": 77
+        },
+        {
+          "sargaNumber": 101,
+          "shlokaCount": 9
+        },
+        {
+          "sargaNumber": 102,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 103,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 104,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 105,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 106,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 107,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 108,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 109,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 110,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 111,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 112,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 113,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 114,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 115,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 116,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 117,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 118,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 119,
+          "shlokaCount": 21
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "slug": "aranya-kanda",
+      "fileName": "3_aranyakanda.json",
+      "sargaCount": 74,
+      "shlokaCount": 2447,
+      "uniqueCoordinateCount": 2421,
+      "duplicateCoordinateCount": 26,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 94
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 62
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 77
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 16
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 69,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 70,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 71,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 72,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 73,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 74,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 75,
+          "shlokaCount": 30
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "slug": "kishkindha-kanda",
+      "fileName": "4_kishkindhakanda.json",
+      "sargaCount": 65,
+      "shlokaCount": 2369,
+      "uniqueCoordinateCount": 2334,
+      "duplicateCoordinateCount": 35,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 130
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 70
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 66
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 16
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 48
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 66
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 84
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 66
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 71
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 58
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 62
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 14
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 15
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 15
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 49
+        }
+      ]
+    },
+    {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "slug": "sundara-kanda",
+      "fileName": "5_sundarakanda.json",
+      "sargaCount": 68,
+      "shlokaCount": 2810,
+      "uniqueCoordinateCount": 2810,
+      "duplicateCoordinateCount": 0,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 210
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 58
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 7
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 73
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 69
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 8
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 14
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 89
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 65
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 73
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 62
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 51
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 167
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 7
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 15
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 29
+        }
+      ]
+    },
+    {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "slug": "yuddha-kanda",
+      "fileName": "6_yudhhakanda.json",
+      "sargaCount": 125,
+      "shlokaCount": 5173,
+      "uniqueCoordinateCount": 5173,
+      "duplicateCoordinateCount": 0,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 14
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 68
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 87
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 16
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 48
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 48
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 99
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 65
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 60
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 146
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 99
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 58
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 58
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 59
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 59
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 69,
+          "shlokaCount": 101
+        },
+        {
+          "sargaNumber": 70,
+          "shlokaCount": 63
+        },
+        {
+          "sargaNumber": 71,
+          "shlokaCount": 62
+        },
+        {
+          "sargaNumber": 72,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 73,
+          "shlokaCount": 70
+        },
+        {
+          "sargaNumber": 74,
+          "shlokaCount": 79
+        },
+        {
+          "sargaNumber": 75,
+          "shlokaCount": 71
+        },
+        {
+          "sargaNumber": 76,
+          "shlokaCount": 94
+        },
+        {
+          "sargaNumber": 77,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 78,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 79,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 80,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 81,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 82,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 83,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 84,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 85,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 86,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 87,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 88,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 89,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 90,
+          "shlokaCount": 55
+        },
+        {
+          "sargaNumber": 91,
+          "shlokaCount": 99
+        },
+        {
+          "sargaNumber": 92,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 93,
+          "shlokaCount": 68
+        },
+        {
+          "sargaNumber": 94,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 95,
+          "shlokaCount": 41
+        },
+        {
+          "sargaNumber": 96,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 97,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 98,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 99,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 100,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 101,
+          "shlokaCount": 64
+        },
+        {
+          "sargaNumber": 102,
+          "shlokaCount": 44
+        },
+        {
+          "sargaNumber": 103,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 104,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 105,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 106,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 107,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 108,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 109,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 110,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 111,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 112,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 113,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 115,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 116,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 117,
+          "shlokaCount": 37
+        },
+        {
+          "sargaNumber": 118,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 119,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 120,
+          "shlokaCount": 35
+        },
+        {
+          "sargaNumber": 121,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 122,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 123,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 124,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 125,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 126,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 127,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 128,
+          "shlokaCount": 46
+        }
+      ]
+    },
+    {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "slug": "uttara-kanda",
+      "fileName": "7_uttarakanda.json",
+      "sargaCount": 111,
+      "shlokaCount": 3463,
+      "uniqueCoordinateCount": 3463,
+      "duplicateCoordinateCount": 0,
+      "sargas": [
+        {
+          "sargaNumber": 1,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 2,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 3,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 4,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 5,
+          "shlokaCount": 47
+        },
+        {
+          "sargaNumber": 6,
+          "shlokaCount": 71
+        },
+        {
+          "sargaNumber": 7,
+          "shlokaCount": 55
+        },
+        {
+          "sargaNumber": 8,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 9,
+          "shlokaCount": 48
+        },
+        {
+          "sargaNumber": 10,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 11,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 12,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 13,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 14,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 15,
+          "shlokaCount": 45
+        },
+        {
+          "sargaNumber": 16,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 17,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 18,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 19,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 20,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 21,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 22,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 23,
+          "shlokaCount": 54
+        },
+        {
+          "sargaNumber": 24,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 25,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 26,
+          "shlokaCount": 61
+        },
+        {
+          "sargaNumber": 27,
+          "shlokaCount": 50
+        },
+        {
+          "sargaNumber": 28,
+          "shlokaCount": 49
+        },
+        {
+          "sargaNumber": 29,
+          "shlokaCount": 42
+        },
+        {
+          "sargaNumber": 30,
+          "shlokaCount": 55
+        },
+        {
+          "sargaNumber": 31,
+          "shlokaCount": 43
+        },
+        {
+          "sargaNumber": 32,
+          "shlokaCount": 73
+        },
+        {
+          "sargaNumber": 33,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 34,
+          "shlokaCount": 46
+        },
+        {
+          "sargaNumber": 35,
+          "shlokaCount": 65
+        },
+        {
+          "sargaNumber": 36,
+          "shlokaCount": 63
+        },
+        {
+          "sargaNumber": 37,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 38,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 39,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 40,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 41,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 42,
+          "shlokaCount": 36
+        },
+        {
+          "sargaNumber": 43,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 44,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 45,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 46,
+          "shlokaCount": 34
+        },
+        {
+          "sargaNumber": 47,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 48,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 49,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 50,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 51,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 52,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 53,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 54,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 55,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 56,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 57,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 58,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 59,
+          "shlokaCount": 23
+        },
+        {
+          "sargaNumber": 60,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 61,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 62,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 63,
+          "shlokaCount": 31
+        },
+        {
+          "sargaNumber": 64,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 65,
+          "shlokaCount": 39
+        },
+        {
+          "sargaNumber": 66,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 67,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 68,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 69,
+          "shlokaCount": 40
+        },
+        {
+          "sargaNumber": 70,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 71,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 72,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 73,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 74,
+          "shlokaCount": 33
+        },
+        {
+          "sargaNumber": 75,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 76,
+          "shlokaCount": 52
+        },
+        {
+          "sargaNumber": 77,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 78,
+          "shlokaCount": 30
+        },
+        {
+          "sargaNumber": 79,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 80,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 81,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 82,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 83,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 84,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 85,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 86,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 87,
+          "shlokaCount": 29
+        },
+        {
+          "sargaNumber": 88,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 89,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 90,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 91,
+          "shlokaCount": 26
+        },
+        {
+          "sargaNumber": 92,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 93,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 94,
+          "shlokaCount": 32
+        },
+        {
+          "sargaNumber": 95,
+          "shlokaCount": 16
+        },
+        {
+          "sargaNumber": 96,
+          "shlokaCount": 24
+        },
+        {
+          "sargaNumber": 97,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 98,
+          "shlokaCount": 27
+        },
+        {
+          "sargaNumber": 99,
+          "shlokaCount": 20
+        },
+        {
+          "sargaNumber": 100,
+          "shlokaCount": 25
+        },
+        {
+          "sargaNumber": 101,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 102,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 103,
+          "shlokaCount": 17
+        },
+        {
+          "sargaNumber": 104,
+          "shlokaCount": 19
+        },
+        {
+          "sargaNumber": 105,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 106,
+          "shlokaCount": 18
+        },
+        {
+          "sargaNumber": 107,
+          "shlokaCount": 21
+        },
+        {
+          "sargaNumber": 108,
+          "shlokaCount": 38
+        },
+        {
+          "sargaNumber": 109,
+          "shlokaCount": 22
+        },
+        {
+          "sargaNumber": 110,
+          "shlokaCount": 28
+        },
+        {
+          "sargaNumber": 111,
+          "shlokaCount": 25
+        }
+      ]
+    }
+  ],
+  "existingTranslationsByLanguage": {
+    "en": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "te": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "hi": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "ta": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "kn": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "bn": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "mr": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "gu": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "ml": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    },
+    "pa": {
+      "exactCoordinateApprovedCount": 77,
+      "missingCount": 22604,
+      "coveragePercentage": 0.3395,
+      "reviewStatus": "partial_local_sources_only"
+    }
+  },
+  "notes": [
+    "Audit counts exact canonical Kanda.Sarga.Shloka coordinates from the 7 immutable JSON files in data/ValmikiRamayana/.",
+    "Only verified/approved exact-coordinate shloka translations from local incident evidence and single-reference authoring shlokaMeaning fields are counted.",
+    "Incident stories, principles, practical steps, and gap entries are strictly excluded from shloka translation coverage.",
+    "No external APIs, online translators, LLMs, or fabricated translations are used."
+  ]
+}

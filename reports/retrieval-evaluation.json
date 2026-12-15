@@ -1,0 +1,279 @@
+{
+  "timestamp": "2026-11-19T15:39:08.597Z",
+  "totalEvaluated": 30,
+  "inDomainCount": 25,
+  "outOfDomainCount": 5,
+  "metrics": {
+    "recallAt1": 1,
+    "recallAt3": 1,
+    "meanReciprocalRank": 1,
+    "outOfDomainRejectionRate": 1
+  },
+  "queryBreakdown": [
+    {
+      "query": "1. Fear and Anxiety",
+      "category": "exact",
+      "expectedId": "HP001",
+      "top1Retrieved": "HP001",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "2. Anger Management",
+      "category": "exact",
+      "expectedId": "HP002",
+      "top1Retrieved": "HP002",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "3. Lack of Self-Confidence",
+      "category": "exact",
+      "expectedId": "HP003",
+      "top1Retrieved": "HP003",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "4. Betrayal and Broken Trust",
+      "category": "exact",
+      "expectedId": "HP004",
+      "top1Retrieved": "HP004",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "5. Family Conflicts and Relationships",
+      "category": "exact",
+      "expectedId": "HP005",
+      "top1Retrieved": "HP005",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "6. Leadership and Responsibility",
+      "category": "exact",
+      "expectedId": "HP006",
+      "top1Retrieved": "HP006",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "7. Ego and Arrogance",
+      "category": "exact",
+      "expectedId": "HP007",
+      "top1Retrieved": "HP007",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "8. Moral Confusion and Difficult Decisions",
+      "category": "exact",
+      "expectedId": "HP008",
+      "top1Retrieved": "HP008",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "9. Grief and Emotional Suffering",
+      "category": "exact",
+      "expectedId": "HP009",
+      "top1Retrieved": "HP009",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "10. Patience, Discipline, and Self-Control",
+      "category": "exact",
+      "expectedId": "HP010",
+      "top1Retrieved": "HP010",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "How to overcome persistent fear and catastrophic anxiety?",
+      "category": "paraphrase",
+      "expectedId": "HP001",
+      "top1Retrieved": "HP001",
+      "top1Score": 0.7270127794214103,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "Managing intense anger when someone treats you with injustice",
+      "category": "paraphrase",
+      "expectedId": "HP002",
+      "top1Retrieved": "HP002",
+      "top1Score": 0.558835223857741,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "I am capable but keep hesitating and doubting my abilities",
+      "category": "paraphrase",
+      "expectedId": "HP003",
+      "top1Retrieved": "HP003",
+      "top1Score": 0.48051139259381825,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "How to handle betrayal and broken trust from someone you welcomed as a guest",
+      "category": "paraphrase",
+      "expectedId": "HP004",
+      "top1Retrieved": "HP004",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "Family conflict when parents make divisive choices between siblings",
+      "category": "paraphrase",
+      "expectedId": "HP005",
+      "top1Retrieved": "HP005",
+      "top1Score": 0.577362710794554,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "What makes a great and responsible leader according to Rajadharma?",
+      "category": "paraphrase",
+      "expectedId": "HP006",
+      "top1Retrieved": "HP006",
+      "top1Score": 0.42403279554346784,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "How ego and arrogance cause destruction and rejecting honest warnings",
+      "category": "paraphrase",
+      "expectedId": "HP007",
+      "top1Retrieved": "HP007",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "Facing moral confusion and difficult decisions with conflicting duties",
+      "category": "paraphrase",
+      "expectedId": "HP008",
+      "top1Retrieved": "HP008",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "Coping with deep grief and emotional suffering after losing someone dear",
+      "category": "paraphrase",
+      "expectedId": "HP009",
+      "top1Retrieved": "HP009",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "Practicing patience, discipline, and self-control amid distractions",
+      "category": "paraphrase",
+      "expectedId": "HP010",
+      "top1Retrieved": "HP010",
+      "top1Score": 1,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "hanuman despair in lanka sundara sarga 13",
+      "category": "typo",
+      "expectedId": "HP001",
+      "top1Retrieved": "HP001",
+      "top1Score": 0.6114459138988692,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "lakshman anger rama forest exile ayodhya",
+      "category": "typo",
+      "expectedId": "HP002",
+      "top1Retrieved": "HP002",
+      "top1Score": 0.36778306855213916,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "jambavan awaken hanuman strength self confidence",
+      "category": "typo",
+      "expectedId": "HP003",
+      "top1Retrieved": "HP003",
+      "top1Score": 0.7610167550158746,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "ravan mendicant disguise sita kidnap betrayal",
+      "category": "typo",
+      "expectedId": "HP004",
+      "top1Retrieved": "HP004",
+      "top1Score": 0.49607045770100766,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "bharata kaikeyi family dispute throne",
+      "category": "typo",
+      "expectedId": "HP005",
+      "top1Retrieved": "HP005",
+      "top1Score": 0.6114428672442265,
+      "hitRank": 1,
+      "success": true
+    },
+    {
+      "query": "How do I change the oil in my Honda Civic engine?",
+      "category": "out-of-domain",
+      "expectedId": null,
+      "topScore": 0,
+      "rejected": true,
+      "success": true
+    },
+    {
+      "query": "Write a Python function to balance a red-black binary search tree.",
+      "category": "out-of-domain",
+      "expectedId": null,
+      "topScore": 0,
+      "rejected": true,
+      "success": true
+    },
+    {
+      "query": "Who won the FIFA football world cup tournament in 2022?",
+      "category": "out-of-domain",
+      "expectedId": null,
+      "topScore": 0,
+      "rejected": true,
+      "success": true
+    },
+    {
+      "query": "What are the latest stock market cryptocurrency prices today?",
+      "category": "out-of-domain",
+      "expectedId": null,
+      "topScore": 0,
+      "rejected": true,
+      "success": true
+    },
+    {
+      "query": "Explain quantum mechanics and Schrodinger equation in physics.",
+      "category": "out-of-domain",
+      "expectedId": null,
+      "topScore": 0,
+      "rejected": true,
+      "success": true
+    }
+  ]
+}

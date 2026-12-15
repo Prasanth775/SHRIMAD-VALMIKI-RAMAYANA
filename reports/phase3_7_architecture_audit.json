@@ -1,0 +1,18 @@
+{
+  "hardcodedQuestionToIncidentMappings": 0,
+  "testSpecificExceptions": 0,
+  "hardcodedAnswers": 0,
+  "retrievalArchitecture": "Deterministic non-RAG pipeline: Phase 1 NLP (question-understanding + intent-profile) -> Phase 2 Seven-Kanda BM25/TF-IDF/N-gram/Fuzzy/Concept retrieval -> 12-dimension relevance analyzer -> 4-tier contextual ranker -> 7-Kanda source verifier -> Phase 3 generator + response validator.",
+  "semanticValidationFindings": {
+    "generalImprovements": [
+      "12-dimension relevance scoring (situation, root cause, context, emotion, character action, decision, consequence, outcome, life principle, evidence support, contradiction penalty, missing context penalty).",
+      "4-tier classification (DIRECT_MATCH, STRONG_THEMATIC_MATCH, PARTIAL_MATCH, UNRELATED) with general_life_confusion gating.",
+      "Pre-display 8-point response validation layer in lib/phase3/response-validator.ts + deterministic Devanagari-to-IAST transliteration."
+    ],
+    "manualRulesAndLimitations": [
+      "response-validator.ts (evaluateCardSemanticAlignment) relies on explicit domain-mismatch regexes (e.g. brahmastra|tataka|rajadharma|tamasa|maricha warns) rather than deep semantic role matching.",
+      "question-understanding.ts relies on handcrafted regexes for Telugu script/transliteration and situationType; broad mappings like 'ఆఫీసులో -> office meeting presentation speaking fear' caused V066 to misclassify workplace recognition as presentation_fear.",
+      "OUT_OF_DOMAIN_PATTERNS scoped 'react' too narrowly (missed 'React useMemo' in NEG02)."
+    ]
+  }
+}

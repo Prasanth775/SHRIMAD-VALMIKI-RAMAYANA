@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-12-09T10:22:19.302Z",
+  "totalDuplicateGroups": 61,
+  "aranyaKandaDistinctGroups": 26,
+  "kishkindhaKandaIdenticalGroups": 35,
+  "verifiedAcrossAll10Languages": true,
+  "languagesChecked": [
+    {
+      "language": "en",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "te",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "hi",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "ta",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "kn",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "bn",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "mr",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "gu",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "ml",
+      "duplicateOccurrencesPreserved": 61
+    },
+    {
+      "language": "pa",
+      "duplicateOccurrencesPreserved": 61
+    }
+  ]
+}

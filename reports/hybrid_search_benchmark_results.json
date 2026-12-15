@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-12-01T13:09:39.472Z",
+  "queryCount": 24,
+  "avgPipelineLatencyMs": 213.33,
+  "methods": {
+    "bm25_only": {
+      "recallAt1": 0.7083,
+      "recallAt3": 0.9167,
+      "recallAt5": 1,
+      "mrr": 0.8222
+    },
+    "dense_e5_only": {
+      "recallAt1": 0.5,
+      "recallAt3": 0.8333,
+      "recallAt5": 0.9167,
+      "mrr": 0.6886
+    },
+    "metadata_only": {
+      "recallAt1": 0.2083,
+      "recallAt3": 0.3333,
+      "recallAt5": 0.4583,
+      "mrr": 0.2972
+    },
+    "hybrid_rrf": {
+      "recallAt1": 0.75,
+      "recallAt3": 0.875,
+      "recallAt5": 0.875,
+      "mrr": 0.8223
+    },
+    "hybrid_rrf_plus_ml_reranker": {
+      "recallAt1": 0.7917,
+      "recallAt3": 0.9583,
+      "recallAt5": 0.9583,
+      "mrr": 0.8788
+    }
+  }
+}

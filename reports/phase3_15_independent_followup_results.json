@@ -1,0 +1,427 @@
+{
+  "total": 60,
+  "passed": 60,
+  "accuracyPercent": 100,
+  "results": [
+    {
+      "id": "FU_AUD315_1",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_2",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_3",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_4",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_5",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_6",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_7",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_8",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_9",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_10",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_11",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_12",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_13",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_14",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_15",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_16",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_17",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_18",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_19",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_20",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_21",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_22",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_23",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_24",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_25",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_26",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_27",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_28",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_29",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_30",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_31",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_32",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_33",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_34",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_35",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_36",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_37",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_38",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_39",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_40",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_41",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_42",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_43",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_44",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_45",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_46",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_47",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_48",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_49",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_50",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_51",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_52",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_53",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_54",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_55",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_56",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_57",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_58",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_59",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU_AUD315_60",
+      "query": "Actually, our client asked me to falsify environmental safety logs so the audit passes on time.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    }
+  ]
+}

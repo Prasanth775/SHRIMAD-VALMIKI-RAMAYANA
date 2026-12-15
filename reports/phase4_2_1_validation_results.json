@@ -1,0 +1,63 @@
+{
+  "failed5ReRun": {
+    "total": 5,
+    "passed": 5,
+    "falseGuidance": 0,
+    "results": [
+      {
+        "id": "P42_AMB005",
+        "question": "నాకు చాలా భయంగా ఉంది.",
+        "situationType": "general_fear",
+        "isAmbiguous": true,
+        "responseType": "CLARIFICATION",
+        "passed": true
+      },
+      {
+        "id": "P42_AMB011",
+        "question": "నాకు చాలా భయంగా ఉంది.",
+        "situationType": "general_fear",
+        "isAmbiguous": true,
+        "responseType": "CLARIFICATION",
+        "passed": true
+      },
+      {
+        "id": "P42_AMB017",
+        "question": "నాకు చాలా భయంగా ఉంది.",
+        "situationType": "general_fear",
+        "isAmbiguous": true,
+        "responseType": "CLARIFICATION",
+        "passed": true
+      },
+      {
+        "id": "P42_AMB023",
+        "question": "నాకు చాలా భయంగా ఉంది.",
+        "situationType": "general_fear",
+        "isAmbiguous": true,
+        "responseType": "CLARIFICATION",
+        "passed": true
+      },
+      {
+        "id": "P42_AMB029",
+        "question": "నాకు చాలా భయంగా ఉంది.",
+        "situationType": "general_fear",
+        "isAmbiguous": true,
+        "responseType": "CLARIFICATION",
+        "passed": true
+      }
+    ]
+  },
+  "ambiguous100": {
+    "total": 100,
+    "abstainedOrClarified": 100,
+    "falseGuidance": 0,
+    "accuracyPercent": 100,
+    "failures": []
+  },
+  "contextualFear100": {
+    "total": 100,
+    "guidanceReturned": 100,
+    "sourceVerified": 100,
+    "partialMatches": 0,
+    "precisionPercent": 100
+  }
+}

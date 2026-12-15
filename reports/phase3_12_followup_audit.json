@@ -1,0 +1,427 @@
+{
+  "total": 60,
+  "passed": 60,
+  "accuracyPercent": 100,
+  "results": [
+    {
+      "id": "FU312A_01",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_02",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_03",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_04",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_05",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_06",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_07",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_08",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_09",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_10",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU312A_11",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_12",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_13",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_14",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_15",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_16",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_17",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_18",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_19",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_20",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU312A_21",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_22",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_23",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_24",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_25",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_26",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_27",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_28",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_29",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_30",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU312A_31",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_32",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_33",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_34",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_35",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_36",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_37",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_38",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_39",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_40",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU312A_41",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_42",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_43",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_44",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_45",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_46",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_47",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_48",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_49",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_50",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    },
+    {
+      "id": "FU312A_51",
+      "query": "Explain the Shloka.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_52",
+      "query": "What does this verse mean?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_53",
+      "query": "Tell me the complete incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_54",
+      "query": "How can I apply this in my life?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_55",
+      "query": "Give me another exact Valmiki Ramayana incident.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_56",
+      "query": "What about this?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_57",
+      "query": "Explain it in Telugu.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_58",
+      "query": "Can you give another example?",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_59",
+      "query": "Explain in Telugu transliteration.",
+      "expectedType": "FOLLOW_UP",
+      "actualType": "FOLLOW_UP",
+      "passed": true
+    },
+    {
+      "id": "FU312A_60",
+      "query": "Actually, our regional head asked me to sign off on a safety inspection we never actually ran.",
+      "expectedType": "GUIDANCE",
+      "actualType": "GUIDANCE",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "nlp": {
+    "total": 400,
+    "languageDetectionPercent": 96.3,
+    "normalizationPercent": 100,
+    "intentExtractionPercent": 100,
+    "situationExtractionPercent": 100,
+    "followUpPercent": 100
+  },
+  "system": {
+    "answerableTotal": 400,
+    "exactCount": 385,
+    "coveragePercent": 96.3,
+    "falseAbstentionCount": 15,
+    "falseAbstentionPercent": 3.8,
+    "falseMatchCount": 0,
+    "partialCount": 0,
+    "shlokaVerifiedCount": 385,
+    "oodPassed": 80,
+    "oodTotal": 80,
+    "fuPassed": 60,
+    "fuTotal": 60,
+    "byLanguage": {
+      "english": {
+        "total": 100,
+        "exact": 95,
+        "langOk": 100,
+        "coveragePercent": 95,
+        "languageDetectionPercent": 100
+      },
+      "telugu_script": {
+        "total": 100,
+        "exact": 100,
+        "langOk": 100,
+        "coveragePercent": 100,
+        "languageDetectionPercent": 100
+      },
+      "telugu_translit": {
+        "total": 100,
+        "exact": 95,
+        "langOk": 95,
+        "coveragePercent": 95,
+        "languageDetectionPercent": 95
+      },
+      "mixed": {
+        "total": 100,
+        "exact": 95,
+        "langOk": 90,
+        "coveragePercent": 95,
+        "languageDetectionPercent": 90
+      }
+    }
+  }
+}

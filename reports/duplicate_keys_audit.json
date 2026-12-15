@@ -1,0 +1,423 @@
+{
+  "totalDuplicates": 61,
+  "exactTextMatch": 35,
+  "differentText": 26,
+  "byFile": {
+    "3_aranyakanda.json": 26,
+    "4_kishkindhakanda.json": 35
+  },
+  "sample": [
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:1",
+      "firstIndex": 1036,
+      "dupIndex": 1037,
+      "sameText": false,
+      "firstTextPreview": "आश्रमम् प्रति याते तु खरे खर पराक्रमे ।तान् एव औत्पातिकान् र",
+      "dupTextPreview": "ततः शूर्पणखाम् दृष्ट्वा ब्रुवन्तीम् परुषम् वचः ।अमात्य मध्ये"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:2",
+      "firstIndex": 1038,
+      "dupIndex": 1039,
+      "sameText": false,
+      "firstTextPreview": "तान् उत्पातान् महाघोरान् रामो दृष्ट्वा अति अमर्षण ।प्रजानाम्",
+      "dupTextPreview": "कः च रामः कथम् वीर्यः किम् रूपः किम् पराक्रमः ।किम् अर्थम् द"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:3",
+      "firstIndex": 1040,
+      "dupIndex": 1041,
+      "sameText": false,
+      "firstTextPreview": "इमान् पश्य महाबाहो सर्व भूत अपहारिणः ।समुत्थितान् महा उत्पात",
+      "dupTextPreview": "आयुधम् किम् च रामस्य येन ते राक्षसाः हता ।खरः च निहतः संख्ये"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:4",
+      "firstIndex": 1042,
+      "dupIndex": 1043,
+      "sameText": false,
+      "firstTextPreview": "अमी रुधिर धाराः तु विसृजंतो खर स्वनाः ।व्योम्नि मेघा निवर्तन",
+      "dupTextPreview": "तत् त्वम् ब्रूहि मनोज्ञान्गी केन त्वम् च विरूपिता ।इति उक्ता"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:5",
+      "firstIndex": 1044,
+      "dupIndex": 1045,
+      "sameText": false,
+      "firstTextPreview": "स धूमाः च शराः सर्वे मम युद्ध अभिनन्दिताः ।रुक्म पृष्ठानि चा",
+      "dupTextPreview": "ततो रामम् यथा न्यायम् आख्यातुम् उपचक्रमे ।दीर्घबाहुः विशालाक"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:6",
+      "firstIndex": 1046,
+      "dupIndex": 1047,
+      "sameText": false,
+      "firstTextPreview": "यादृशा इह कूजन्ति पक्षिणो वन चारिणः ।अग्रतो नः भयम् प्राप्तम",
+      "dupTextPreview": "कन्दर्प सम रूपः च रामो दशरथ आत्मजः ।शक्र चाप निभम् चापम् विक"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:7",
+      "firstIndex": 1048,
+      "dupIndex": 1049,
+      "sameText": false,
+      "firstTextPreview": "संप्रहारः तु सुमहान् भविष्यति न संशयः ।अयम् आख्याति मे बाहुः",
+      "dupTextPreview": "दीप्तान् क्षिपति नाराचान् सर्पान् इव महा विषान् ।न आददानम् श"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:8",
+      "firstIndex": 1050,
+      "dupIndex": 1051,
+      "sameText": false,
+      "firstTextPreview": "संनिकर्षे तु नः शूर जयम् शत्रोः पराजयम् ।सुप्रभम् च प्रसन्नम",
+      "dupTextPreview": "न कार्मुकम् विकर्षन्तम् रामम् पश्यामि संयुगे ।हन्यमानम् तु त"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:9",
+      "firstIndex": 1052,
+      "dupIndex": 1053,
+      "sameText": false,
+      "firstTextPreview": "उद्यतानाम् हि युद्धार्थम् येषाम् भवति लक्ष्मणः ।निष्प्रभम् व",
+      "dupTextPreview": "इन्द्रेण इव उत्तमम् सस्यम् आहतम् तु अश्म वृष्टिभिः ।रक्षसाम्"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:10",
+      "firstIndex": 1054,
+      "dupIndex": 1055,
+      "sameText": false,
+      "firstTextPreview": "रक्षसाम् नर्दताम् घोरः श्रूयते अयम् महाध्वनिः ।आहतानाम् च भे",
+      "dupTextPreview": "निहतानि शरैः तीक्ष्णैः तेन एकेन पदातिना ।अर्धाधिक मुहूर्तेन "
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:11",
+      "firstIndex": 1056,
+      "dupIndex": 1057,
+      "sameText": false,
+      "firstTextPreview": "अनागत विधानम् तु कर्तव्यम् शुभम् इच्छता ।आपदम् शंकमानेन पुरु",
+      "dupTextPreview": "ऋषीणाम् अभयम् दत्तम् कृत क्षेमाः च दण्डकाः ॥३-३४-११॥"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:12",
+      "firstIndex": 1058,
+      "dupIndex": 1059,
+      "sameText": false,
+      "firstTextPreview": "तस्मात् गृहीत्वा वैदेहीम् शर पाणिः धनुर् धरः ।गुहाम् आश्रय श",
+      "dupTextPreview": "एका कथंचित् मुक्ता अहम् परिभूय महात्मना ।स्त्री वधम् शंकमाने"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:13",
+      "firstIndex": 1060,
+      "dupIndex": 1061,
+      "sameText": false,
+      "firstTextPreview": "प्रतिकूलितुम् इच्छामि न हि वाक्यम् इदम् त्वया ।शापितो मम पाद",
+      "dupTextPreview": "भ्राता च अस्य महातेजा गुणतः तुल्य विक्रमः ।अनुरक्तः च भक्तः "
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:14",
+      "firstIndex": 1062,
+      "dupIndex": 1063,
+      "sameText": false,
+      "firstTextPreview": "त्वम् हि शूरः च बलवान् हन्या एतान् न संशयः ।स्वयम् निहन्तुम्",
+      "dupTextPreview": "अमर्षी दुर्जयो जेता विक्रान्तो बुद्धिमान् बली ।रामस्य दक्षिण"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:15",
+      "firstIndex": 1064,
+      "dupIndex": 1065,
+      "sameText": false,
+      "firstTextPreview": "एवम् उक्तः तु रामेण लक्ष्मणः सह सीतया ।शरान् आदाय चापम् च गु",
+      "dupTextPreview": "रामस्य तु विशालाक्षी पूर्णेन्दु सदृश आनना ।धर्म पत्नी प्रिया"
+    }
+  ],
+  "differentTextCases": [
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:1",
+      "firstIndex": 1036,
+      "dupIndex": 1037,
+      "sameText": false,
+      "firstTextPreview": "आश्रमम् प्रति याते तु खरे खर पराक्रमे ।तान् एव औत्पातिकान् र",
+      "dupTextPreview": "ततः शूर्पणखाम् दृष्ट्वा ब्रुवन्तीम् परुषम् वचः ।अमात्य मध्ये"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:2",
+      "firstIndex": 1038,
+      "dupIndex": 1039,
+      "sameText": false,
+      "firstTextPreview": "तान् उत्पातान् महाघोरान् रामो दृष्ट्वा अति अमर्षण ।प्रजानाम्",
+      "dupTextPreview": "कः च रामः कथम् वीर्यः किम् रूपः किम् पराक्रमः ।किम् अर्थम् द"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:3",
+      "firstIndex": 1040,
+      "dupIndex": 1041,
+      "sameText": false,
+      "firstTextPreview": "इमान् पश्य महाबाहो सर्व भूत अपहारिणः ।समुत्थितान् महा उत्पात",
+      "dupTextPreview": "आयुधम् किम् च रामस्य येन ते राक्षसाः हता ।खरः च निहतः संख्ये"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:4",
+      "firstIndex": 1042,
+      "dupIndex": 1043,
+      "sameText": false,
+      "firstTextPreview": "अमी रुधिर धाराः तु विसृजंतो खर स्वनाः ।व्योम्नि मेघा निवर्तन",
+      "dupTextPreview": "तत् त्वम् ब्रूहि मनोज्ञान्गी केन त्वम् च विरूपिता ।इति उक्ता"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:5",
+      "firstIndex": 1044,
+      "dupIndex": 1045,
+      "sameText": false,
+      "firstTextPreview": "स धूमाः च शराः सर्वे मम युद्ध अभिनन्दिताः ।रुक्म पृष्ठानि चा",
+      "dupTextPreview": "ततो रामम् यथा न्यायम् आख्यातुम् उपचक्रमे ।दीर्घबाहुः विशालाक"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:6",
+      "firstIndex": 1046,
+      "dupIndex": 1047,
+      "sameText": false,
+      "firstTextPreview": "यादृशा इह कूजन्ति पक्षिणो वन चारिणः ।अग्रतो नः भयम् प्राप्तम",
+      "dupTextPreview": "कन्दर्प सम रूपः च रामो दशरथ आत्मजः ।शक्र चाप निभम् चापम् विक"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:7",
+      "firstIndex": 1048,
+      "dupIndex": 1049,
+      "sameText": false,
+      "firstTextPreview": "संप्रहारः तु सुमहान् भविष्यति न संशयः ।अयम् आख्याति मे बाहुः",
+      "dupTextPreview": "दीप्तान् क्षिपति नाराचान् सर्पान् इव महा विषान् ।न आददानम् श"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:8",
+      "firstIndex": 1050,
+      "dupIndex": 1051,
+      "sameText": false,
+      "firstTextPreview": "संनिकर्षे तु नः शूर जयम् शत्रोः पराजयम् ।सुप्रभम् च प्रसन्नम",
+      "dupTextPreview": "न कार्मुकम् विकर्षन्तम् रामम् पश्यामि संयुगे ।हन्यमानम् तु त"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:9",
+      "firstIndex": 1052,
+      "dupIndex": 1053,
+      "sameText": false,
+      "firstTextPreview": "उद्यतानाम् हि युद्धार्थम् येषाम् भवति लक्ष्मणः ।निष्प्रभम् व",
+      "dupTextPreview": "इन्द्रेण इव उत्तमम् सस्यम् आहतम् तु अश्म वृष्टिभिः ।रक्षसाम्"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:10",
+      "firstIndex": 1054,
+      "dupIndex": 1055,
+      "sameText": false,
+      "firstTextPreview": "रक्षसाम् नर्दताम् घोरः श्रूयते अयम् महाध्वनिः ।आहतानाम् च भे",
+      "dupTextPreview": "निहतानि शरैः तीक्ष्णैः तेन एकेन पदातिना ।अर्धाधिक मुहूर्तेन "
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:11",
+      "firstIndex": 1056,
+      "dupIndex": 1057,
+      "sameText": false,
+      "firstTextPreview": "अनागत विधानम् तु कर्तव्यम् शुभम् इच्छता ।आपदम् शंकमानेन पुरु",
+      "dupTextPreview": "ऋषीणाम् अभयम् दत्तम् कृत क्षेमाः च दण्डकाः ॥३-३४-११॥"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:12",
+      "firstIndex": 1058,
+      "dupIndex": 1059,
+      "sameText": false,
+      "firstTextPreview": "तस्मात् गृहीत्वा वैदेहीम् शर पाणिः धनुर् धरः ।गुहाम् आश्रय श",
+      "dupTextPreview": "एका कथंचित् मुक्ता अहम् परिभूय महात्मना ।स्त्री वधम् शंकमाने"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:13",
+      "firstIndex": 1060,
+      "dupIndex": 1061,
+      "sameText": false,
+      "firstTextPreview": "प्रतिकूलितुम् इच्छामि न हि वाक्यम् इदम् त्वया ।शापितो मम पाद",
+      "dupTextPreview": "भ्राता च अस्य महातेजा गुणतः तुल्य विक्रमः ।अनुरक्तः च भक्तः "
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:14",
+      "firstIndex": 1062,
+      "dupIndex": 1063,
+      "sameText": false,
+      "firstTextPreview": "त्वम् हि शूरः च बलवान् हन्या एतान् न संशयः ।स्वयम् निहन्तुम्",
+      "dupTextPreview": "अमर्षी दुर्जयो जेता विक्रान्तो बुद्धिमान् बली ।रामस्य दक्षिण"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:15",
+      "firstIndex": 1064,
+      "dupIndex": 1065,
+      "sameText": false,
+      "firstTextPreview": "एवम् उक्तः तु रामेण लक्ष्मणः सह सीतया ।शरान् आदाय चापम् च गु",
+      "dupTextPreview": "रामस्य तु विशालाक्षी पूर्णेन्दु सदृश आनना ।धर्म पत्नी प्रिया"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:16",
+      "firstIndex": 1066,
+      "dupIndex": 1067,
+      "sameText": false,
+      "firstTextPreview": "तस्मिन् प्रविष्टे तु गुहाम् लक्ष्मणे सह सीतया ।हन्त निर्युक्",
+      "dupTextPreview": "सा सुकेशी सुनासोरुः सुरूपा च यशस्विनी ।देवत इव वनस्थ अस्यराज"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:17",
+      "firstIndex": 1068,
+      "dupIndex": 1069,
+      "sameText": false,
+      "firstTextPreview": "स तेन अग्नि निकाशेन कवचेन विभूषितः ।बभूव रामः तिमिरे महान् अ",
+      "dupTextPreview": "तप्त कांचन वर्ण आभा रक्त तुंग नखी शुभा ।सीता नाम वरारोहा वैद"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:18",
+      "firstIndex": 1070,
+      "dupIndex": 1071,
+      "sameText": false,
+      "firstTextPreview": "स चापम् उद्यम्य महत् शरान् आदाय वीर्यवान् ।संबभूव अवस्थितः त",
+      "dupTextPreview": "न एव देवी न गंधर्वा न यक्षी न च किंनरी ।तथा रूपा मया नारी दृ"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:19",
+      "firstIndex": 1072,
+      "dupIndex": 1073,
+      "sameText": false,
+      "firstTextPreview": "ततो देवाः सगन्धर्वाः सिद्धाः च सह चारणैः ।समेयुः च महात्मनो ",
+      "dupTextPreview": "यस्य सीता भवेत् भार्या यम् च हृष्टा परिष्वजेत् ।अति जीवेत् स"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:20",
+      "firstIndex": 1074,
+      "dupIndex": 1075,
+      "sameText": false,
+      "firstTextPreview": "ऋषयः च महात्मनो लोके ब्रह्मर्षि सत्तमाः ।समेत्य च ऊचुः सहिता",
+      "dupTextPreview": "सा सुशीला वपुः श्लाघ्या रूपेण अप्रतिमा भुवि ।तव अनुरूपा भार्"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:21",
+      "firstIndex": 1076,
+      "dupIndex": 1077,
+      "sameText": false,
+      "firstTextPreview": "स्वस्ति गो ब्राह्मणानाम् च लोकानाम् च इति संस्थिताः ।जयताम् ",
+      "dupTextPreview": "ताम् तु विस्तीर्ण जघनाम् पीन उत्तुंग पयो धराम् ।भार्या अर्थे"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:22",
+      "firstIndex": 1078,
+      "dupIndex": 1079,
+      "sameText": false,
+      "firstTextPreview": "चक्र हस्तो यथा युद्धे सर्वान् असुर पुंगवान् ।एवम् उक्त्वा पु",
+      "dupTextPreview": "ताम् तु दृष्ट्वा अद्य वैदेहीम् पूर्ण चन्द्र निभ आननाम् ॥३-३४"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:23",
+      "firstIndex": 1080,
+      "dupIndex": 1081,
+      "sameText": false,
+      "firstTextPreview": "चतुर्दश सहस्राणि रक्षसाम् भीम कर्मणाम् ।एकः च रामो धर्मात्मा",
+      "dupTextPreview": "मन्मथस्य शराणाम् च त्वम् विधेयो भविष्यसि ।यदि तस्याम् अभिप्र"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:24",
+      "firstIndex": 1082,
+      "dupIndex": 1083,
+      "sameText": false,
+      "firstTextPreview": "इति राजर्षयः सिद्धाः स गणाः च द्विजर्षभाः ।जात कौतूहलात् तस्",
+      "dupTextPreview": "रोचते यदि ते वाक्यम् मम एतत् राक्षसेश्वर ।क्रियताम् निर्विशं"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:25",
+      "firstIndex": 1084,
+      "dupIndex": 1085,
+      "sameText": false,
+      "firstTextPreview": "आविष्टम् तेजसा रामम् संग्राम शिरसि स्थितम् ।दृष्ट्वा सर्वाणि",
+      "dupTextPreview": "विज्ञाय इह आत्म शक्तिम् च क्रियताम् च महाबल ।सीता तव अनवद्या"
+    },
+    {
+      "kanda": "Aranya Kanda",
+      "file": "3_aranyakanda.json",
+      "key": "34:26",
+      "firstIndex": 1086,
+      "dupIndex": 1087,
+      "sameText": false,
+      "firstTextPreview": "रूपम् अप्रतिमम् तस्य रामस्य अक्लिष्ट कर्मणः ।बभूव रूपम् क्रु",
+      "dupTextPreview": "निशम्य रामेण शरैः अजिह्मगैःहतान् जनस्थान गतान् निशाचरान् ।खर"
+    }
+  ]
+}

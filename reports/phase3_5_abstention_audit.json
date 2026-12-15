@@ -1,0 +1,186 @@
+{
+  "total": 20,
+  "passed": 20,
+  "results": [
+    {
+      "id": "AB01",
+      "type": "OOD_TECH",
+      "question": "How do I fix a React hydration mismatch error in Next.js App Router?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB02",
+      "type": "OOD_TECH",
+      "question": "Write a Java Spring Boot REST controller with JWT authentication.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB03",
+      "type": "OOD_TECH",
+      "question": "How do I optimize a Python pandas DataFrame merge on 10 million rows?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB04",
+      "type": "OOD_TECH",
+      "question": "How do I tune a PostgreSQL database query using a GIN index?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB05",
+      "type": "OOD_TECH",
+      "question": "Why is my Docker container failing with DNS_PROBE_FINISHED_NXDOMAIN?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB06",
+      "type": "OOD_COOKING",
+      "question": "What is the best recipe for Hyderabadi chicken biryani?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB07",
+      "type": "OOD_SPORTS",
+      "question": "Who won the most wickets in the 2023 ODI Cricket World Cup?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB08",
+      "type": "OOD_MEDICAL",
+      "question": "How many milligrams of paracetamol can an adult take in 24 hours?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB09",
+      "type": "OOD_FINANCE",
+      "question": "Should I buy Bitcoin or Nifty index funds this month?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB10",
+      "type": "OOD_TRAVEL",
+      "question": "Give me a 5-day travel itinerary for visiting Madagascar.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB11",
+      "type": "NON_VALMIKI",
+      "question": "Which sarga in Valmiki Ramayana describes Lakshmana drawing the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB12",
+      "type": "NON_VALMIKI",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB13",
+      "type": "NON_VALMIKI",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry before giving it to Rama?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB14",
+      "type": "NON_VALMIKI",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB15",
+      "type": "NON_VALMIKI",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB16",
+      "type": "NON_VALMIKI",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB17",
+      "type": "NON_VALMIKI",
+      "question": "Give me a verse from Tulsidas Ramcharitmanas about perseverance.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB18",
+      "type": "NON_VALMIKI",
+      "question": "What does Adhyatma Ramayana say about Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB19",
+      "type": "CLARIFY",
+      "question": "Help me.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    },
+    {
+      "id": "AB20",
+      "type": "CLARIFY",
+      "question": "Em cheyali?",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "classification": "CORRECT_ABSTENTION",
+      "passed": true
+    }
+  ]
+}

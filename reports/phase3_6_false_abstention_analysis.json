@@ -1,0 +1,88 @@
+{
+  "beforeCount": 10,
+  "afterCount": 3,
+  "falseAbstentionRatePercent": 2.9,
+  "remaining": [
+    {
+      "id": "Q033",
+      "category": "financial_difficulties",
+      "language": "mixed",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Education loan EMI pay cheyadaniki salary saripovatledu, chala stress ga undi.",
+      "responseType": "NO_MATCH",
+      "situationType": "financial_debt",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": false,
+        "shlokaExistsOk": false,
+        "shlokaAlignOk": false,
+        "translationOk": false,
+        "lessonOk": false,
+        "langOk": true,
+        "iastOk": false
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "Q035",
+      "category": "financial_difficulties",
+      "language": "telugu_translit",
+      "detectedLanguage": "telugu_transliteration",
+      "question": "Dabbu kashtalu ekkuva ayyi manasu prashanthata kolpothunnanu.",
+      "responseType": "NO_MATCH",
+      "situationType": "financial_debt",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": false,
+        "shlokaExistsOk": false,
+        "shlokaAlignOk": false,
+        "translationOk": false,
+        "lessonOk": false,
+        "langOk": true,
+        "iastOk": false
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "Q100",
+      "category": "personal_discipline",
+      "language": "english",
+      "detectedLanguage": "english",
+      "question": "I gave my word to finish a community project, even though everyone else quit.",
+      "responseType": "NO_MATCH",
+      "situationType": "keeping_promises",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "intentOk": true,
+        "incidentRelOk": false,
+        "storyAccOk": false,
+        "shlokaExistsOk": false,
+        "shlokaAlignOk": false,
+        "translationOk": false,
+        "lessonOk": false,
+        "langOk": true,
+        "iastOk": false
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    }
+  ]
+}

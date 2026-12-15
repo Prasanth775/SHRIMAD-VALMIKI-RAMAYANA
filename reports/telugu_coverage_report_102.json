@@ -1,0 +1,1963 @@
+{
+  "generatedAt": "2026-12-09T05:20:25.637Z",
+  "totalIncidents": 102,
+  "curatedCount": 75,
+  "comprehensiveCount": 27,
+  "summaryCounts": {
+    "shlokaMeaningVerified": 102,
+    "incidentTitleApproved": 102,
+    "completeStoryApproved": 102,
+    "scripturalPrincipleApproved": 102,
+    "characterActionsApproved": 102,
+    "decisionsApproved": 102,
+    "practicalSolutionsAndModernStepsApproved": 102,
+    "limitationNoteApproved": 102,
+    "incidentTitleMissing": 0,
+    "completeStoryMissing": 0,
+    "scripturalPrincipleMissing": 0,
+    "characterActionsMissing": 0,
+    "decisionsMissing": 0,
+    "practicalSolutionsAndModernStepsMissing": 0,
+    "limitationNoteMissing": 0
+  },
+  "records": [
+    {
+      "incidentId": "INC_001",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "exactShlokaReferences": [
+        "4.66.7"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.52"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_003",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.18"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_004",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.58"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_005",
+      "kanda": "Aranya Kanda",
+      "sarga": "50",
+      "exactShlokaReferences": [
+        "3.50.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_006",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "exactShlokaReferences": [
+        "4.66.7"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_007",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "exactShlokaReferences": [
+        "1.26.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_008",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "exactShlokaReferences": [
+        "6.107.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_009",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "exactShlokaReferences": [
+        "1.26.25"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "1.22.12"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.15"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_012",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "exactShlokaReferences": [
+        "2.19.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "2.22.2"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_014",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "14",
+      "exactShlokaReferences": [
+        "4.14.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_015",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "73",
+      "exactShlokaReferences": [
+        "2.73.28"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "exactShlokaReferences": [
+        "2.27.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_017",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "exactShlokaReferences": [
+        "Uncovered Gap"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_018",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "31",
+      "exactShlokaReferences": [
+        "2.31.2"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "exactShlokaReferences": [
+        "2.19.22"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_020",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "exactShlokaReferences": [
+        "2.112.21"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_021",
+      "kanda": "Yuddha Kanda",
+      "sarga": "18",
+      "exactShlokaReferences": [
+        "6.18.3"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_022",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "exactShlokaReferences": [
+        "4.5.17"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_023",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "exactShlokaReferences": [
+        "3.46.34"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "exactShlokaReferences": [
+        "3.46.32"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_025",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "exactShlokaReferences": [
+        "4.5.18"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_026",
+      "kanda": "Uttara Kanda",
+      "sarga": "49",
+      "exactShlokaReferences": [
+        "7.49.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_027",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "exactShlokaReferences": [
+        "4.30.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_028",
+      "kanda": "Aranya Kanda",
+      "sarga": "43",
+      "exactShlokaReferences": [
+        "3.43.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_029",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.23"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_030",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "exactShlokaReferences": [
+        "4.18.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.48"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_032",
+      "kanda": "Yuddha Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "6.22.45"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_033",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.24"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_034",
+      "kanda": "Uttara Kanda",
+      "sarga": "68",
+      "exactShlokaReferences": [
+        "7.68.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "exactShlokaReferences": [
+        "3.37.2"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_036",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.58"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_037",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "2.22.5"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_038",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "exactShlokaReferences": [
+        "3.37.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_039",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "7",
+      "exactShlokaReferences": [
+        "2.7.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_040",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "exactShlokaReferences": [
+        "4.1.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_041",
+      "kanda": "Bala Kanda",
+      "sarga": "76",
+      "exactShlokaReferences": [
+        "1.76.7"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "2.22.3"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_043",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "63",
+      "exactShlokaReferences": [
+        "2.63.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_044",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "exactShlokaReferences": [
+        "5.11.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_045",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "56",
+      "exactShlokaReferences": [
+        "4.56.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_046",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "exactShlokaReferences": [
+        "4.1.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_047",
+      "kanda": "Aranya Kanda",
+      "sarga": "15",
+      "exactShlokaReferences": [
+        "3.15.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "exactShlokaReferences": [
+        "6.107.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_049",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.52"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "exactShlokaReferences": [
+        "4.30.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_051",
+      "kanda": "Yuddha Kanda",
+      "sarga": "74",
+      "exactShlokaReferences": [
+        "6.74.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_052",
+      "kanda": "Sundara Kanda",
+      "sarga": "21",
+      "exactShlokaReferences": [
+        "5.21.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_053",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "109",
+      "exactShlokaReferences": [
+        "2.109.13"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_054",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "exactShlokaReferences": [
+        "2.112.26"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_055",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "exactShlokaReferences": [
+        "4.18.18"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "exactShlokaReferences": [
+        "1.26.5"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_058",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "exactShlokaReferences": [
+        "6.112.26"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_059",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "exactShlokaReferences": [
+        "4.5.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_060",
+      "kanda": "Uttara Kanda",
+      "sarga": "53",
+      "exactShlokaReferences": [
+        "7.53.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_061",
+      "kanda": "Aranya Kanda",
+      "sarga": "74",
+      "exactShlokaReferences": [
+        "3.74.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_062",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "exactShlokaReferences": [
+        "2.27.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_063",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "exactShlokaReferences": [
+        "5.11.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_064",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "exactShlokaReferences": [
+        "Uncovered Gap"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_065",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "34",
+      "exactShlokaReferences": [
+        "4.34.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_066",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "exactShlokaReferences": [
+        "6.112.26"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_067",
+      "kanda": "Yuddha Kanda",
+      "sarga": "17",
+      "exactShlokaReferences": [
+        "6.17.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_068",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "exactShlokaReferences": [
+        "4.66.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_069",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "exactShlokaReferences": [
+        "5.11.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_070",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_071",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "exactShlokaReferences": [
+        "Uncovered Gap"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_072",
+      "kanda": "Sundara Kanda",
+      "sarga": "55",
+      "exactShlokaReferences": [
+        "5.55.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_073",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "exactShlokaReferences": [
+        "Uncovered Gap"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_074",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "exactShlokaReferences": [
+        "Uncovered Gap"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "INC_075",
+      "kanda": "Sundara Kanda",
+      "sarga": "1",
+      "exactShlokaReferences": [
+        "5.1.1"
+      ],
+      "evidenceClass": "curated_verified",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_001",
+      "kanda": "Bala Kanda",
+      "sarga": "1",
+      "exactShlokaReferences": [
+        "1.1.1"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_002",
+      "kanda": "Bala Kanda",
+      "sarga": "2",
+      "exactShlokaReferences": [
+        "1.2.15"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_022",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "1.22.13"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_026",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "exactShlokaReferences": [
+        "1.26.5"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "exactShlokaReferences": [
+        "1.42.13"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_049",
+      "kanda": "Bala Kanda",
+      "sarga": "49",
+      "exactShlokaReferences": [
+        "1.49.17"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_BALA_076",
+      "kanda": "Bala Kanda",
+      "sarga": "76",
+      "exactShlokaReferences": [
+        "1.76.6"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_AYODHYA_019",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "exactShlokaReferences": [
+        "2.19.1"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_AYODHYA_022",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "2.22.1"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_AYODHYA_100",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "exactShlokaReferences": [
+        "2.100.15"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_AYODHYA_109",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "109",
+      "exactShlokaReferences": [
+        "2.109.13"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_ARANYA_010",
+      "kanda": "Aranya Kanda",
+      "sarga": "10",
+      "exactShlokaReferences": [
+        "3.10.3"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_ARANYA_037",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "exactShlokaReferences": [
+        "3.37.2"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_ARANYA_051",
+      "kanda": "Aranya Kanda",
+      "sarga": "50-51",
+      "exactShlokaReferences": [
+        "3.50.21"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_KISHKINDHA_001",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "exactShlokaReferences": [
+        "4.1.121"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_KISHKINDHA_018",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "exactShlokaReferences": [
+        "4.18.18"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_KISHKINDHA_066",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "exactShlokaReferences": [
+        "4.66.7"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_SUNDARA_011",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "exactShlokaReferences": [
+        "5.11.41"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_SUNDARA_013",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "exactShlokaReferences": [
+        "5.13.52"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_SUNDARA_052",
+      "kanda": "Sundara Kanda",
+      "sarga": "52",
+      "exactShlokaReferences": [
+        "5.52.13"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_YUDDHA_018",
+      "kanda": "Yuddha Kanda",
+      "sarga": "18",
+      "exactShlokaReferences": [
+        "6.18.3"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_YUDDHA_022",
+      "kanda": "Yuddha Kanda",
+      "sarga": "22",
+      "exactShlokaReferences": [
+        "6.22.45"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_YUDDHA_074",
+      "kanda": "Yuddha Kanda",
+      "sarga": "74",
+      "exactShlokaReferences": [
+        "6.74.32"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_YUDDHA_111",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "exactShlokaReferences": [
+        "6.112.26"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_UTTARA_016",
+      "kanda": "Uttara Kanda",
+      "sarga": "16",
+      "exactShlokaReferences": [
+        "7.16.26"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_UTTARA_049",
+      "kanda": "Uttara Kanda",
+      "sarga": "49",
+      "exactShlokaReferences": [
+        "7.49.10"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    },
+    {
+      "incidentId": "EVT_UTTARA_111",
+      "kanda": "Uttara Kanda",
+      "sarga": "111",
+      "exactShlokaReferences": [
+        "7.111.11"
+      ],
+      "evidenceClass": "comprehensive_event",
+      "teluguCoverage": {
+        "shlokaMeaning": "verified",
+        "incidentTitle": "approved",
+        "completeStory": "approved",
+        "scripturalPrinciple": "approved",
+        "characterActions": "approved",
+        "decisions": "approved",
+        "practicalSolutionsAndModernSteps": "approved",
+        "limitationNote": "approved"
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "languageDetectionPercent": 95.38,
+  "sentenceLanguagePercent": 100,
+  "normalizationPercent": 100,
+  "intentExtractionPercent": 98.5,
+  "directionalNegationPercent": 100,
+  "emotionRecognitionPercent": 96.7,
+  "situationExtractionPercent": 98.26,
+  "coreferencePercent": 96,
+  "followUpPercent": 100,
+  "negByLang": {
+    "english": {
+      "total": 50,
+      "passed": 50
+    },
+    "telugu_script": {
+      "total": 50,
+      "passed": 50
+    },
+    "telugu_translit": {
+      "total": 50,
+      "passed": 50
+    },
+    "mixed": {
+      "total": 50,
+      "passed": 50
+    }
+  }
+}

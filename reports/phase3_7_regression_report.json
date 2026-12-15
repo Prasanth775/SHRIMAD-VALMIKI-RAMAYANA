@@ -1,0 +1,24 @@
+{
+  "vitest": {
+    "testFilesPassed": 25,
+    "testFilesTotal": 25,
+    "testsPassed": 453,
+    "testsTotal": 453,
+    "exitCode": 0
+  },
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "command": "npm run build",
+    "status": "succeeded",
+    "exitCode": 0
+  },
+  "phaseRegressions": {
+    "phase2": "Passed (phase2.test.ts, phase2-100-validation.test.ts, phase2_2-200-validation.test.ts, phase2_4-200-validation.test.ts, phase2_6-200-validation.test.ts)",
+    "phase3": "Passed (phase3.test.ts, phase3_full_validation.test.ts)",
+    "phase3_6": "Passed (phase3_6-validation.test.ts)"
+  }
+}

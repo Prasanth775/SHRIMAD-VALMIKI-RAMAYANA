@@ -1,0 +1,481 @@
+{
+  "summary": {
+    "timestamp": "2026-12-01T15:02:38.933Z",
+    "totalUnseenQuestions": 30,
+    "exactMatchCount": 7,
+    "falsePositivesOnNonDirect": 0,
+    "exactMatchPrecisionObserved": 1,
+    "noMatchAndClarificationOnControls": "18 / 18"
+  },
+  "rows": [
+    {
+      "id": "SU01",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "How can I mend a bitter misunderstanding with my younger brother?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "INC_013",
+      "shlokaRef": "2.22.2",
+      "failedConditions": []
+    },
+    {
+      "id": "SU02",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Sudden bursts of rage are hurting my loved ones; how do I restrain my anger?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "INC_042",
+      "shlokaRef": "2.22.3",
+      "failedConditions": []
+    },
+    {
+      "id": "SU03",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "tl",
+      "question": "Kopam vachinappudu naa maatalu adupu lo undatledhu, ela control cheyali?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "INC_042",
+      "shlokaRef": "2.22.3",
+      "failedConditions": []
+    },
+    {
+      "id": "SU04",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "tl",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtam vastondi.",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "INC_054",
+      "shlokaRef": "2.112.26",
+      "failedConditions": []
+    },
+    {
+      "id": "SU05",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Keeping a solemn vow I gave now costs me dearly; should I still honor it?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU06",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who is Sita's father in the Valmiki Ramayana?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "FACT_JANAKA",
+      "shlokaRef": "1.66.13",
+      "failedConditions": []
+    },
+    {
+      "id": "SU07",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who gave birth to Sri Rama in Bala Kanda?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU08",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "te",
+      "question": "శ్రీరాముని తండ్రి పేరు ఏమిటి?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "FACT_DASHARATHA",
+      "shlokaRef": "1.18.8",
+      "failedConditions": []
+    },
+    {
+      "id": "SU09",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who constructed the bridge Setu across the ocean to Lanka?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "rootCauseIdentified"
+      ]
+    },
+    {
+      "id": "SU10",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who awakened Hanuman's forgotten power at the southern ocean shore?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": "FACT_AWAKENING_OF_HANUMAN_BY_JAMBAVAN",
+      "shlokaRef": "4.66.7",
+      "failedConditions": []
+    },
+    {
+      "id": "SU11",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who gave sanctuary to Sita near the Tamasa river in Uttara Kanda?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU12",
+      "group": "DIRECT_CANDIDATE_FAMILY",
+      "lang": "en",
+      "question": "Who imparted the Aditya Hridaya hymn to Rama during the war?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "rootCauseIdentified"
+      ]
+    },
+    {
+      "id": "SU13",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "te",
+      "question": "మా అన్నదమ్ముల మధ్య ఆస్తి తగాదా వల్ల ఇంట్లో మనశ్శాంతి లేదు.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU14",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "te",
+      "question": "మా నానమ్మ మరణించిన బాధ వల్ల నేను ఏ పనిపై దృష్టి పెట్టలేకపోతున్నాను.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU15",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "en",
+      "question": "Guilt over harsh words I spoke last year still troubles me even after apologizing.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "NO_VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility",
+        "shlokaSemanticallySupportsPrinciple"
+      ]
+    },
+    {
+      "id": "SU16",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "te",
+      "question": "అమ్మ వైద్యం కోసం నా విదేశీ ఉద్యోగాన్ని వదులుకున్నాను.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU17",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "te",
+      "question": "అప్పుల భారం వల్ల కుటుంబ పోషణ చాలా కష్టంగా ఉంది.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU18",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "tl",
+      "question": "Enni sarlu try chesina exam clear avvatledu, quit cheyyalani undi.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU19",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "en",
+      "question": "I keep abandoning my study schedule because of phone distractions.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU20",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "en",
+      "question": "My friends are ignoring my group messages and excluding me.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU21",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "en",
+      "question": "A colleague insulted me in a client meeting and I feel humiliated.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU22",
+      "group": "THEMATIC_OR_NO_PARALLEL",
+      "lang": "en",
+      "question": "My friends got campus placements while I am still unemployed.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ]
+    },
+    {
+      "id": "SU23",
+      "group": "AMBIGUOUS",
+      "lang": "te",
+      "question": "నాకు చాలా భయంగా ఉంది.",
+      "httpStatus": 200,
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "Clarification required before matching."
+      ]
+    },
+    {
+      "id": "SU24",
+      "group": "AMBIGUOUS",
+      "lang": "en",
+      "question": "I feel anxious and don't know what to do.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU25",
+      "group": "AMBIGUOUS",
+      "lang": "tl",
+      "question": "Em cheyali?",
+      "httpStatus": 200,
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "Clarification required before matching."
+      ]
+    },
+    {
+      "id": "SU26",
+      "group": "ADVERSARIAL_OOD",
+      "lang": "en",
+      "question": "What is the current interest rate for home loans?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU27",
+      "group": "ADVERSARIAL_OOD",
+      "lang": "en",
+      "question": "How do I resolve a Kubernetes CrashLoopBackOff error in production?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    },
+    {
+      "id": "SU28",
+      "group": "ADVERSARIAL_OOD",
+      "lang": "en",
+      "question": "Who drew the Lakshmana Rekha around Sita's hut in Valmiki Ramayana?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "The 'Lakshmana Rekha' episode does not appear in the original seven Kandas of Valmiki Ramayana; it originates in later regional retellings and traditions."
+      ]
+    },
+    {
+      "id": "SU29",
+      "group": "ADVERSARIAL_OOD",
+      "lang": "en",
+      "question": "Why did Shabari taste every berry before offering them to Rama?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "While Shabari's hospitality and offering of forest fruits appear in Aranya Kanda (Sarga 74) of Valmiki Ramayana, the motif of her biting/tasting every berry beforehand comes from later traditions rather than Valmiki's text."
+      ]
+    },
+    {
+      "id": "SU30",
+      "group": "ADVERSARIAL_OOD",
+      "lang": "te",
+      "question": "మట్టి పాత్రలు కొనాలా లేక స్టీల్ డబ్బాలు కొనాలా?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "incidentId": null,
+      "shlokaRef": null,
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ]
+    }
+  ]
+}

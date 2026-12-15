@@ -1,0 +1,69 @@
+{
+  "generatedAt": "2026-12-13T07:18:01.305Z",
+  "totalEntries": 365,
+  "counts": {
+    "automatedVerified": 365,
+    "needsReview": 0,
+    "rejected": 0,
+    "shlokaEnglishTranslationAvailable": 51,
+    "shlokaEnglishTranslationUnavailable": 314
+  },
+  "corrections": [
+    {
+      "label": "Former Day 229 (dataset index 227)",
+      "currentDayAfterOrdering": 229,
+      "before": {
+        "topicCategory": "Career struggles and unemployment",
+        "coordinate": "5.13.24",
+        "incidentId": "EVT_SUNDARA_013",
+        "dailyWisdom": "Reputation for fairness outlasts every temporary faction.",
+        "lifeLessonSummary": "Office politics, gossip, and avoiding rumors."
+      },
+      "after": {
+        "topicCategory": "Career struggles and unemployment",
+        "coordinate": "5.13.24",
+        "incidentId": "EVT_SUNDARA_013",
+        "dailyWisdom": "Discouragement ends the journey only if you stop searching for the next open path.",
+        "lifeLesson": "Has a long job search or painful career rejection tempted you to quit in despair? Grounded in Sundara Kanda (13.24) on career struggles and unemployment, refuse catastrophic hopelessness, list one unsearched avenue or skill gap, and execute one concrete step toward it today. Keep moving forward purposefully—despair guarantees defeat, while steady search preserves hope.",
+        "englishShlokaAvailable": false,
+        "englishShlokaTranslation": "Translation Unavailable",
+        "groundingEvidence": "EVT_SUNDARA_013 (Sundara Kanda, Sarga 13) — Principles: Recognize catastrophic spiraling thoughts without treating them as inevitable real-world facts., Identify the single next unsearched avenue or action rather than worrying about the entire distant outcome.. Situation: Hanuman Overcomes Paralyzing Despair in Ashoka Vatika: Moving from Panic to Action [Matched concepts: long, search, despair, catastrophic, unsearched, avenue, defeat, while]",
+        "auditStatus": "VERIFIED"
+      }
+    },
+    {
+      "label": "Former Day 246 (dataset index 231)",
+      "currentDayAfterOrdering": 246,
+      "before": {
+        "topicCategory": "Laziness, procrastination and time management",
+        "coordinate": "1.22.17",
+        "incidentId": "EVT_BALA_022",
+        "dailyWisdom": "Hours wasted casually can never be bought back at any price.",
+        "lifeLessonSummary": "Audit wasted hours and reclaim time as irreplaceable capital."
+      },
+      "after": {
+        "topicCategory": "Hard work, discipline and consistency",
+        "coordinate": "1.22.17",
+        "incidentId": "EVT_BALA_022",
+        "dailyWisdom": "Foundational training and healthy stamina carry you through trials that defeat hurried effort.",
+        "lifeLesson": "Are you expecting big results without building foundational preparation and stamina under wise guidance? Grounded in Bala Kanda (22.17) on hard work, discipline and consistency, prioritize proper rest and mental readiness before intense tasks, and practice one foundational drill from an experienced mentor today. Build quiet preparation before the trial arrives—steady training sustains you under pressure.",
+        "englishShlokaAvailable": false,
+        "englishShlokaTranslation": "Translation Unavailable",
+        "groundingEvidence": "EVT_BALA_022 (Bala Kanda, Sarga 22) — Principles: Prioritize basic mental and physical well-being (proper rest, nutrition, stamina) before entering high-stress environments., Submit willingly to rigorous training and objective feedback from mentors.. Situation: Sage Vishwamitra Initiates Rama and Lakshmana in Bala and Atibala Mantras [Matched concepts: discipline, stamina, under, wise, guidance, prioritize, proper, rest]",
+        "auditStatus": "VERIFIED"
+      }
+    }
+  ],
+  "remainingNeedsReview": [],
+  "uniqueness": {
+    "uniqueCoordinates": 365,
+    "exactDuplicateLessons": 0,
+    "nearDuplicateLessonPairs": 0,
+    "exactDuplicateWisdoms": 0,
+    "nearDuplicateWisdomPairs": 0,
+    "maxLessonSimilarity": 0.35,
+    "maxWisdomSimilarity": 0.375,
+    "passed": true
+  },
+  "humanScholarReviewStatus": "NOT_HUMAN_SCHOLAR_REVIEWED"
+}

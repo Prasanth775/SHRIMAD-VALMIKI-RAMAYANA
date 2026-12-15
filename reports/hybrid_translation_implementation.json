@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-13T07:10:00.000Z",
+  "architecture": "100% Local On-Demand Sanskrit Translation System (Zero External APIs)",
+  "filesRemoved": [
+    "lib/translation/online-provider.ts"
+  ],
+  "filesCreated": [
+    "lib/translation/shloka-cache.ts",
+    "lib/translation/local-sanskrit-nlp.ts",
+    "lib/translation/hybrid-translator.ts",
+    "app/api/shlokas/translate/route.ts",
+    "tests/hybrid-translation.test.ts",
+    "reports/hybrid_translation_implementation.json",
+    "reports/hybrid_translation_implementation.md"
+  ],
+  "filesModified": [
+    "components/ShlokaDetailClient.tsx",
+    "tests/seven-kanda-translation-pipeline.test.ts"
+  ],
+  "externalApiDependencies": {
+    "googleCloudTranslationRemoved": true,
+    "externalTranslationProvidersCount": 0,
+    "externalApiKeysCount": 0,
+    "externalNetworkRequestsDuringTranslation": 0
+  },
+  "localTranslationPipeline": [
+    "1. Validate canonical Kanda-Sarga-Shloka coordinate against local 7-Kanda JSONs",
+    "2. Return existing approved local translation if present (status: approved)",
+    "3. Check persistent local cache keyed by coordinate::sourceHash::targetLang::providerVersion",
+    "4. Check local Sanskrit refrain similarity (>= 0.92 Jaccard) against verified local parallel shlokas (status: pending_review)",
+    "5. Run local Sanskrit NLP tokenizer, Devanagari normalizer, particle/vibhakti/compound analyzer, and EN/TE lexical mapping (status: pending_review | partial | unavailable)"
+  ],
+  "honestCapabilitiesAndLimitations": {
+    "approvedVerseTranslationsAvailableLocally": 56,
+    "totalUniqueCanonicalCoordinates": 22681,
+    "curatedSanskritLexiconSize": 109,
+    "limitation": "Full sentence-level translation of all 22,681 shlokas is not possible solely from the 109-word local lexicon and 56 approved parallel verses; un-translated verses return honest partial word-level glosses (status: partial) or unavailable without fabricating meanings."
+  },
+  "corpusBaselineHashes": {
+    "1_balakanda.json": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+    "2_ayodhyakanda.json": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+    "3_aranyakanda.json": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+    "4_kishkindhakanda.json": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+    "5_sundarakanda.json": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+    "6_yudhhakanda.json": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+    "7_uttarakanda.json": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263"
+  }
+}

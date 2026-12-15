@@ -1,0 +1,56 @@
+[
+  {
+    "label": "Explain this story more.",
+    "query": "Explain this story more.",
+    "expectedType": "FOLLOW_UP",
+    "actualType": "FOLLOW_UP",
+    "expectedIntent": "incident_details",
+    "actualIntent": "incident_details",
+    "passed": true
+  },
+  {
+    "label": "What does this Shloka mean?",
+    "query": "What does this Shloka mean?",
+    "expectedType": "FOLLOW_UP",
+    "actualType": "FOLLOW_UP",
+    "expectedIntent": "show_original_shloka",
+    "actualIntent": "show_original_shloka",
+    "passed": true
+  },
+  {
+    "label": "How can I apply this in my job?",
+    "query": "How can I apply this in my job?",
+    "expectedType": "FOLLOW_UP",
+    "actualType": "FOLLOW_UP",
+    "expectedIntent": "practical_lesson",
+    "actualIntent": "practical_lesson",
+    "passed": true
+  },
+  {
+    "label": "Is there another example?",
+    "query": "Is there another example?",
+    "expectedType": "FOLLOW_UP",
+    "actualType": "FOLLOW_UP",
+    "expectedIntent": "another_incident",
+    "actualIntent": "another_incident",
+    "passed": true
+  },
+  {
+    "label": "Explain in Telugu.",
+    "query": "Explain in Telugu.",
+    "expectedType": "FOLLOW_UP",
+    "actualType": "FOLLOW_UP",
+    "expectedIntent": "explain_in_telugu",
+    "actualIntent": "explain_in_telugu",
+    "passed": true
+  },
+  {
+    "label": "Topic change resets context",
+    "query": "My close friend betrayed my trust and leaked my secrets.",
+    "expectedType": "GUIDANCE",
+    "actualType": "GUIDANCE",
+    "expectedIntent": null,
+    "actualIntent": null,
+    "passed": true
+  }
+]

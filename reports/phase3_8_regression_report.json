@@ -1,0 +1,17 @@
+{
+  "vitest": {
+    "testFilesPassed": 26,
+    "testFilesTotal": 26,
+    "testsPassed": 454,
+    "testsTotal": 454,
+    "exitCode": 0
+  },
+  "typescript": {
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "status": "succeeded",
+    "exitCode": 0
+  }
+}

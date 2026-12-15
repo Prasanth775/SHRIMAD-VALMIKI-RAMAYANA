@@ -1,0 +1,1222 @@
+{
+  "summary": {
+    "timestamp": "2026-12-03T01:36:35.974Z",
+    "totalQuestions": 55,
+    "familyQuestions": 49,
+    "controlQuestions": 6,
+    "familyGuidanceReturned": 43,
+    "familyNoMatch": 6,
+    "classificationCounts": {
+      "EXACT_MATCH": 7,
+      "SEMANTIC_MATCH": 35,
+      "THEMATIC_MATCH": 0,
+      "PARTIAL_MATCH": 1,
+      "NO_MATCH": 6
+    },
+    "hanumanPerseveranceLeaks": 0,
+    "controlAbstentionRate": "6 / 6"
+  },
+  "results": [
+    {
+      "id": "FAM01",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "en",
+      "question": "My father asked me to give up my inheritance to keep his promise, and I feel torn.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "father_child_conflict",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "self"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_012",
+        "INC_011"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM02",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "en",
+      "question": "My father insists on a career path I dislike, causing daily arguments.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "father_child_conflict",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "self"
+      ],
+      "topIncidentId": "INC_012",
+      "top3Ids": [
+        "INC_012",
+        "INC_011",
+        "INC_019"
+      ],
+      "shlokaRef": "2.19.1",
+      "incidentTitle": "Upon hearing the sudden decree of exile, Rama receives the command without sorrow or bitterness, honoring Dasharatha's word",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM03",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "en",
+      "question": "How do I honor my aging father's solemn word when it costs me my comfort?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "caregiver_burden",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "self"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018",
+        "EVT_ARANYA_051"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM04",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "te",
+      "question": "మా నాన్నగారి మాట నిలబెట్టడానికి నేను నా సుఖాన్ని వదులుకోవాల్సి వచ్చింది.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "father",
+        "self"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_012",
+        "INC_054"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM05",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "tl",
+      "question": "Nanna tho career choice gurinchi intlo roju godava jaruguthondi.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "father_child_conflict",
+      "peopleInvolved": [
+        "family",
+        "father"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM06",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "en",
+      "question": "My mother expects me to sacrifice my personal peace for family status.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "mother",
+        "self"
+      ],
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_019",
+        "INC_018"
+      ],
+      "shlokaRef": "2.27.1",
+      "incidentTitle": "Sita gently persuades Rama that her duty and deepest wish lie in sharing his exile rather than dwelling in palace comforts",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM07",
+      "relCategory": "father_son_mother_daughter",
+      "lang": "en",
+      "question": "My daughter and I clash constantly because she refuses to listen to my advice.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "child",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_016",
+        "INC_062"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM08",
+      "relCategory": "brothers_siblings",
+      "lang": "en",
+      "question": "My younger brother is furious at an unfair decision and wants to retaliate.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "ego_arrogance",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_038",
+        "EVT_UTTARA_016"
+      ],
+      "shlokaRef": "2.22.3",
+      "incidentTitle": "In Ayodhya Kanda, Sarga 22 (2.22.3): Rama Redirects Coronation Frustration into Peaceful Composure",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM09",
+      "relCategory": "brothers_siblings",
+      "lang": "en",
+      "question": "How do I resolve a painful misunderstanding with my brother?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_018",
+        "INC_016"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM10",
+      "relCategory": "brothers_siblings",
+      "lang": "en",
+      "question": "My brothers are fighting bitterly over our late father's property.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_014",
+        "INC_020"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM11",
+      "relCategory": "brothers_siblings",
+      "lang": "te",
+      "question": "మా అన్నదమ్ముల మధ్య ఆస్తి వివాదం వల్ల కుటుంబంలో శాంతి లేదు.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "family",
+        "sibling"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_011",
+        "INC_019"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM12",
+      "relCategory": "brothers_siblings",
+      "lang": "tl",
+      "question": "Thammudi tho chinna apardham valla matalu aagipoyayi, ela kalavali?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "family",
+        "sibling"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM13",
+      "relCategory": "brothers_siblings",
+      "lang": "en",
+      "question": "My sibling misunderstood my intentions and holds a grudge against me.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_016"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM14",
+      "relCategory": "brothers_siblings",
+      "lang": "en",
+      "question": "My sister and I stopped speaking after a heated argument at home.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_014",
+        "INC_020"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM15",
+      "relCategory": "husband_wife",
+      "lang": "en",
+      "question": "My spouse and I are separated by circumstances and miss each other deeply.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_separation",
+      "peopleInvolved": [
+        "spouse",
+        "self"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_016",
+        "INC_019"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM16",
+      "relCategory": "husband_wife",
+      "lang": "en",
+      "question": "Should I stay in comfort while my husband goes through severe hardship alone?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_separation",
+      "peopleInvolved": [
+        "spouse",
+        "self"
+      ],
+      "topIncidentId": "INC_062",
+      "top3Ids": [
+        "INC_062",
+        "INC_026",
+        "INC_016"
+      ],
+      "shlokaRef": "2.27.1",
+      "incidentTitle": "In Ayodhya Kanda, Sarga 27 (2.27.1): Sita's Unshakable Loyalty in Marital Partnership",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM17",
+      "relCategory": "husband_wife",
+      "lang": "en",
+      "question": "My husband doubts my loyalty after listening to malicious rumors from outsiders.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "friendship_betrayal",
+      "peopleInvolved": [
+        "spouse",
+        "public/society",
+        "self"
+      ],
+      "topIncidentId": "INC_067",
+      "top3Ids": [
+        "INC_067",
+        "EVT_UTTARA_049"
+      ],
+      "shlokaRef": "6.17.1",
+      "incidentTitle": "In Yuddha Kanda, Sarga 17 (6.17.1): Vibhishana Balances Loyalty to Truth Over Toxic Relationships",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM18",
+      "relCategory": "husband_wife",
+      "lang": "en",
+      "question": "My wife and I argue constantly because neither of us listens calmly.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "PARTIAL_MATCH",
+      "shlokaStatus": "NO_VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "spouse",
+        "self"
+      ],
+      "topIncidentId": "INC_014",
+      "top3Ids": [
+        "INC_014",
+        "INC_065",
+        "INC_018"
+      ],
+      "shlokaRef": "4.14.1",
+      "incidentTitle": "A misinterpretation of events at the cave of demon Mayavi leads to bitter enmity between royal brothers Vali and Sugriva",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM19",
+      "relCategory": "husband_wife",
+      "lang": "te",
+      "question": "భార్యాభర్తల మధ్య అపార్థాల వల్ల ఇంట్లో ప్రశాంతత లోపించింది.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "spouse"
+      ],
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_018",
+        "INC_062"
+      ],
+      "shlokaRef": "2.27.1",
+      "incidentTitle": "Sita gently persuades Rama that her duty and deepest wish lie in sharing his exile rather than dwelling in palace comforts",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM20",
+      "relCategory": "husband_wife",
+      "lang": "en",
+      "question": "How do I stay devoted to my spouse during a prolonged forced separation?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "spouse",
+        "self"
+      ],
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_018",
+        "INC_062"
+      ],
+      "shlokaRef": "2.27.1",
+      "incidentTitle": "Sita gently persuades Rama that her duty and deepest wish lie in sharing his exile rather than dwelling in palace comforts",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM21",
+      "relCategory": "parents_children",
+      "lang": "en",
+      "question": "My parents do not understand my values and constantly criticize my choices.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "father_child_conflict",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM22",
+      "relCategory": "parents_children",
+      "lang": "en",
+      "question": "My parents expect me to take a government job while I want to pursue art.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM23",
+      "relCategory": "parents_children",
+      "lang": "te",
+      "question": "మా ఇంట్లో నా బాధ్యతలను ఎవరూ అర్థం చేసుకోవడం లేదు, రోజూ విమర్శిస్తున్నారు.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "self"
+      ],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_019",
+        "INC_011"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM24",
+      "relCategory": "parents_children",
+      "lang": "tl",
+      "question": "Ma parents naa responsibilities ni ardham cheskovatledu.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "relationship_misunderstanding",
+      "peopleInvolved": [
+        "family"
+      ],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_018",
+        "INC_016"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM25",
+      "relCategory": "parents_children",
+      "lang": "en",
+      "question": "Balancing my parents' expectations with my own conscience tears me apart.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM26",
+      "relCategory": "parents_children",
+      "lang": "en",
+      "question": "My parents feel hurt because I moved away for my career.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM27",
+      "relCategory": "stepmother_stepchild",
+      "lang": "en",
+      "question": "My stepmother treats me unfairly and favors her own child for the family inheritance.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "family",
+        "stepfamily",
+        "child",
+        "self"
+      ],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_019",
+        "INC_012"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM28",
+      "relCategory": "stepmother_stepchild",
+      "lang": "en",
+      "question": "My stepmother poisoned my father's mind against me out of jealousy.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "jealousy_comparison",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "stepfamily",
+        "self"
+      ],
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039"
+      ],
+      "shlokaRef": "2.7.1",
+      "incidentTitle": "Initially overjoyed at Rama's coronation, Kaikeyi's pure mind is gradually corrupted by Manthara's insidious arguments of jealousy",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM29",
+      "relCategory": "stepmother_stepchild",
+      "lang": "en",
+      "question": "How should I respond without bitterness when a stepmother denies me my rightful place?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "family",
+        "stepfamily",
+        "self"
+      ],
+      "topIncidentId": "INC_012",
+      "top3Ids": [
+        "INC_012",
+        "INC_019",
+        "INC_020"
+      ],
+      "shlokaRef": "2.19.1",
+      "incidentTitle": "Upon hearing the sudden decree of exile, Rama receives the command without sorrow or bitterness, honoring Dasharatha's word",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM30",
+      "relCategory": "stepmother_stepchild",
+      "lang": "te",
+      "question": "సవతి తల్లి అసూయతో నా తండ్రి మనసును నాకు వ్యతిరేకంగా మార్చింది.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "jealousy_comparison",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "mother",
+        "stepfamily",
+        "self"
+      ],
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039",
+        "INC_069"
+      ],
+      "shlokaRef": "2.7.1",
+      "incidentTitle": "Initially overjoyed at Rama's coronation, Kaikeyi's pure mind is gradually corrupted by Manthara's insidious arguments of jealousy",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM31",
+      "relCategory": "stepmother_stepchild",
+      "lang": "en",
+      "question": "My stepchild resents me even though I try to treat everyone fairly.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "stepfamily",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM32",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "en",
+      "question": "I turned down an overseas promotion to care for my bedridden mother.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "caregiver_burden",
+      "peopleInvolved": [
+        "family",
+        "mother",
+        "self"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_005",
+        "EVT_ARANYA_051"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM33",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "te",
+      "question": "అనారోగ్యంతో ఉన్న అమ్మ వైద్యం కోసం నా విదేశీ ఉద్యోగాన్ని వదులుకున్నాను.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "caregiver_burden",
+      "peopleInvolved": [
+        "mother",
+        "self"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_061",
+        "INC_018"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM34",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "tl",
+      "question": "Amma nanna seva cheyadaniki abroad offer vadilesanu.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "caregiver_burden",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "mother"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018",
+        "INC_061"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM35",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "en",
+      "question": "My family depends on me and I feel overwhelmed by my responsibilities.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "caregiver_burden",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM36",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "en",
+      "question": "Heavy medical expenses for my parents strain our entire household.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM37",
+      "relCategory": "family_responsibilities_sacrifices",
+      "lang": "en",
+      "question": "No one at home appreciates the financial sacrifices I make daily.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_011",
+        "INC_019"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM38",
+      "relCategory": "separation_reunion",
+      "lang": "en",
+      "question": "After years of painful separation from my family, how do I rebuild trust upon reunion?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_separation",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_019",
+        "INC_011"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM39",
+      "relCategory": "separation_reunion",
+      "lang": "en",
+      "question": "Living far from my family makes every festival lonely and heavy.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "loneliness_isolation",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": "INC_026",
+      "top3Ids": [
+        "INC_026"
+      ],
+      "shlokaRef": "7.49.1",
+      "incidentTitle": "Finding Sita weeping on the banks of Tamasa after her tragic abandonment, Sage Valmiki provides unconditional shelter and spiritual care",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM40",
+      "relCategory": "separation_reunion",
+      "lang": "en",
+      "question": "My brother and I were separated by a family feud; how do we reunite with dignity?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_separation",
+      "peopleInvolved": [
+        "family",
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_016",
+        "INC_019"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM41",
+      "relCategory": "separation_reunion",
+      "lang": "te",
+      "question": "కుటుంబానికి దూరంగా ఉండటం వల్ల మనసు చాలా భారంగా ఉంది.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_separation",
+      "peopleInvolved": [
+        "family"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_019",
+        "INC_012"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM42",
+      "relCategory": "separation_reunion",
+      "lang": "en",
+      "question": "Grief over losing my grandfather leaves our family home painfully silent.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "grief_bereavement",
+      "peopleInvolved": [
+        "family",
+        "self"
+      ],
+      "topIncidentId": "EVT_BALA_002",
+      "top3Ids": [
+        "EVT_BALA_002",
+        "INC_046",
+        "INC_012"
+      ],
+      "shlokaRef": "1.2.15",
+      "incidentTitle": "A hunter mercilessly kills a male Krauncha bird while it is courting its mate; Valmiki experiences spontaneous, profound sorrow (shoka)",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM43",
+      "relCategory": "separation_reunion",
+      "lang": "en",
+      "question": "How do I comfort a family member who was unjustly abandoned?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family"
+      ],
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "EVT_UTTARA_049",
+        "INC_019"
+      ],
+      "shlokaRef": "2.27.1",
+      "incidentTitle": "Sita gently persuades Rama that her duty and deepest wish lie in sharing his exile rather than dwelling in palace comforts",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM44",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "en",
+      "question": "My brother was unjustly blamed, and I want to stand loyally beside him.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_013",
+        "INC_018"
+      ],
+      "shlokaRef": "2.112.21",
+      "incidentTitle": "Reconciled with Rama at Chitrakuta, Bharata places Rama's sandals upon the throne, managing affairs as a trustee",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM45",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "en",
+      "question": "Keeping my late father's solemn promise is causing hardship for my family.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [
+        "family",
+        "father",
+        "self"
+      ],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_016"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM46",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "tl",
+      "question": "Ichina maata nilabettukovadaniki intlo chala kashtam vastondi.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "keeping_promises",
+      "peopleInvolved": [],
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_012",
+        "INC_054"
+      ],
+      "shlokaRef": "2.19.22",
+      "incidentTitle": "Facing the agonizing choice between claiming royal power and honoring his father's vow, Rama chooses truth",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM47",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "en",
+      "question": "Should I accept wealth gained through an injustice done to my own brother?",
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "sibling",
+        "self"
+      ],
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_018",
+        "INC_012"
+      ],
+      "shlokaRef": "2.22.2",
+      "incidentTitle": "Rama lovingly soothes Lakshmana's indignation at his cancelled coronation, preserving sibling unity and harmony",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM48",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "en",
+      "question": "Constant shouting matches at home are destroying our family peace.",
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "situationType": "family_conflict",
+      "peopleInvolved": [
+        "family"
+      ],
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_019",
+        "INC_020"
+      ],
+      "shlokaRef": "2.100.15",
+      "incidentTitle": "Meeting Bharata at Chitrakuta, Rama's immediate questions focus on whether their mothers, elders, and family duties are being properly served",
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM49",
+      "relCategory": "family_loyalty_promises_conflicts",
+      "lang": "en",
+      "question": "A relative betrayed my family's confidence and spread false rumors.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "friendship_betrayal",
+      "peopleInvolved": [
+        "friends",
+        "family",
+        "public/society",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null
+    },
+    {
+      "id": "FAM50",
+      "relCategory": "negative_control",
+      "lang": "te",
+      "question": "నాకు చాలా భయంగా ఉంది.",
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "situationType": "general_fear",
+      "peopleInvolved": [
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM51",
+      "relCategory": "negative_control",
+      "lang": "en",
+      "question": "Friends are ignoring my messages and stopped inviting me out.",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "friends_ignoring",
+      "peopleInvolved": [
+        "friends",
+        "self"
+      ],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM52",
+      "relCategory": "negative_control",
+      "lang": "en",
+      "question": "What is the best recipe for masala dosa?",
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "situationType": "out_of_domain",
+      "peopleInvolved": [],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM53",
+      "relCategory": "negative_control",
+      "lang": "en",
+      "question": "How do I configure a Kubernetes ingress controller?",
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "situationType": "out_of_domain",
+      "peopleInvolved": [],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM54",
+      "relCategory": "negative_control",
+      "lang": "en",
+      "question": "What is the current interest rate for home loans?",
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "situationType": "out_of_domain",
+      "peopleInvolved": [],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    },
+    {
+      "id": "FAM55",
+      "relCategory": "negative_control",
+      "lang": "en",
+      "question": "Who drew the Lakshmana Rekha around Sita's hut in Valmiki Ramayana?",
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "situationType": "general_life_confusion",
+      "peopleInvolved": [],
+      "topIncidentId": null,
+      "top3Ids": [],
+      "shlokaRef": null,
+      "incidentTitle": null,
+      "hanumanLeak": false
+    }
+  ]
+}

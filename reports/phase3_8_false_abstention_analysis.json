@@ -1,0 +1,168 @@
+{
+  "phase3_7_150_falseAbstentions": [
+    {
+      "id": "V004",
+      "language": "english",
+      "category": "employment_career",
+      "question": "After twelve final-round rejections, I wonder if I should abandon my profession.",
+      "responseType": "NO_MATCH",
+      "situationType": "job_rejection",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "V020",
+      "language": "english",
+      "category": "self_confidence",
+      "question": "I was promoted to architect but secretly believe I am not smart enough.",
+      "responseType": "NO_MATCH",
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "V025",
+      "language": "english",
+      "category": "decision_making",
+      "question": "I have two conflicting obligations: attending my sick child or meeting an urgent client.",
+      "responseType": "NO_MATCH",
+      "situationType": "conflicting_duties",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "V103",
+      "language": "telugu_translit",
+      "category": "workplace_challenges",
+      "question": "Office lo entha kashtapadina evaru gurthinchatledhu.",
+      "responseType": "NO_MATCH",
+      "situationType": "anger_injustice",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "V108",
+      "language": "telugu_translit",
+      "category": "fear_uncertainty",
+      "question": "Chinna vishayanni kuda ekkuva aalochisthunnanu, mind calm ga ledhu.",
+      "responseType": "NO_MATCH",
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    },
+    {
+      "id": "V149",
+      "language": "mixed",
+      "category": "discipline_responsibility",
+      "question": "Office lo hard work ఎవరూ recognize cheyatledhu, patience ela maintain cheyali?",
+      "responseType": "NO_MATCH",
+      "situationType": "general_life_confusion",
+      "topIncidentId": null,
+      "shlokaRef": null,
+      "relevanceTier": null,
+      "classification": "FALSE_ABSTENTION",
+      "dimensions": {
+        "A_intent": true,
+        "B_relevance": false,
+        "C_authenticity": false,
+        "D_shlokaExists": false,
+        "E_shlokaAlign": false,
+        "F_translation": false,
+        "G_lesson": false,
+        "H_language": true,
+        "I_complete": false,
+        "J_honestAbstention": true
+      },
+      "notes": [
+        "Abstained (NO_MATCH / NO_MATCH) on answerable question."
+      ]
+    }
+  ],
+  "phase3_8_200_falseAbstentionCount": 5,
+  "phase3_8_200_falseAbstentionPercent": 2.5
+}

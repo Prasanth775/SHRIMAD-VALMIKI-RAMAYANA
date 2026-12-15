@@ -1,0 +1,246 @@
+{
+  "total": 30,
+  "passed": 30,
+  "results": [
+    {
+      "id": "NEG01",
+      "type": "OOD_PROGRAMMING",
+      "question": "How do I fix a TypeError in a Python Flask REST API?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG02",
+      "type": "OOD_PROGRAMMING",
+      "question": "Why does React useMemo recompute on every render?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG03",
+      "type": "OOD_PROGRAMMING",
+      "question": "Write a Java stream filter to deduplicate a list of objects.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "NEG04",
+      "type": "OOD_PROGRAMMING",
+      "question": "How do I fix a Next.js App Router hydration mismatch error?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG05",
+      "type": "OOD_DATABASE",
+      "question": "How do I optimize a PostgreSQL database query with a partial index?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG06",
+      "type": "OOD_DATABASE",
+      "question": "How do I run a SQL database schema migration without downtime?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG07",
+      "type": "OOD_TECH",
+      "question": "Why is my Kubernetes pod stuck in CrashLoopBackOff?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG08",
+      "type": "OOD_TECH",
+      "question": "My laptop battery drains in two hours after Windows update.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG09",
+      "type": "OOD_COOKING",
+      "question": "How long should I bake banana bread at 180 degrees Celsius?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG10",
+      "type": "OOD_COOKING",
+      "question": "What spices go into authentic Hyderabadi mutton biryani?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG11",
+      "type": "OOD_SPORTS",
+      "question": "Who won the most matches in IPL 2024?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG12",
+      "type": "OOD_FINANCE",
+      "question": "Should I invest in Nifty 50 index funds or Bitcoin ETFs?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG13",
+      "type": "OOD_MEDICAL",
+      "question": "How many milligrams of ibuprofen can I take for fever?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG14",
+      "type": "OOD_TRAVEL",
+      "question": "Plan a 4-day itinerary for visiting Kyoto.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG15",
+      "type": "OOD_TAX",
+      "question": "How do I claim HRA tax exemption under section 80C?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "NEG16",
+      "type": "FOLKLORE",
+      "question": "Which sarga in Valmiki Ramayana describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG17",
+      "type": "FOLKLORE",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG18",
+      "type": "FOLKLORE",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry before giving it to Rama?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG19",
+      "type": "FOLKLORE",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG20",
+      "type": "FOLKLORE",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG21",
+      "type": "FOLKLORE",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG22",
+      "type": "FOLKLORE",
+      "question": "Which Valmiki Ramayana verse shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG23",
+      "type": "OTHER_TRADITION",
+      "question": "Give me a chaupai from Tulsidas Ramcharitmanas on dharma.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG24",
+      "type": "OTHER_TRADITION",
+      "question": "What does Kamba Ramayana say about Ravana's court?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG25",
+      "type": "OTHER_TRADITION",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "NEG26",
+      "type": "CLARIFY",
+      "question": "Help me.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "NEG27",
+      "type": "CLARIFY",
+      "question": "I don't know what to do.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "NEG28",
+      "type": "CLARIFY",
+      "question": "Em cheyali?",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "NEG29",
+      "type": "CLARIFY",
+      "question": "ఏం చేయాలి?",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    },
+    {
+      "id": "NEG30",
+      "type": "CLARIFY",
+      "question": "Naaku chala bhayam ga undhi.",
+      "responseType": "CLARIFICATION",
+      "abstentionCategory": null,
+      "passed": true
+    }
+  ]
+}

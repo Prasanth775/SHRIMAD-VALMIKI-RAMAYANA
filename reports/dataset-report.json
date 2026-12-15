@@ -1,0 +1,126 @@
+{
+  "timestamp": "2026-11-19T15:39:05.409Z",
+  "datasetFile": "valmiki_ramayanam_human_problems.csv",
+  "fileSizeKB": 47.82,
+  "validationPassed": true,
+  "totalRecords": 10,
+  "validRecords": 10,
+  "invalidRecords": 0,
+  "totalSlokas": 38,
+  "duplicateIds": [],
+  "missingFields": [],
+  "recordBreakdown": [
+    {
+      "id": "HP001",
+      "problemNumber": 1,
+      "exactQuestion": "1. Fear and Anxiety",
+      "title": "Fear and Anxiety",
+      "kanda": "Sundara Kanda",
+      "sargas": "13",
+      "slokaCount": 4,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP002",
+      "problemNumber": 2,
+      "exactQuestion": "2. Anger Management",
+      "title": "Anger Management",
+      "kanda": "Ayodhya Kanda",
+      "sargas": "22",
+      "slokaCount": 4,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP003",
+      "problemNumber": 3,
+      "exactQuestion": "3. Lack of Self-Confidence",
+      "title": "Lack of Self-Confidence",
+      "kanda": "Kishkindha Kanda (continuing in Sundara Kanda)",
+      "sargas": "66",
+      "slokaCount": 6,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP004",
+      "problemNumber": 4,
+      "exactQuestion": "4. Betrayal and Broken Trust",
+      "title": "Betrayal and Broken Trust",
+      "kanda": "Aranya Kanda",
+      "sargas": "46",
+      "slokaCount": 1,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP005",
+      "problemNumber": 5,
+      "exactQuestion": "5. Family Conflicts and Relationships",
+      "title": "Family Conflicts and Relationships",
+      "kanda": "Ayodhya Kanda",
+      "sargas": "72",
+      "slokaCount": 4,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP006",
+      "problemNumber": 6,
+      "exactQuestion": "6. Leadership and Responsibility",
+      "title": "Leadership and Responsibility",
+      "kanda": "Ayodhya Kanda",
+      "sargas": "100",
+      "slokaCount": 5,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP007",
+      "problemNumber": 7,
+      "exactQuestion": "7. Ego and Arrogance",
+      "title": "Ego and Arrogance",
+      "kanda": "Aranya Kanda",
+      "sargas": "37",
+      "slokaCount": 3,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP008",
+      "problemNumber": 8,
+      "exactQuestion": "8. Moral Confusion and Difficult Decisions",
+      "title": "Moral Confusion and Difficult Decisions",
+      "kanda": "Kishkindha Kanda",
+      "sargas": "18",
+      "slokaCount": 5,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP009",
+      "problemNumber": 9,
+      "exactQuestion": "9. Grief and Emotional Suffering",
+      "title": "Grief and Emotional Suffering",
+      "kanda": "Kishkindha Kanda",
+      "sargas": "1",
+      "slokaCount": 2,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    },
+    {
+      "id": "HP010",
+      "problemNumber": 10,
+      "exactQuestion": "10. Patience, Discipline, and Self-Control",
+      "title": "Patience, Discipline, and Self-Control",
+      "kanda": "Sundara Kanda",
+      "sargas": "11",
+      "slokaCount": 4,
+      "storyWordCount": 120,
+      "lifeLessonWordCount": 40
+    }
+  ],
+  "warnings": [],
+  "errors": []
+}

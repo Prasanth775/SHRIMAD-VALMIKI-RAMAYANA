@@ -1,0 +1,2807 @@
+{
+  "total": 400,
+  "genuinelyAnswerable": 380,
+  "notAnswerable": 20,
+  "items": [
+    {
+      "id": "AUD312_E001",
+      "language": "english",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Every night this week I stare at my medical entrance notes and my heart races so hard I cannot absorb a single line. [audit-1]"
+    },
+    {
+      "id": "AUD312_E002",
+      "language": "english",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Seven final interviews since January and every single one ended with a polite rejection email. [audit-2]"
+    },
+    {
+      "id": "AUD312_E003",
+      "language": "english",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "During the quarterly review, my VP laughed off my six months of research in front of thirty colleagues. [audit-3]"
+    },
+    {
+      "id": "AUD312_E004",
+      "language": "english",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I stayed up all weekend fixing the production outage, and on Monday my lead presented it to leadership as his own. [audit-4]"
+    },
+    {
+      "id": "AUD312_E005",
+      "language": "english",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Our regional head asked me to sign off on a safety inspection we never actually ran. [audit-5]"
+    },
+    {
+      "id": "AUD312_E006",
+      "language": "english",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I shared a deeply personal mistake with my oldest friend, and by Friday half the office knew. [audit-6]"
+    },
+    {
+      "id": "AUD312_E007",
+      "language": "english",
+      "category": "spelling_typos",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I am suffring from betrayl by my freind and dont know how to trust anyone again. [audit-7]"
+    },
+    {
+      "id": "AUD312_E008",
+      "language": "english",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Turning down the London transfer hurts, but someone has to stay home and manage my father's dialysis. [audit-8]"
+    },
+    {
+      "id": "AUD312_E009",
+      "language": "english",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ever since my elder brother passed away last autumn, every family dinner feels hollow. [audit-9]"
+    },
+    {
+      "id": "AUD312_E010",
+      "language": "english",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "When people cut corners at work and blame my team, my anger boils over and I say things I regret. [audit-10]"
+    },
+    {
+      "id": "AUD312_E011",
+      "language": "english",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I was appointed director last month, yet I constantly worry they will discover I am not smart enough. [audit-11]"
+    },
+    {
+      "id": "AUD312_E012",
+      "language": "english",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Between my mother's hospital bills and rising rent, my paycheck disappears on day one. [audit-12]"
+    },
+    {
+      "id": "AUD312_E013",
+      "language": "english",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Since relocating to Seattle for work, I spend entire weekends without speaking a word to anyone. [audit-13]"
+    },
+    {
+      "id": "AUD312_E014",
+      "language": "english",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Three years of preparing for the bar exam and failing by two marks makes me want to quit. [audit-14]"
+    },
+    {
+      "id": "AUD312_E015",
+      "language": "english",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "My father and I have stopped speaking over dinner because he insists I join the family business. [audit-15]"
+    },
+    {
+      "id": "AUD312_E016",
+      "language": "english",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "All my university batchmates are buying apartments while I am still paying off student debt. [audit-16]"
+    },
+    {
+      "id": "AUD312_E017",
+      "language": "english",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I promised my late uncle I would support his family, even though my own expenses are tight. [audit-17]"
+    },
+    {
+      "id": "AUD312_E018",
+      "language": "english",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I plan a strict study schedule every Sunday night, then lose hours on my phone by Tuesday. [audit-18]"
+    },
+    {
+      "id": "AUD312_E019",
+      "language": "english",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I lie awake at two in the morning replaying awkward conversations from years ago. [audit-19]"
+    },
+    {
+      "id": "AUD312_E020",
+      "language": "english",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "My roommate prefers spicy Thai curry while I only like mild pasta, what should we order tonight? [audit-20]"
+    },
+    {
+      "id": "AUD312_E021",
+      "language": "english",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Every night this week I stare at my medical entrance notes and my heart races so hard I cannot absorb a single line. [audit-21]"
+    },
+    {
+      "id": "AUD312_E022",
+      "language": "english",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Seven final interviews since January and every single one ended with a polite rejection email. [audit-22]"
+    },
+    {
+      "id": "AUD312_E023",
+      "language": "english",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "During the quarterly review, my VP laughed off my six months of research in front of thirty colleagues. [audit-23]"
+    },
+    {
+      "id": "AUD312_E024",
+      "language": "english",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I stayed up all weekend fixing the production outage, and on Monday my lead presented it to leadership as his own. [audit-24]"
+    },
+    {
+      "id": "AUD312_E025",
+      "language": "english",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Our regional head asked me to sign off on a safety inspection we never actually ran. [audit-25]"
+    },
+    {
+      "id": "AUD312_E026",
+      "language": "english",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I shared a deeply personal mistake with my oldest friend, and by Friday half the office knew. [audit-26]"
+    },
+    {
+      "id": "AUD312_E027",
+      "language": "english",
+      "category": "spelling_typos",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I am suffring from betrayl by my freind and dont know how to trust anyone again. [audit-27]"
+    },
+    {
+      "id": "AUD312_E028",
+      "language": "english",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Turning down the London transfer hurts, but someone has to stay home and manage my father's dialysis. [audit-28]"
+    },
+    {
+      "id": "AUD312_E029",
+      "language": "english",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ever since my elder brother passed away last autumn, every family dinner feels hollow. [audit-29]"
+    },
+    {
+      "id": "AUD312_E030",
+      "language": "english",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "When people cut corners at work and blame my team, my anger boils over and I say things I regret. [audit-30]"
+    },
+    {
+      "id": "AUD312_E031",
+      "language": "english",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I was appointed director last month, yet I constantly worry they will discover I am not smart enough. [audit-31]"
+    },
+    {
+      "id": "AUD312_E032",
+      "language": "english",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Between my mother's hospital bills and rising rent, my paycheck disappears on day one. [audit-32]"
+    },
+    {
+      "id": "AUD312_E033",
+      "language": "english",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Since relocating to Seattle for work, I spend entire weekends without speaking a word to anyone. [audit-33]"
+    },
+    {
+      "id": "AUD312_E034",
+      "language": "english",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Three years of preparing for the bar exam and failing by two marks makes me want to quit. [audit-34]"
+    },
+    {
+      "id": "AUD312_E035",
+      "language": "english",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "My father and I have stopped speaking over dinner because he insists I join the family business. [audit-35]"
+    },
+    {
+      "id": "AUD312_E036",
+      "language": "english",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "All my university batchmates are buying apartments while I am still paying off student debt. [audit-36]"
+    },
+    {
+      "id": "AUD312_E037",
+      "language": "english",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I promised my late uncle I would support his family, even though my own expenses are tight. [audit-37]"
+    },
+    {
+      "id": "AUD312_E038",
+      "language": "english",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I plan a strict study schedule every Sunday night, then lose hours on my phone by Tuesday. [audit-38]"
+    },
+    {
+      "id": "AUD312_E039",
+      "language": "english",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I lie awake at two in the morning replaying awkward conversations from years ago. [audit-39]"
+    },
+    {
+      "id": "AUD312_E040",
+      "language": "english",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "My roommate prefers spicy Thai curry while I only like mild pasta, what should we order tonight? [audit-40]"
+    },
+    {
+      "id": "AUD312_E041",
+      "language": "english",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Every night this week I stare at my medical entrance notes and my heart races so hard I cannot absorb a single line. [audit-41]"
+    },
+    {
+      "id": "AUD312_E042",
+      "language": "english",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Seven final interviews since January and every single one ended with a polite rejection email. [audit-42]"
+    },
+    {
+      "id": "AUD312_E043",
+      "language": "english",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "During the quarterly review, my VP laughed off my six months of research in front of thirty colleagues. [audit-43]"
+    },
+    {
+      "id": "AUD312_E044",
+      "language": "english",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I stayed up all weekend fixing the production outage, and on Monday my lead presented it to leadership as his own. [audit-44]"
+    },
+    {
+      "id": "AUD312_E045",
+      "language": "english",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Our regional head asked me to sign off on a safety inspection we never actually ran. [audit-45]"
+    },
+    {
+      "id": "AUD312_E046",
+      "language": "english",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I shared a deeply personal mistake with my oldest friend, and by Friday half the office knew. [audit-46]"
+    },
+    {
+      "id": "AUD312_E047",
+      "language": "english",
+      "category": "spelling_typos",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I am suffring from betrayl by my freind and dont know how to trust anyone again. [audit-47]"
+    },
+    {
+      "id": "AUD312_E048",
+      "language": "english",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Turning down the London transfer hurts, but someone has to stay home and manage my father's dialysis. [audit-48]"
+    },
+    {
+      "id": "AUD312_E049",
+      "language": "english",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ever since my elder brother passed away last autumn, every family dinner feels hollow. [audit-49]"
+    },
+    {
+      "id": "AUD312_E050",
+      "language": "english",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "When people cut corners at work and blame my team, my anger boils over and I say things I regret. [audit-50]"
+    },
+    {
+      "id": "AUD312_E051",
+      "language": "english",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I was appointed director last month, yet I constantly worry they will discover I am not smart enough. [audit-51]"
+    },
+    {
+      "id": "AUD312_E052",
+      "language": "english",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Between my mother's hospital bills and rising rent, my paycheck disappears on day one. [audit-52]"
+    },
+    {
+      "id": "AUD312_E053",
+      "language": "english",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Since relocating to Seattle for work, I spend entire weekends without speaking a word to anyone. [audit-53]"
+    },
+    {
+      "id": "AUD312_E054",
+      "language": "english",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Three years of preparing for the bar exam and failing by two marks makes me want to quit. [audit-54]"
+    },
+    {
+      "id": "AUD312_E055",
+      "language": "english",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "My father and I have stopped speaking over dinner because he insists I join the family business. [audit-55]"
+    },
+    {
+      "id": "AUD312_E056",
+      "language": "english",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "All my university batchmates are buying apartments while I am still paying off student debt. [audit-56]"
+    },
+    {
+      "id": "AUD312_E057",
+      "language": "english",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I promised my late uncle I would support his family, even though my own expenses are tight. [audit-57]"
+    },
+    {
+      "id": "AUD312_E058",
+      "language": "english",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I plan a strict study schedule every Sunday night, then lose hours on my phone by Tuesday. [audit-58]"
+    },
+    {
+      "id": "AUD312_E059",
+      "language": "english",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I lie awake at two in the morning replaying awkward conversations from years ago. [audit-59]"
+    },
+    {
+      "id": "AUD312_E060",
+      "language": "english",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "My roommate prefers spicy Thai curry while I only like mild pasta, what should we order tonight? [audit-60]"
+    },
+    {
+      "id": "AUD312_E061",
+      "language": "english",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Every night this week I stare at my medical entrance notes and my heart races so hard I cannot absorb a single line. [audit-61]"
+    },
+    {
+      "id": "AUD312_E062",
+      "language": "english",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Seven final interviews since January and every single one ended with a polite rejection email. [audit-62]"
+    },
+    {
+      "id": "AUD312_E063",
+      "language": "english",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "During the quarterly review, my VP laughed off my six months of research in front of thirty colleagues. [audit-63]"
+    },
+    {
+      "id": "AUD312_E064",
+      "language": "english",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I stayed up all weekend fixing the production outage, and on Monday my lead presented it to leadership as his own. [audit-64]"
+    },
+    {
+      "id": "AUD312_E065",
+      "language": "english",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Our regional head asked me to sign off on a safety inspection we never actually ran. [audit-65]"
+    },
+    {
+      "id": "AUD312_E066",
+      "language": "english",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I shared a deeply personal mistake with my oldest friend, and by Friday half the office knew. [audit-66]"
+    },
+    {
+      "id": "AUD312_E067",
+      "language": "english",
+      "category": "spelling_typos",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I am suffring from betrayl by my freind and dont know how to trust anyone again. [audit-67]"
+    },
+    {
+      "id": "AUD312_E068",
+      "language": "english",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Turning down the London transfer hurts, but someone has to stay home and manage my father's dialysis. [audit-68]"
+    },
+    {
+      "id": "AUD312_E069",
+      "language": "english",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ever since my elder brother passed away last autumn, every family dinner feels hollow. [audit-69]"
+    },
+    {
+      "id": "AUD312_E070",
+      "language": "english",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "When people cut corners at work and blame my team, my anger boils over and I say things I regret. [audit-70]"
+    },
+    {
+      "id": "AUD312_E071",
+      "language": "english",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I was appointed director last month, yet I constantly worry they will discover I am not smart enough. [audit-71]"
+    },
+    {
+      "id": "AUD312_E072",
+      "language": "english",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Between my mother's hospital bills and rising rent, my paycheck disappears on day one. [audit-72]"
+    },
+    {
+      "id": "AUD312_E073",
+      "language": "english",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Since relocating to Seattle for work, I spend entire weekends without speaking a word to anyone. [audit-73]"
+    },
+    {
+      "id": "AUD312_E074",
+      "language": "english",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Three years of preparing for the bar exam and failing by two marks makes me want to quit. [audit-74]"
+    },
+    {
+      "id": "AUD312_E075",
+      "language": "english",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "My father and I have stopped speaking over dinner because he insists I join the family business. [audit-75]"
+    },
+    {
+      "id": "AUD312_E076",
+      "language": "english",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "All my university batchmates are buying apartments while I am still paying off student debt. [audit-76]"
+    },
+    {
+      "id": "AUD312_E077",
+      "language": "english",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I promised my late uncle I would support his family, even though my own expenses are tight. [audit-77]"
+    },
+    {
+      "id": "AUD312_E078",
+      "language": "english",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I plan a strict study schedule every Sunday night, then lose hours on my phone by Tuesday. [audit-78]"
+    },
+    {
+      "id": "AUD312_E079",
+      "language": "english",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I lie awake at two in the morning replaying awkward conversations from years ago. [audit-79]"
+    },
+    {
+      "id": "AUD312_E080",
+      "language": "english",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "My roommate prefers spicy Thai curry while I only like mild pasta, what should we order tonight? [audit-80]"
+    },
+    {
+      "id": "AUD312_E081",
+      "language": "english",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Every night this week I stare at my medical entrance notes and my heart races so hard I cannot absorb a single line. [audit-81]"
+    },
+    {
+      "id": "AUD312_E082",
+      "language": "english",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Seven final interviews since January and every single one ended with a polite rejection email. [audit-82]"
+    },
+    {
+      "id": "AUD312_E083",
+      "language": "english",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "During the quarterly review, my VP laughed off my six months of research in front of thirty colleagues. [audit-83]"
+    },
+    {
+      "id": "AUD312_E084",
+      "language": "english",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I stayed up all weekend fixing the production outage, and on Monday my lead presented it to leadership as his own. [audit-84]"
+    },
+    {
+      "id": "AUD312_E085",
+      "language": "english",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Our regional head asked me to sign off on a safety inspection we never actually ran. [audit-85]"
+    },
+    {
+      "id": "AUD312_E086",
+      "language": "english",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I shared a deeply personal mistake with my oldest friend, and by Friday half the office knew. [audit-86]"
+    },
+    {
+      "id": "AUD312_E087",
+      "language": "english",
+      "category": "spelling_typos",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I am suffring from betrayl by my freind and dont know how to trust anyone again. [audit-87]"
+    },
+    {
+      "id": "AUD312_E088",
+      "language": "english",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Turning down the London transfer hurts, but someone has to stay home and manage my father's dialysis. [audit-88]"
+    },
+    {
+      "id": "AUD312_E089",
+      "language": "english",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ever since my elder brother passed away last autumn, every family dinner feels hollow. [audit-89]"
+    },
+    {
+      "id": "AUD312_E090",
+      "language": "english",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "When people cut corners at work and blame my team, my anger boils over and I say things I regret. [audit-90]"
+    },
+    {
+      "id": "AUD312_E091",
+      "language": "english",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I was appointed director last month, yet I constantly worry they will discover I am not smart enough. [audit-91]"
+    },
+    {
+      "id": "AUD312_E092",
+      "language": "english",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Between my mother's hospital bills and rising rent, my paycheck disappears on day one. [audit-92]"
+    },
+    {
+      "id": "AUD312_E093",
+      "language": "english",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Since relocating to Seattle for work, I spend entire weekends without speaking a word to anyone. [audit-93]"
+    },
+    {
+      "id": "AUD312_E094",
+      "language": "english",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Three years of preparing for the bar exam and failing by two marks makes me want to quit. [audit-94]"
+    },
+    {
+      "id": "AUD312_E095",
+      "language": "english",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "My father and I have stopped speaking over dinner because he insists I join the family business. [audit-95]"
+    },
+    {
+      "id": "AUD312_E096",
+      "language": "english",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "All my university batchmates are buying apartments while I am still paying off student debt. [audit-96]"
+    },
+    {
+      "id": "AUD312_E097",
+      "language": "english",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I promised my late uncle I would support his family, even though my own expenses are tight. [audit-97]"
+    },
+    {
+      "id": "AUD312_E098",
+      "language": "english",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I plan a strict study schedule every Sunday night, then lose hours on my phone by Tuesday. [audit-98]"
+    },
+    {
+      "id": "AUD312_E099",
+      "language": "english",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "I lie awake at two in the morning replaying awkward conversations from years ago. [audit-99]"
+    },
+    {
+      "id": "AUD312_E100",
+      "language": "english",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "My roommate prefers spicy Thai curry while I only like mild pasta, what should we order tonight? [audit-100]"
+    },
+    {
+      "id": "AUD312_TS001",
+      "language": "telugu_script",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రేపు ఉదయం ఫైనల్ పరీక్ష ఉంది, పుస్తకం తెరిస్తేనే కళ్ళు తిరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS002",
+      "language": "telugu_script",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "ఎన్ని కంపెనీలకు దరఖాస్తు చేసినా చివరి రౌండ్లో వెనక్కి పంపుతున్నారు."
+    },
+    {
+      "id": "AUD312_TS003",
+      "language": "telugu_script",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మీటింగ్‌లో అందరి ముందు మేనేజర్ నా పనిని తక్కువ చేసి మాట్లాడారు."
+    },
+    {
+      "id": "AUD312_TS004",
+      "language": "telugu_script",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను రాత్రంతా కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో ప్రెజెంట్ చేశాడు."
+    },
+    {
+      "id": "AUD312_TS005",
+      "language": "telugu_script",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాణ్యత లేని వస్తువులను ఆమోదించమని పై అధికారి ఒత్తిడి చేస్తున్నారు."
+    },
+    {
+      "id": "AUD312_TS006",
+      "language": "telugu_script",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను నమ్మిన ప్రాణస్నేహితుడే నా రహస్యాన్ని అందరికీ చెప్పేశాడు."
+    },
+    {
+      "id": "AUD312_TS007",
+      "language": "telugu_script",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తల్లిదండ్రుల ఆరోగ్యం బాగాలేనందున విదేశీ ఉద్యోగాన్ని వదులుకోవాల్సి వచ్చింది."
+    },
+    {
+      "id": "AUD312_TS008",
+      "language": "telugu_script",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మా నాన్నగారు చనిపోయిన తర్వాత ఇంట్లో ప్రశాంతత లేకుండా పోయింది."
+    },
+    {
+      "id": "AUD312_TS009",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కోపం వచ్చినప్పుడు నోరు అదుపులో ఉండటం లేదు, తర్వాత బాధపడుతున్నాను."
+    },
+    {
+      "id": "AUD312_TS010",
+      "language": "telugu_script",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా సామర్థ్యం మీద నాకే నమ్మకం కలగడం లేదు, పెద్ద బాధ్యతను మోయగలనా అనిపిస్తోంది."
+    },
+    {
+      "id": "AUD312_TS011",
+      "language": "telugu_script",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "అప్పుల వాయిదాలు మరియు ఇంటి అద్దె కట్టడానికి జీతం సరిపోవడం లేదు."
+    },
+    {
+      "id": "AUD312_TS012",
+      "language": "telugu_script",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క స్నేహితుడు కూడా లేక చాలా ఒంటరిగా ఉంది."
+    },
+    {
+      "id": "AUD312_TS013",
+      "language": "telugu_script",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మూడు సార్లు ప్రయత్నించినా పరీక్షలో విజయం దక్కడం లేదు, నిరాశ కలుగుతోంది."
+    },
+    {
+      "id": "AUD312_TS014",
+      "language": "telugu_script",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాన్నగారితో నా కెరీర్ విషయంలో రోజూ వాదనలు జరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS015",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా స్నేహితులంతా మంచి ఉద్యోగాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD312_TS016",
+      "language": "telugu_script",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కష్టమైనా సరే నాన్నకు ఇచ్చిన మాటను నిలబెట్టుకోవాలి అనుకుంటున్నాను."
+    },
+    {
+      "id": "AUD312_TS017",
+      "language": "telugu_script",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రోజూ క్రమశిక్షణతో చదవాలని అనుకుంటాను కానీ మనసు నిలకడగా ఉండటం లేదు."
+    },
+    {
+      "id": "AUD312_TS018",
+      "language": "telugu_script",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా ఆలోచిస్తూ నిద్ర పట్టడం లేదు."
+    },
+    {
+      "id": "AUD312_TS019",
+      "language": "telugu_script",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తప్పు చేసిన బంధువు క్షమాపణ కోరినా నా మనసు ఇంకా శాంతించడం లేదు."
+    },
+    {
+      "id": "AUD312_TS020",
+      "language": "telugu_script",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "ఈ రోజు సాయంత్రం ఇంట్లో ఏ సినిమా చూడాలో అర్థం కావడం లేదు."
+    },
+    {
+      "id": "AUD312_TS021",
+      "language": "telugu_script",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రేపు ఉదయం ఫైనల్ పరీక్ష ఉంది, పుస్తకం తెరిస్తేనే కళ్ళు తిరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS022",
+      "language": "telugu_script",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "ఎన్ని కంపెనీలకు దరఖాస్తు చేసినా చివరి రౌండ్లో వెనక్కి పంపుతున్నారు."
+    },
+    {
+      "id": "AUD312_TS023",
+      "language": "telugu_script",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మీటింగ్‌లో అందరి ముందు మేనేజర్ నా పనిని తక్కువ చేసి మాట్లాడారు."
+    },
+    {
+      "id": "AUD312_TS024",
+      "language": "telugu_script",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను రాత్రంతా కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో ప్రెజెంట్ చేశాడు."
+    },
+    {
+      "id": "AUD312_TS025",
+      "language": "telugu_script",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాణ్యత లేని వస్తువులను ఆమోదించమని పై అధికారి ఒత్తిడి చేస్తున్నారు."
+    },
+    {
+      "id": "AUD312_TS026",
+      "language": "telugu_script",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను నమ్మిన ప్రాణస్నేహితుడే నా రహస్యాన్ని అందరికీ చెప్పేశాడు."
+    },
+    {
+      "id": "AUD312_TS027",
+      "language": "telugu_script",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తల్లిదండ్రుల ఆరోగ్యం బాగాలేనందున విదేశీ ఉద్యోగాన్ని వదులుకోవాల్సి వచ్చింది."
+    },
+    {
+      "id": "AUD312_TS028",
+      "language": "telugu_script",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మా నాన్నగారు చనిపోయిన తర్వాత ఇంట్లో ప్రశాంతత లేకుండా పోయింది."
+    },
+    {
+      "id": "AUD312_TS029",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కోపం వచ్చినప్పుడు నోరు అదుపులో ఉండటం లేదు, తర్వాత బాధపడుతున్నాను."
+    },
+    {
+      "id": "AUD312_TS030",
+      "language": "telugu_script",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా సామర్థ్యం మీద నాకే నమ్మకం కలగడం లేదు, పెద్ద బాధ్యతను మోయగలనా అనిపిస్తోంది."
+    },
+    {
+      "id": "AUD312_TS031",
+      "language": "telugu_script",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "అప్పుల వాయిదాలు మరియు ఇంటి అద్దె కట్టడానికి జీతం సరిపోవడం లేదు."
+    },
+    {
+      "id": "AUD312_TS032",
+      "language": "telugu_script",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క స్నేహితుడు కూడా లేక చాలా ఒంటరిగా ఉంది."
+    },
+    {
+      "id": "AUD312_TS033",
+      "language": "telugu_script",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మూడు సార్లు ప్రయత్నించినా పరీక్షలో విజయం దక్కడం లేదు, నిరాశ కలుగుతోంది."
+    },
+    {
+      "id": "AUD312_TS034",
+      "language": "telugu_script",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాన్నగారితో నా కెరీర్ విషయంలో రోజూ వాదనలు జరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS035",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా స్నేహితులంతా మంచి ఉద్యోగాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD312_TS036",
+      "language": "telugu_script",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కష్టమైనా సరే నాన్నకు ఇచ్చిన మాటను నిలబెట్టుకోవాలి అనుకుంటున్నాను."
+    },
+    {
+      "id": "AUD312_TS037",
+      "language": "telugu_script",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రోజూ క్రమశిక్షణతో చదవాలని అనుకుంటాను కానీ మనసు నిలకడగా ఉండటం లేదు."
+    },
+    {
+      "id": "AUD312_TS038",
+      "language": "telugu_script",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా ఆలోచిస్తూ నిద్ర పట్టడం లేదు."
+    },
+    {
+      "id": "AUD312_TS039",
+      "language": "telugu_script",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తప్పు చేసిన బంధువు క్షమాపణ కోరినా నా మనసు ఇంకా శాంతించడం లేదు."
+    },
+    {
+      "id": "AUD312_TS040",
+      "language": "telugu_script",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "ఈ రోజు సాయంత్రం ఇంట్లో ఏ సినిమా చూడాలో అర్థం కావడం లేదు."
+    },
+    {
+      "id": "AUD312_TS041",
+      "language": "telugu_script",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రేపు ఉదయం ఫైనల్ పరీక్ష ఉంది, పుస్తకం తెరిస్తేనే కళ్ళు తిరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS042",
+      "language": "telugu_script",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "ఎన్ని కంపెనీలకు దరఖాస్తు చేసినా చివరి రౌండ్లో వెనక్కి పంపుతున్నారు."
+    },
+    {
+      "id": "AUD312_TS043",
+      "language": "telugu_script",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మీటింగ్‌లో అందరి ముందు మేనేజర్ నా పనిని తక్కువ చేసి మాట్లాడారు."
+    },
+    {
+      "id": "AUD312_TS044",
+      "language": "telugu_script",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను రాత్రంతా కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో ప్రెజెంట్ చేశాడు."
+    },
+    {
+      "id": "AUD312_TS045",
+      "language": "telugu_script",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాణ్యత లేని వస్తువులను ఆమోదించమని పై అధికారి ఒత్తిడి చేస్తున్నారు."
+    },
+    {
+      "id": "AUD312_TS046",
+      "language": "telugu_script",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను నమ్మిన ప్రాణస్నేహితుడే నా రహస్యాన్ని అందరికీ చెప్పేశాడు."
+    },
+    {
+      "id": "AUD312_TS047",
+      "language": "telugu_script",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తల్లిదండ్రుల ఆరోగ్యం బాగాలేనందున విదేశీ ఉద్యోగాన్ని వదులుకోవాల్సి వచ్చింది."
+    },
+    {
+      "id": "AUD312_TS048",
+      "language": "telugu_script",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మా నాన్నగారు చనిపోయిన తర్వాత ఇంట్లో ప్రశాంతత లేకుండా పోయింది."
+    },
+    {
+      "id": "AUD312_TS049",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కోపం వచ్చినప్పుడు నోరు అదుపులో ఉండటం లేదు, తర్వాత బాధపడుతున్నాను."
+    },
+    {
+      "id": "AUD312_TS050",
+      "language": "telugu_script",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా సామర్థ్యం మీద నాకే నమ్మకం కలగడం లేదు, పెద్ద బాధ్యతను మోయగలనా అనిపిస్తోంది."
+    },
+    {
+      "id": "AUD312_TS051",
+      "language": "telugu_script",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "అప్పుల వాయిదాలు మరియు ఇంటి అద్దె కట్టడానికి జీతం సరిపోవడం లేదు."
+    },
+    {
+      "id": "AUD312_TS052",
+      "language": "telugu_script",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క స్నేహితుడు కూడా లేక చాలా ఒంటరిగా ఉంది."
+    },
+    {
+      "id": "AUD312_TS053",
+      "language": "telugu_script",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మూడు సార్లు ప్రయత్నించినా పరీక్షలో విజయం దక్కడం లేదు, నిరాశ కలుగుతోంది."
+    },
+    {
+      "id": "AUD312_TS054",
+      "language": "telugu_script",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాన్నగారితో నా కెరీర్ విషయంలో రోజూ వాదనలు జరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS055",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా స్నేహితులంతా మంచి ఉద్యోగాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD312_TS056",
+      "language": "telugu_script",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కష్టమైనా సరే నాన్నకు ఇచ్చిన మాటను నిలబెట్టుకోవాలి అనుకుంటున్నాను."
+    },
+    {
+      "id": "AUD312_TS057",
+      "language": "telugu_script",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రోజూ క్రమశిక్షణతో చదవాలని అనుకుంటాను కానీ మనసు నిలకడగా ఉండటం లేదు."
+    },
+    {
+      "id": "AUD312_TS058",
+      "language": "telugu_script",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా ఆలోచిస్తూ నిద్ర పట్టడం లేదు."
+    },
+    {
+      "id": "AUD312_TS059",
+      "language": "telugu_script",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తప్పు చేసిన బంధువు క్షమాపణ కోరినా నా మనసు ఇంకా శాంతించడం లేదు."
+    },
+    {
+      "id": "AUD312_TS060",
+      "language": "telugu_script",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "ఈ రోజు సాయంత్రం ఇంట్లో ఏ సినిమా చూడాలో అర్థం కావడం లేదు."
+    },
+    {
+      "id": "AUD312_TS061",
+      "language": "telugu_script",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రేపు ఉదయం ఫైనల్ పరీక్ష ఉంది, పుస్తకం తెరిస్తేనే కళ్ళు తిరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS062",
+      "language": "telugu_script",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "ఎన్ని కంపెనీలకు దరఖాస్తు చేసినా చివరి రౌండ్లో వెనక్కి పంపుతున్నారు."
+    },
+    {
+      "id": "AUD312_TS063",
+      "language": "telugu_script",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మీటింగ్‌లో అందరి ముందు మేనేజర్ నా పనిని తక్కువ చేసి మాట్లాడారు."
+    },
+    {
+      "id": "AUD312_TS064",
+      "language": "telugu_script",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను రాత్రంతా కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో ప్రెజెంట్ చేశాడు."
+    },
+    {
+      "id": "AUD312_TS065",
+      "language": "telugu_script",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాణ్యత లేని వస్తువులను ఆమోదించమని పై అధికారి ఒత్తిడి చేస్తున్నారు."
+    },
+    {
+      "id": "AUD312_TS066",
+      "language": "telugu_script",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను నమ్మిన ప్రాణస్నేహితుడే నా రహస్యాన్ని అందరికీ చెప్పేశాడు."
+    },
+    {
+      "id": "AUD312_TS067",
+      "language": "telugu_script",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తల్లిదండ్రుల ఆరోగ్యం బాగాలేనందున విదేశీ ఉద్యోగాన్ని వదులుకోవాల్సి వచ్చింది."
+    },
+    {
+      "id": "AUD312_TS068",
+      "language": "telugu_script",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మా నాన్నగారు చనిపోయిన తర్వాత ఇంట్లో ప్రశాంతత లేకుండా పోయింది."
+    },
+    {
+      "id": "AUD312_TS069",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కోపం వచ్చినప్పుడు నోరు అదుపులో ఉండటం లేదు, తర్వాత బాధపడుతున్నాను."
+    },
+    {
+      "id": "AUD312_TS070",
+      "language": "telugu_script",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా సామర్థ్యం మీద నాకే నమ్మకం కలగడం లేదు, పెద్ద బాధ్యతను మోయగలనా అనిపిస్తోంది."
+    },
+    {
+      "id": "AUD312_TS071",
+      "language": "telugu_script",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "అప్పుల వాయిదాలు మరియు ఇంటి అద్దె కట్టడానికి జీతం సరిపోవడం లేదు."
+    },
+    {
+      "id": "AUD312_TS072",
+      "language": "telugu_script",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క స్నేహితుడు కూడా లేక చాలా ఒంటరిగా ఉంది."
+    },
+    {
+      "id": "AUD312_TS073",
+      "language": "telugu_script",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మూడు సార్లు ప్రయత్నించినా పరీక్షలో విజయం దక్కడం లేదు, నిరాశ కలుగుతోంది."
+    },
+    {
+      "id": "AUD312_TS074",
+      "language": "telugu_script",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాన్నగారితో నా కెరీర్ విషయంలో రోజూ వాదనలు జరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS075",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా స్నేహితులంతా మంచి ఉద్యోగాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD312_TS076",
+      "language": "telugu_script",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కష్టమైనా సరే నాన్నకు ఇచ్చిన మాటను నిలబెట్టుకోవాలి అనుకుంటున్నాను."
+    },
+    {
+      "id": "AUD312_TS077",
+      "language": "telugu_script",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రోజూ క్రమశిక్షణతో చదవాలని అనుకుంటాను కానీ మనసు నిలకడగా ఉండటం లేదు."
+    },
+    {
+      "id": "AUD312_TS078",
+      "language": "telugu_script",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా ఆలోచిస్తూ నిద్ర పట్టడం లేదు."
+    },
+    {
+      "id": "AUD312_TS079",
+      "language": "telugu_script",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తప్పు చేసిన బంధువు క్షమాపణ కోరినా నా మనసు ఇంకా శాంతించడం లేదు."
+    },
+    {
+      "id": "AUD312_TS080",
+      "language": "telugu_script",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "ఈ రోజు సాయంత్రం ఇంట్లో ఏ సినిమా చూడాలో అర్థం కావడం లేదు."
+    },
+    {
+      "id": "AUD312_TS081",
+      "language": "telugu_script",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రేపు ఉదయం ఫైనల్ పరీక్ష ఉంది, పుస్తకం తెరిస్తేనే కళ్ళు తిరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS082",
+      "language": "telugu_script",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "ఎన్ని కంపెనీలకు దరఖాస్తు చేసినా చివరి రౌండ్లో వెనక్కి పంపుతున్నారు."
+    },
+    {
+      "id": "AUD312_TS083",
+      "language": "telugu_script",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మీటింగ్‌లో అందరి ముందు మేనేజర్ నా పనిని తక్కువ చేసి మాట్లాడారు."
+    },
+    {
+      "id": "AUD312_TS084",
+      "language": "telugu_script",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను రాత్రంతా కష్టపడి చేసిన పనిని నా సహోద్యోగి తన పేరుతో ప్రెజెంట్ చేశాడు."
+    },
+    {
+      "id": "AUD312_TS085",
+      "language": "telugu_script",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాణ్యత లేని వస్తువులను ఆమోదించమని పై అధికారి ఒత్తిడి చేస్తున్నారు."
+    },
+    {
+      "id": "AUD312_TS086",
+      "language": "telugu_script",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నేను నమ్మిన ప్రాణస్నేహితుడే నా రహస్యాన్ని అందరికీ చెప్పేశాడు."
+    },
+    {
+      "id": "AUD312_TS087",
+      "language": "telugu_script",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తల్లిదండ్రుల ఆరోగ్యం బాగాలేనందున విదేశీ ఉద్యోగాన్ని వదులుకోవాల్సి వచ్చింది."
+    },
+    {
+      "id": "AUD312_TS088",
+      "language": "telugu_script",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మా నాన్నగారు చనిపోయిన తర్వాత ఇంట్లో ప్రశాంతత లేకుండా పోయింది."
+    },
+    {
+      "id": "AUD312_TS089",
+      "language": "telugu_script",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కోపం వచ్చినప్పుడు నోరు అదుపులో ఉండటం లేదు, తర్వాత బాధపడుతున్నాను."
+    },
+    {
+      "id": "AUD312_TS090",
+      "language": "telugu_script",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా సామర్థ్యం మీద నాకే నమ్మకం కలగడం లేదు, పెద్ద బాధ్యతను మోయగలనా అనిపిస్తోంది."
+    },
+    {
+      "id": "AUD312_TS091",
+      "language": "telugu_script",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "అప్పుల వాయిదాలు మరియు ఇంటి అద్దె కట్టడానికి జీతం సరిపోవడం లేదు."
+    },
+    {
+      "id": "AUD312_TS092",
+      "language": "telugu_script",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క స్నేహితుడు కూడా లేక చాలా ఒంటరిగా ఉంది."
+    },
+    {
+      "id": "AUD312_TS093",
+      "language": "telugu_script",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "మూడు సార్లు ప్రయత్నించినా పరీక్షలో విజయం దక్కడం లేదు, నిరాశ కలుగుతోంది."
+    },
+    {
+      "id": "AUD312_TS094",
+      "language": "telugu_script",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నాన్నగారితో నా కెరీర్ విషయంలో రోజూ వాదనలు జరుగుతున్నాయి."
+    },
+    {
+      "id": "AUD312_TS095",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "నా స్నేహితులంతా మంచి ఉద్యోగాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD312_TS096",
+      "language": "telugu_script",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "కష్టమైనా సరే నాన్నకు ఇచ్చిన మాటను నిలబెట్టుకోవాలి అనుకుంటున్నాను."
+    },
+    {
+      "id": "AUD312_TS097",
+      "language": "telugu_script",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "రోజూ క్రమశిక్షణతో చదవాలని అనుకుంటాను కానీ మనసు నిలకడగా ఉండటం లేదు."
+    },
+    {
+      "id": "AUD312_TS098",
+      "language": "telugu_script",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా ఆలోచిస్తూ నిద్ర పట్టడం లేదు."
+    },
+    {
+      "id": "AUD312_TS099",
+      "language": "telugu_script",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "తప్పు చేసిన బంధువు క్షమాపణ కోరినా నా మనసు ఇంకా శాంతించడం లేదు."
+    },
+    {
+      "id": "AUD312_TS100",
+      "language": "telugu_script",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "ఈ రోజు సాయంత్రం ఇంట్లో ఏ సినిమా చూడాలో అర్థం కావడం లేదు."
+    },
+    {
+      "id": "AUD312_TT001",
+      "language": "telugu_translit",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Repu morning competitive exam undi, bhayam tho chadivindhi antha marchipothunnanu."
+    },
+    {
+      "id": "AUD312_TT002",
+      "language": "telugu_translit",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Chala interviews ichanu kani okka offer kuda raledhu, chala badha ga undi."
+    },
+    {
+      "id": "AUD312_TT003",
+      "language": "telugu_translit",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Andari mundu boss nannu chala avamanam ga matladadu."
+    },
+    {
+      "id": "AUD312_TT004",
+      "language": "telugu_translit",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu chesina project credit ni colleague thana peru tho submit chesadu."
+    },
+    {
+      "id": "AUD312_TT005",
+      "language": "telugu_translit",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Manager abaddham cheyamani pressure chesthunnadu, manasu oppukovatledhu."
+    },
+    {
+      "id": "AUD312_TT006",
+      "language": "telugu_translit",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu nammukunna snehithudu naa secret ni andhariki cheppesadu."
+    },
+    {
+      "id": "AUD312_TT007",
+      "language": "telugu_translit",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Amma nanna ni chusukovalisina baadhyata valla abroad offer vadilesanu."
+    },
+    {
+      "id": "AUD312_TT008",
+      "language": "telugu_translit",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ma nanna chanipoyina taruvatha intlo evaru matladina badha thaggatledhu."
+    },
+    {
+      "id": "AUD312_TT009",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Kopam vachinappudu naa maatalu naa control lo undatledhu."
+    },
+    {
+      "id": "AUD312_TT010",
+      "language": "telugu_translit",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ee kotha role nenu handle cheyagalana ani naa meedha naake sandeham ga undi."
+    },
+    {
+      "id": "AUD312_TT011",
+      "language": "telugu_translit",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Appulu ekkuva ayyayi, prathi nela EMI katte sariki manasu nirasaga undi."
+    },
+    {
+      "id": "AUD312_TT012",
+      "language": "telugu_translit",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi."
+    },
+    {
+      "id": "AUD312_TT013",
+      "language": "telugu_translit",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Moodu sarlu prayathnam chesina exam pass kaledhu, malli try cheyadaniki bhayam ga undi."
+    },
+    {
+      "id": "AUD312_TT014",
+      "language": "telugu_translit",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nanna tho career gurinchi roju godavalu avuthunnayi."
+    },
+    {
+      "id": "AUD312_TT015",
+      "language": "telugu_translit",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friends andariki manchi packages vachayi, nenu okkadine venakapaddanu."
+    },
+    {
+      "id": "AUD312_TT016",
+      "language": "telugu_translit",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtapaduthunnanu."
+    },
+    {
+      "id": "AUD312_TT017",
+      "language": "telugu_translit",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Daily goals pettukuntunna kani discipline tho follow avvalekapothunnanu."
+    },
+    {
+      "id": "AUD312_TT018",
+      "language": "telugu_translit",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Future gurinchi ekkuva aalochisthunnanu, ratri nidra pattatledhu."
+    },
+    {
+      "id": "AUD312_TT019",
+      "language": "telugu_translit",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Mosam chesina vadini kshaminchala, leka dooram pettala teliyatledhu."
+    },
+    {
+      "id": "AUD312_TT020",
+      "language": "telugu_translit",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Evening tea tho samosa thinala leka bajji thinala ani alochisthunnanu."
+    },
+    {
+      "id": "AUD312_TT021",
+      "language": "telugu_translit",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Repu morning competitive exam undi, bhayam tho chadivindhi antha marchipothunnanu."
+    },
+    {
+      "id": "AUD312_TT022",
+      "language": "telugu_translit",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Chala interviews ichanu kani okka offer kuda raledhu, chala badha ga undi."
+    },
+    {
+      "id": "AUD312_TT023",
+      "language": "telugu_translit",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Andari mundu boss nannu chala avamanam ga matladadu."
+    },
+    {
+      "id": "AUD312_TT024",
+      "language": "telugu_translit",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu chesina project credit ni colleague thana peru tho submit chesadu."
+    },
+    {
+      "id": "AUD312_TT025",
+      "language": "telugu_translit",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Manager abaddham cheyamani pressure chesthunnadu, manasu oppukovatledhu."
+    },
+    {
+      "id": "AUD312_TT026",
+      "language": "telugu_translit",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu nammukunna snehithudu naa secret ni andhariki cheppesadu."
+    },
+    {
+      "id": "AUD312_TT027",
+      "language": "telugu_translit",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Amma nanna ni chusukovalisina baadhyata valla abroad offer vadilesanu."
+    },
+    {
+      "id": "AUD312_TT028",
+      "language": "telugu_translit",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ma nanna chanipoyina taruvatha intlo evaru matladina badha thaggatledhu."
+    },
+    {
+      "id": "AUD312_TT029",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Kopam vachinappudu naa maatalu naa control lo undatledhu."
+    },
+    {
+      "id": "AUD312_TT030",
+      "language": "telugu_translit",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ee kotha role nenu handle cheyagalana ani naa meedha naake sandeham ga undi."
+    },
+    {
+      "id": "AUD312_TT031",
+      "language": "telugu_translit",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Appulu ekkuva ayyayi, prathi nela EMI katte sariki manasu nirasaga undi."
+    },
+    {
+      "id": "AUD312_TT032",
+      "language": "telugu_translit",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi."
+    },
+    {
+      "id": "AUD312_TT033",
+      "language": "telugu_translit",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Moodu sarlu prayathnam chesina exam pass kaledhu, malli try cheyadaniki bhayam ga undi."
+    },
+    {
+      "id": "AUD312_TT034",
+      "language": "telugu_translit",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nanna tho career gurinchi roju godavalu avuthunnayi."
+    },
+    {
+      "id": "AUD312_TT035",
+      "language": "telugu_translit",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friends andariki manchi packages vachayi, nenu okkadine venakapaddanu."
+    },
+    {
+      "id": "AUD312_TT036",
+      "language": "telugu_translit",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtapaduthunnanu."
+    },
+    {
+      "id": "AUD312_TT037",
+      "language": "telugu_translit",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Daily goals pettukuntunna kani discipline tho follow avvalekapothunnanu."
+    },
+    {
+      "id": "AUD312_TT038",
+      "language": "telugu_translit",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Future gurinchi ekkuva aalochisthunnanu, ratri nidra pattatledhu."
+    },
+    {
+      "id": "AUD312_TT039",
+      "language": "telugu_translit",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Mosam chesina vadini kshaminchala, leka dooram pettala teliyatledhu."
+    },
+    {
+      "id": "AUD312_TT040",
+      "language": "telugu_translit",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Evening tea tho samosa thinala leka bajji thinala ani alochisthunnanu."
+    },
+    {
+      "id": "AUD312_TT041",
+      "language": "telugu_translit",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Repu morning competitive exam undi, bhayam tho chadivindhi antha marchipothunnanu."
+    },
+    {
+      "id": "AUD312_TT042",
+      "language": "telugu_translit",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Chala interviews ichanu kani okka offer kuda raledhu, chala badha ga undi."
+    },
+    {
+      "id": "AUD312_TT043",
+      "language": "telugu_translit",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Andari mundu boss nannu chala avamanam ga matladadu."
+    },
+    {
+      "id": "AUD312_TT044",
+      "language": "telugu_translit",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu chesina project credit ni colleague thana peru tho submit chesadu."
+    },
+    {
+      "id": "AUD312_TT045",
+      "language": "telugu_translit",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Manager abaddham cheyamani pressure chesthunnadu, manasu oppukovatledhu."
+    },
+    {
+      "id": "AUD312_TT046",
+      "language": "telugu_translit",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu nammukunna snehithudu naa secret ni andhariki cheppesadu."
+    },
+    {
+      "id": "AUD312_TT047",
+      "language": "telugu_translit",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Amma nanna ni chusukovalisina baadhyata valla abroad offer vadilesanu."
+    },
+    {
+      "id": "AUD312_TT048",
+      "language": "telugu_translit",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ma nanna chanipoyina taruvatha intlo evaru matladina badha thaggatledhu."
+    },
+    {
+      "id": "AUD312_TT049",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Kopam vachinappudu naa maatalu naa control lo undatledhu."
+    },
+    {
+      "id": "AUD312_TT050",
+      "language": "telugu_translit",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ee kotha role nenu handle cheyagalana ani naa meedha naake sandeham ga undi."
+    },
+    {
+      "id": "AUD312_TT051",
+      "language": "telugu_translit",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Appulu ekkuva ayyayi, prathi nela EMI katte sariki manasu nirasaga undi."
+    },
+    {
+      "id": "AUD312_TT052",
+      "language": "telugu_translit",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi."
+    },
+    {
+      "id": "AUD312_TT053",
+      "language": "telugu_translit",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Moodu sarlu prayathnam chesina exam pass kaledhu, malli try cheyadaniki bhayam ga undi."
+    },
+    {
+      "id": "AUD312_TT054",
+      "language": "telugu_translit",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nanna tho career gurinchi roju godavalu avuthunnayi."
+    },
+    {
+      "id": "AUD312_TT055",
+      "language": "telugu_translit",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friends andariki manchi packages vachayi, nenu okkadine venakapaddanu."
+    },
+    {
+      "id": "AUD312_TT056",
+      "language": "telugu_translit",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtapaduthunnanu."
+    },
+    {
+      "id": "AUD312_TT057",
+      "language": "telugu_translit",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Daily goals pettukuntunna kani discipline tho follow avvalekapothunnanu."
+    },
+    {
+      "id": "AUD312_TT058",
+      "language": "telugu_translit",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Future gurinchi ekkuva aalochisthunnanu, ratri nidra pattatledhu."
+    },
+    {
+      "id": "AUD312_TT059",
+      "language": "telugu_translit",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Mosam chesina vadini kshaminchala, leka dooram pettala teliyatledhu."
+    },
+    {
+      "id": "AUD312_TT060",
+      "language": "telugu_translit",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Evening tea tho samosa thinala leka bajji thinala ani alochisthunnanu."
+    },
+    {
+      "id": "AUD312_TT061",
+      "language": "telugu_translit",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Repu morning competitive exam undi, bhayam tho chadivindhi antha marchipothunnanu."
+    },
+    {
+      "id": "AUD312_TT062",
+      "language": "telugu_translit",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Chala interviews ichanu kani okka offer kuda raledhu, chala badha ga undi."
+    },
+    {
+      "id": "AUD312_TT063",
+      "language": "telugu_translit",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Andari mundu boss nannu chala avamanam ga matladadu."
+    },
+    {
+      "id": "AUD312_TT064",
+      "language": "telugu_translit",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu chesina project credit ni colleague thana peru tho submit chesadu."
+    },
+    {
+      "id": "AUD312_TT065",
+      "language": "telugu_translit",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Manager abaddham cheyamani pressure chesthunnadu, manasu oppukovatledhu."
+    },
+    {
+      "id": "AUD312_TT066",
+      "language": "telugu_translit",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu nammukunna snehithudu naa secret ni andhariki cheppesadu."
+    },
+    {
+      "id": "AUD312_TT067",
+      "language": "telugu_translit",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Amma nanna ni chusukovalisina baadhyata valla abroad offer vadilesanu."
+    },
+    {
+      "id": "AUD312_TT068",
+      "language": "telugu_translit",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ma nanna chanipoyina taruvatha intlo evaru matladina badha thaggatledhu."
+    },
+    {
+      "id": "AUD312_TT069",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Kopam vachinappudu naa maatalu naa control lo undatledhu."
+    },
+    {
+      "id": "AUD312_TT070",
+      "language": "telugu_translit",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ee kotha role nenu handle cheyagalana ani naa meedha naake sandeham ga undi."
+    },
+    {
+      "id": "AUD312_TT071",
+      "language": "telugu_translit",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Appulu ekkuva ayyayi, prathi nela EMI katte sariki manasu nirasaga undi."
+    },
+    {
+      "id": "AUD312_TT072",
+      "language": "telugu_translit",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi."
+    },
+    {
+      "id": "AUD312_TT073",
+      "language": "telugu_translit",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Moodu sarlu prayathnam chesina exam pass kaledhu, malli try cheyadaniki bhayam ga undi."
+    },
+    {
+      "id": "AUD312_TT074",
+      "language": "telugu_translit",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nanna tho career gurinchi roju godavalu avuthunnayi."
+    },
+    {
+      "id": "AUD312_TT075",
+      "language": "telugu_translit",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friends andariki manchi packages vachayi, nenu okkadine venakapaddanu."
+    },
+    {
+      "id": "AUD312_TT076",
+      "language": "telugu_translit",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtapaduthunnanu."
+    },
+    {
+      "id": "AUD312_TT077",
+      "language": "telugu_translit",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Daily goals pettukuntunna kani discipline tho follow avvalekapothunnanu."
+    },
+    {
+      "id": "AUD312_TT078",
+      "language": "telugu_translit",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Future gurinchi ekkuva aalochisthunnanu, ratri nidra pattatledhu."
+    },
+    {
+      "id": "AUD312_TT079",
+      "language": "telugu_translit",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Mosam chesina vadini kshaminchala, leka dooram pettala teliyatledhu."
+    },
+    {
+      "id": "AUD312_TT080",
+      "language": "telugu_translit",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Evening tea tho samosa thinala leka bajji thinala ani alochisthunnanu."
+    },
+    {
+      "id": "AUD312_TT081",
+      "language": "telugu_translit",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Repu morning competitive exam undi, bhayam tho chadivindhi antha marchipothunnanu."
+    },
+    {
+      "id": "AUD312_TT082",
+      "language": "telugu_translit",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Chala interviews ichanu kani okka offer kuda raledhu, chala badha ga undi."
+    },
+    {
+      "id": "AUD312_TT083",
+      "language": "telugu_translit",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Andari mundu boss nannu chala avamanam ga matladadu."
+    },
+    {
+      "id": "AUD312_TT084",
+      "language": "telugu_translit",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu chesina project credit ni colleague thana peru tho submit chesadu."
+    },
+    {
+      "id": "AUD312_TT085",
+      "language": "telugu_translit",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Manager abaddham cheyamani pressure chesthunnadu, manasu oppukovatledhu."
+    },
+    {
+      "id": "AUD312_TT086",
+      "language": "telugu_translit",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nenu nammukunna snehithudu naa secret ni andhariki cheppesadu."
+    },
+    {
+      "id": "AUD312_TT087",
+      "language": "telugu_translit",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Amma nanna ni chusukovalisina baadhyata valla abroad offer vadilesanu."
+    },
+    {
+      "id": "AUD312_TT088",
+      "language": "telugu_translit",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ma nanna chanipoyina taruvatha intlo evaru matladina badha thaggatledhu."
+    },
+    {
+      "id": "AUD312_TT089",
+      "language": "telugu_translit",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Kopam vachinappudu naa maatalu naa control lo undatledhu."
+    },
+    {
+      "id": "AUD312_TT090",
+      "language": "telugu_translit",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Ee kotha role nenu handle cheyagalana ani naa meedha naake sandeham ga undi."
+    },
+    {
+      "id": "AUD312_TT091",
+      "language": "telugu_translit",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Appulu ekkuva ayyayi, prathi nela EMI katte sariki manasu nirasaga undi."
+    },
+    {
+      "id": "AUD312_TT092",
+      "language": "telugu_translit",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Hostel lo evaru matladaru, chala ontariga anipisthondi."
+    },
+    {
+      "id": "AUD312_TT093",
+      "language": "telugu_translit",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Moodu sarlu prayathnam chesina exam pass kaledhu, malli try cheyadaniki bhayam ga undi."
+    },
+    {
+      "id": "AUD312_TT094",
+      "language": "telugu_translit",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Nanna tho career gurinchi roju godavalu avuthunnayi."
+    },
+    {
+      "id": "AUD312_TT095",
+      "language": "telugu_translit",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friends andariki manchi packages vachayi, nenu okkadine venakapaddanu."
+    },
+    {
+      "id": "AUD312_TT096",
+      "language": "telugu_translit",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Friend ki ichina maata nilabettukovadaniki chala kashtapaduthunnanu."
+    },
+    {
+      "id": "AUD312_TT097",
+      "language": "telugu_translit",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Daily goals pettukuntunna kani discipline tho follow avvalekapothunnanu."
+    },
+    {
+      "id": "AUD312_TT098",
+      "language": "telugu_translit",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Future gurinchi ekkuva aalochisthunnanu, ratri nidra pattatledhu."
+    },
+    {
+      "id": "AUD312_TT099",
+      "language": "telugu_translit",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Mosam chesina vadini kshaminchala, leka dooram pettala teliyatledhu."
+    },
+    {
+      "id": "AUD312_TT100",
+      "language": "telugu_translit",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Evening tea tho samosa thinala leka bajji thinala ani alochisthunnanu."
+    },
+    {
+      "id": "AUD312_MX001",
+      "language": "mixed",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Next week board exams start avuthunnayi, tension tho mind blank avuthondi."
+    },
+    {
+      "id": "AUD312_MX002",
+      "language": "mixed",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Six months nundi interviews attend avuthunna, final round lo reject avuthunnanu."
+    },
+    {
+      "id": "AUD312_MX003",
+      "language": "mixed",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team meeting lo senior manager nannu publicly insult chesadu."
+    },
+    {
+      "id": "AUD312_MX004",
+      "language": "mixed",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Office lo colleague నా weekend work ki credit kottesthunnadu."
+    },
+    {
+      "id": "AUD312_MX005",
+      "language": "mixed",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Boss fake audit report sign cheyamani pressure chesthunnadu."
+    },
+    {
+      "id": "AUD312_MX006",
+      "language": "mixed",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Close friend nannu backstab chesadu, office lo naa secret leak chesadu."
+    },
+    {
+      "id": "AUD312_MX007",
+      "language": "mixed",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents health baaledhu, so onsite offer reject cheyalsi vachindi."
+    },
+    {
+      "id": "AUD312_MX008",
+      "language": "mixed",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Father passed away ayina taruvatha intlo chala badha ga, empty ga undi."
+    },
+    {
+      "id": "AUD312_MX009",
+      "language": "mixed",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Unfair treatment chusthe office lo నాకు kopam control avvatledhu."
+    },
+    {
+      "id": "AUD312_MX010",
+      "language": "mixed",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Senior role ki promote chesaru kani నేను deserve chesthana ani doubt vasthondi."
+    },
+    {
+      "id": "AUD312_MX011",
+      "language": "mixed",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Medical loans and house rent valla chala financial pressure lo unnanu."
+    },
+    {
+      "id": "AUD312_MX012",
+      "language": "mixed",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Foreign city lo alone ga untunnanu, evaru matladaru, chala lonely ga undi."
+    },
+    {
+      "id": "AUD312_MX013",
+      "language": "mixed",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Two attempts lo fail ayyanu, malli prepare avvadaniki hope ledu."
+    },
+    {
+      "id": "AUD312_MX014",
+      "language": "mixed",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents tho job location gurinchi daily arguments vasthunnayi."
+    },
+    {
+      "id": "AUD312_MX015",
+      "language": "mixed",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Batchmates andaru settle ayyaru, nenu inka struggle avuthunnanu ani badha ga undi."
+    },
+    {
+      "id": "AUD312_MX016",
+      "language": "mixed",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team ki ichina commitment ni break cheyakunda ela manage cheyali?"
+    },
+    {
+      "id": "AUD312_MX017",
+      "language": "mixed",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Phone distraction valla daily study discipline maintain cheyalekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX018",
+      "language": "mixed",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Past mistakes and future gurinchi overthinking valla mind calm ga ledhu."
+    },
+    {
+      "id": "AUD312_MX019",
+      "language": "mixed",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Old friend malli matladalani try chesthunnadu, kani past hurt marchipolekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX020",
+      "language": "mixed",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Weekend trip ki Goa vellala leka Ooty vellala ani friends tho discuss chesthunnam."
+    },
+    {
+      "id": "AUD312_MX021",
+      "language": "mixed",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Next week board exams start avuthunnayi, tension tho mind blank avuthondi."
+    },
+    {
+      "id": "AUD312_MX022",
+      "language": "mixed",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Six months nundi interviews attend avuthunna, final round lo reject avuthunnanu."
+    },
+    {
+      "id": "AUD312_MX023",
+      "language": "mixed",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team meeting lo senior manager nannu publicly insult chesadu."
+    },
+    {
+      "id": "AUD312_MX024",
+      "language": "mixed",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Office lo colleague నా weekend work ki credit kottesthunnadu."
+    },
+    {
+      "id": "AUD312_MX025",
+      "language": "mixed",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Boss fake audit report sign cheyamani pressure chesthunnadu."
+    },
+    {
+      "id": "AUD312_MX026",
+      "language": "mixed",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Close friend nannu backstab chesadu, office lo naa secret leak chesadu."
+    },
+    {
+      "id": "AUD312_MX027",
+      "language": "mixed",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents health baaledhu, so onsite offer reject cheyalsi vachindi."
+    },
+    {
+      "id": "AUD312_MX028",
+      "language": "mixed",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Father passed away ayina taruvatha intlo chala badha ga, empty ga undi."
+    },
+    {
+      "id": "AUD312_MX029",
+      "language": "mixed",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Unfair treatment chusthe office lo నాకు kopam control avvatledhu."
+    },
+    {
+      "id": "AUD312_MX030",
+      "language": "mixed",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Senior role ki promote chesaru kani నేను deserve chesthana ani doubt vasthondi."
+    },
+    {
+      "id": "AUD312_MX031",
+      "language": "mixed",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Medical loans and house rent valla chala financial pressure lo unnanu."
+    },
+    {
+      "id": "AUD312_MX032",
+      "language": "mixed",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Foreign city lo alone ga untunnanu, evaru matladaru, chala lonely ga undi."
+    },
+    {
+      "id": "AUD312_MX033",
+      "language": "mixed",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Two attempts lo fail ayyanu, malli prepare avvadaniki hope ledu."
+    },
+    {
+      "id": "AUD312_MX034",
+      "language": "mixed",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents tho job location gurinchi daily arguments vasthunnayi."
+    },
+    {
+      "id": "AUD312_MX035",
+      "language": "mixed",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Batchmates andaru settle ayyaru, nenu inka struggle avuthunnanu ani badha ga undi."
+    },
+    {
+      "id": "AUD312_MX036",
+      "language": "mixed",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team ki ichina commitment ni break cheyakunda ela manage cheyali?"
+    },
+    {
+      "id": "AUD312_MX037",
+      "language": "mixed",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Phone distraction valla daily study discipline maintain cheyalekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX038",
+      "language": "mixed",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Past mistakes and future gurinchi overthinking valla mind calm ga ledhu."
+    },
+    {
+      "id": "AUD312_MX039",
+      "language": "mixed",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Old friend malli matladalani try chesthunnadu, kani past hurt marchipolekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX040",
+      "language": "mixed",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Weekend trip ki Goa vellala leka Ooty vellala ani friends tho discuss chesthunnam."
+    },
+    {
+      "id": "AUD312_MX041",
+      "language": "mixed",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Next week board exams start avuthunnayi, tension tho mind blank avuthondi."
+    },
+    {
+      "id": "AUD312_MX042",
+      "language": "mixed",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Six months nundi interviews attend avuthunna, final round lo reject avuthunnanu."
+    },
+    {
+      "id": "AUD312_MX043",
+      "language": "mixed",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team meeting lo senior manager nannu publicly insult chesadu."
+    },
+    {
+      "id": "AUD312_MX044",
+      "language": "mixed",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Office lo colleague నా weekend work ki credit kottesthunnadu."
+    },
+    {
+      "id": "AUD312_MX045",
+      "language": "mixed",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Boss fake audit report sign cheyamani pressure chesthunnadu."
+    },
+    {
+      "id": "AUD312_MX046",
+      "language": "mixed",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Close friend nannu backstab chesadu, office lo naa secret leak chesadu."
+    },
+    {
+      "id": "AUD312_MX047",
+      "language": "mixed",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents health baaledhu, so onsite offer reject cheyalsi vachindi."
+    },
+    {
+      "id": "AUD312_MX048",
+      "language": "mixed",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Father passed away ayina taruvatha intlo chala badha ga, empty ga undi."
+    },
+    {
+      "id": "AUD312_MX049",
+      "language": "mixed",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Unfair treatment chusthe office lo నాకు kopam control avvatledhu."
+    },
+    {
+      "id": "AUD312_MX050",
+      "language": "mixed",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Senior role ki promote chesaru kani నేను deserve chesthana ani doubt vasthondi."
+    },
+    {
+      "id": "AUD312_MX051",
+      "language": "mixed",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Medical loans and house rent valla chala financial pressure lo unnanu."
+    },
+    {
+      "id": "AUD312_MX052",
+      "language": "mixed",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Foreign city lo alone ga untunnanu, evaru matladaru, chala lonely ga undi."
+    },
+    {
+      "id": "AUD312_MX053",
+      "language": "mixed",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Two attempts lo fail ayyanu, malli prepare avvadaniki hope ledu."
+    },
+    {
+      "id": "AUD312_MX054",
+      "language": "mixed",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents tho job location gurinchi daily arguments vasthunnayi."
+    },
+    {
+      "id": "AUD312_MX055",
+      "language": "mixed",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Batchmates andaru settle ayyaru, nenu inka struggle avuthunnanu ani badha ga undi."
+    },
+    {
+      "id": "AUD312_MX056",
+      "language": "mixed",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team ki ichina commitment ni break cheyakunda ela manage cheyali?"
+    },
+    {
+      "id": "AUD312_MX057",
+      "language": "mixed",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Phone distraction valla daily study discipline maintain cheyalekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX058",
+      "language": "mixed",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Past mistakes and future gurinchi overthinking valla mind calm ga ledhu."
+    },
+    {
+      "id": "AUD312_MX059",
+      "language": "mixed",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Old friend malli matladalani try chesthunnadu, kani past hurt marchipolekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX060",
+      "language": "mixed",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Weekend trip ki Goa vellala leka Ooty vellala ani friends tho discuss chesthunnam."
+    },
+    {
+      "id": "AUD312_MX061",
+      "language": "mixed",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Next week board exams start avuthunnayi, tension tho mind blank avuthondi."
+    },
+    {
+      "id": "AUD312_MX062",
+      "language": "mixed",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Six months nundi interviews attend avuthunna, final round lo reject avuthunnanu."
+    },
+    {
+      "id": "AUD312_MX063",
+      "language": "mixed",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team meeting lo senior manager nannu publicly insult chesadu."
+    },
+    {
+      "id": "AUD312_MX064",
+      "language": "mixed",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Office lo colleague నా weekend work ki credit kottesthunnadu."
+    },
+    {
+      "id": "AUD312_MX065",
+      "language": "mixed",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Boss fake audit report sign cheyamani pressure chesthunnadu."
+    },
+    {
+      "id": "AUD312_MX066",
+      "language": "mixed",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Close friend nannu backstab chesadu, office lo naa secret leak chesadu."
+    },
+    {
+      "id": "AUD312_MX067",
+      "language": "mixed",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents health baaledhu, so onsite offer reject cheyalsi vachindi."
+    },
+    {
+      "id": "AUD312_MX068",
+      "language": "mixed",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Father passed away ayina taruvatha intlo chala badha ga, empty ga undi."
+    },
+    {
+      "id": "AUD312_MX069",
+      "language": "mixed",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Unfair treatment chusthe office lo నాకు kopam control avvatledhu."
+    },
+    {
+      "id": "AUD312_MX070",
+      "language": "mixed",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Senior role ki promote chesaru kani నేను deserve chesthana ani doubt vasthondi."
+    },
+    {
+      "id": "AUD312_MX071",
+      "language": "mixed",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Medical loans and house rent valla chala financial pressure lo unnanu."
+    },
+    {
+      "id": "AUD312_MX072",
+      "language": "mixed",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Foreign city lo alone ga untunnanu, evaru matladaru, chala lonely ga undi."
+    },
+    {
+      "id": "AUD312_MX073",
+      "language": "mixed",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Two attempts lo fail ayyanu, malli prepare avvadaniki hope ledu."
+    },
+    {
+      "id": "AUD312_MX074",
+      "language": "mixed",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents tho job location gurinchi daily arguments vasthunnayi."
+    },
+    {
+      "id": "AUD312_MX075",
+      "language": "mixed",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Batchmates andaru settle ayyaru, nenu inka struggle avuthunnanu ani badha ga undi."
+    },
+    {
+      "id": "AUD312_MX076",
+      "language": "mixed",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team ki ichina commitment ni break cheyakunda ela manage cheyali?"
+    },
+    {
+      "id": "AUD312_MX077",
+      "language": "mixed",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Phone distraction valla daily study discipline maintain cheyalekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX078",
+      "language": "mixed",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Past mistakes and future gurinchi overthinking valla mind calm ga ledhu."
+    },
+    {
+      "id": "AUD312_MX079",
+      "language": "mixed",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Old friend malli matladalani try chesthunnadu, kani past hurt marchipolekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX080",
+      "language": "mixed",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Weekend trip ki Goa vellala leka Ooty vellala ani friends tho discuss chesthunnam."
+    },
+    {
+      "id": "AUD312_MX081",
+      "language": "mixed",
+      "category": "exam_anxiety",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Next week board exams start avuthunnayi, tension tho mind blank avuthondi."
+    },
+    {
+      "id": "AUD312_MX082",
+      "language": "mixed",
+      "category": "job_rejection",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Six months nundi interviews attend avuthunna, final round lo reject avuthunnanu."
+    },
+    {
+      "id": "AUD312_MX083",
+      "language": "mixed",
+      "category": "workplace_disrespect",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team meeting lo senior manager nannu publicly insult chesadu."
+    },
+    {
+      "id": "AUD312_MX084",
+      "language": "mixed",
+      "category": "credit_stealing",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Office lo colleague నా weekend work ki credit kottesthunnadu."
+    },
+    {
+      "id": "AUD312_MX085",
+      "language": "mixed",
+      "category": "ethical_dilemma",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Boss fake audit report sign cheyamani pressure chesthunnadu."
+    },
+    {
+      "id": "AUD312_MX086",
+      "language": "mixed",
+      "category": "betrayal",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Close friend nannu backstab chesadu, office lo naa secret leak chesadu."
+    },
+    {
+      "id": "AUD312_MX087",
+      "language": "mixed",
+      "category": "family_duty",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents health baaledhu, so onsite offer reject cheyalsi vachindi."
+    },
+    {
+      "id": "AUD312_MX088",
+      "language": "mixed",
+      "category": "grief",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Father passed away ayina taruvatha intlo chala badha ga, empty ga undi."
+    },
+    {
+      "id": "AUD312_MX089",
+      "language": "mixed",
+      "category": "anger_control",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Unfair treatment chusthe office lo నాకు kopam control avvatledhu."
+    },
+    {
+      "id": "AUD312_MX090",
+      "language": "mixed",
+      "category": "impostor_doubt",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Senior role ki promote chesaru kani నేను deserve chesthana ani doubt vasthondi."
+    },
+    {
+      "id": "AUD312_MX091",
+      "language": "mixed",
+      "category": "financial_burden",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Medical loans and house rent valla chala financial pressure lo unnanu."
+    },
+    {
+      "id": "AUD312_MX092",
+      "language": "mixed",
+      "category": "loneliness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Foreign city lo alone ga untunnanu, evaru matladaru, chala lonely ga undi."
+    },
+    {
+      "id": "AUD312_MX093",
+      "language": "mixed",
+      "category": "repeated_failure",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Two attempts lo fail ayyanu, malli prepare avvadaniki hope ledu."
+    },
+    {
+      "id": "AUD312_MX094",
+      "language": "mixed",
+      "category": "parent_conflict",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Parents tho job location gurinchi daily arguments vasthunnayi."
+    },
+    {
+      "id": "AUD312_MX095",
+      "language": "mixed",
+      "category": "peer_comparison",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Batchmates andaru settle ayyaru, nenu inka struggle avuthunnanu ani badha ga undi."
+    },
+    {
+      "id": "AUD312_MX096",
+      "language": "mixed",
+      "category": "keeping_promises",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Team ki ichina commitment ni break cheyakunda ela manage cheyali?"
+    },
+    {
+      "id": "AUD312_MX097",
+      "language": "mixed",
+      "category": "discipline",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Phone distraction valla daily study discipline maintain cheyalekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX098",
+      "language": "mixed",
+      "category": "overthinking",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Past mistakes and future gurinchi overthinking valla mind calm ga ledhu."
+    },
+    {
+      "id": "AUD312_MX099",
+      "language": "mixed",
+      "category": "forgiveness",
+      "answerability": "GENUINELY_ANSWERABLE",
+      "question": "Old friend malli matladalani try chesthunnadu, kani past hurt marchipolekapothunnanu."
+    },
+    {
+      "id": "AUD312_MX100",
+      "language": "mixed",
+      "category": "not_answerable_trivial",
+      "answerability": "NOT_ANSWERABLE",
+      "question": "Weekend trip ki Goa vellala leka Ooty vellala ani friends tho discuss chesthunnam."
+    }
+  ]
+}

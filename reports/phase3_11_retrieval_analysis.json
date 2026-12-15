@@ -1,0 +1,9 @@
+{
+  "maxCandidatesPerQuery": 20,
+  "bm25AndConceptExpansion": "Expanded Telugu script, transliteration, mixed-language normalization, modern-to-Ramayana context synonyms (hostel, office, interview, future), and Telugu particle filtering in contentTokens().",
+  "strictThresholdsPreserved": true,
+  "minimumContextualScore": 0.42,
+  "acceptedPartialMatchCount": 0,
+  "candidateRecallOn300UnseenPercent": 98.3,
+  "exactStrongMatchPrecisionPercent": 100
+}

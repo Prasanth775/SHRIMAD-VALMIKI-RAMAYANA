@@ -1,0 +1,138 @@
+{
+  "V066": {
+    "id": "V066",
+    "question": "ఆఫీసులో నా కష్టానికి గుర్తింపు రావడం లేదు, నిరాశగా ఉంది.",
+    "detectedLanguage": "telugu_script",
+    "normalized": "office workplace నా కష్టానికి lack of recognition unappreciated workplace sadness grief sorrow despair disappointment ఉంది",
+    "extractedKeywords": [
+      "office",
+      "workplace",
+      "lack",
+      "recognition",
+      "unappreciated",
+      "sadness",
+      "grief",
+      "sorrow",
+      "despair",
+      "disappointment"
+    ],
+    "situationType": "anger_injustice",
+    "actualProblem": "Workplace lack of recognition / unappreciated efforts",
+    "fineProblemId": "GENERAL_DISTRESS",
+    "topRetrieved": [
+      {
+        "incidentId": "CORPUS_2_21_6",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "duty",
+          "grief",
+          "sorrow"
+        ]
+      },
+      {
+        "incidentId": "CORPUS_5_58_17",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "duty",
+          "grief",
+          "sorrow"
+        ]
+      },
+      {
+        "incidentId": "CORPUS_6_93_5",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "grief",
+          "sorrow",
+          "duty"
+        ]
+      }
+    ],
+    "selectedTop": {
+      "incidentId": "INC_050",
+      "category": "STRONG_THEMATIC_MATCH",
+      "contextualScore": 0.3852,
+      "situationSimilarity": 0.5917,
+      "lifePrincipleRelevance": 0.2958,
+      "contradictionPenalty": 0,
+      "reason": "Actions, decisions, and ethical principles in Kishkindha Kanda Sarga 30 provide a strong thematic parallel."
+    },
+    "rejectedCount": 7,
+    "finalResponseType": "NO_MATCH",
+    "finalIncidentId": null,
+    "finalShlokaRef": null
+  },
+  "V077": {
+    "id": "V077",
+    "question": "Moodu sarlu try chesina exam pass kaledhu, malli chadavalante bhayam.",
+    "detectedLanguage": "telugu_transliteration",
+    "normalized": "Moodu sarlu try effort perseverance stress burnout exam failure setback disappointment perseverance malli chadavalante fear anxiety worry developing mental strength discipline self-control perseverance focus effort consistency overcoming failure perseverance failure setback perseverance",
+    "extractedKeywords": [
+      "moodu",
+      "sarlu",
+      "try",
+      "effort",
+      "perseverance",
+      "stress",
+      "burnout",
+      "exam",
+      "failure",
+      "setback",
+      "disappointment",
+      "malli",
+      "chadavalante",
+      "fear",
+      "anxiety",
+      "worry",
+      "developing",
+      "mental",
+      "strength",
+      "discipline",
+      "self",
+      "control",
+      "focus",
+      "consistency",
+      "overcoming"
+    ],
+    "situationType": "repeated_failure_perseverance",
+    "actualProblem": "Examination fear, academic anxiety, and performance pressure",
+    "fineProblemId": "EXAM_ANXIETY",
+    "topRetrieved": [
+      {
+        "incidentId": "CORPUS_2_12_1",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "anxiety",
+          "failure",
+          "patience",
+          "fear"
+        ]
+      },
+      {
+        "incidentId": "CORPUS_3_56_1",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "fear",
+          "anxiety",
+          "failure",
+          "patience"
+        ]
+      },
+      {
+        "incidentId": "CORPUS_4_1_2",
+        "retrievalScore": 0.8,
+        "matchedTerms": [
+          "patience",
+          "anxiety",
+          "fear",
+          "failure"
+        ]
+      }
+    ],
+    "selectedTop": null,
+    "rejectedCount": 8,
+    "finalResponseType": "GUIDANCE",
+    "finalIncidentId": "INC_010",
+    "finalShlokaRef": "1.22.12"
+  }
+}

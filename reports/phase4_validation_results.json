@@ -1,0 +1,42 @@
+{
+  "nlp": {
+    "total": 400,
+    "languageDetectionPercent": 95,
+    "normalizationPercent": 100,
+    "intentExtractionPercent": 100,
+    "emotionRecognitionPercent": 100,
+    "situationExtractionPercent": 100,
+    "followUpPercent": 100
+  },
+  "system": {
+    "answerableTotal": 400,
+    "exactCount": 390,
+    "coveragePercent": 97.5,
+    "falseAbstentionCount": 10,
+    "falseMatchCount": 0,
+    "partialCount": 0,
+    "shlokaVerifiedCount": 390,
+    "oodPassed": 80,
+    "oodTotal": 80,
+    "fuPassed": 60,
+    "fuTotal": 60,
+    "byLanguage": {
+      "english": {
+        "total": 100,
+        "exact": 100
+      },
+      "telugu_script": {
+        "total": 100,
+        "exact": 100
+      },
+      "telugu_translit": {
+        "total": 100,
+        "exact": 95
+      },
+      "mixed": {
+        "total": 100,
+        "exact": 95
+      }
+    }
+  }
+}

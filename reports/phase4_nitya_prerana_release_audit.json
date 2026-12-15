@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-13T07:18:06.455Z",
+  "totalEntries": 365,
+  "counts": {
+    "automatedVerified": 365,
+    "needsReview": 0,
+    "rejected": 0,
+    "shlokaEnglishTranslationAvailable": 51,
+    "shlokaEnglishTranslationUnavailable": 314,
+    "shlokaTeluguTranslationAvailable": 51,
+    "shlokaTeluguTranslationUnavailable": 314
+  },
+  "formerBlockerVerification": {
+    "wisdom": "Joy shared multiplies; envy divides.",
+    "newCoordinate": "4.30.4",
+    "newMatchedIncidentId": "INC_027",
+    "groundingEvidence": "INC_027 (Kishkindha Kanda, Sarga 30) — Principles: Fulfill reciprocal commitments promptly once your personal crisis has passed., Accept honest reminders from companions without taking personal offense.. Situation: Rama Reminds Sugriva of the Sacred Obligations of Mutual Friendship [Matched concepts: friendship, companions, friends, friend, gratitude]",
+    "allFriendshipIncidents": [
+      {
+        "coordinate": "6.18.3",
+        "matchedIncidentId": "INC_021"
+      },
+      {
+        "coordinate": "4.5.17",
+        "matchedIncidentId": "INC_022"
+      },
+      {
+        "coordinate": "6.18.4",
+        "matchedIncidentId": "EVT_YUDDHA_018"
+      },
+      {
+        "coordinate": "2.100.23",
+        "matchedIncidentId": "INC_029"
+      },
+      {
+        "coordinate": "6.18.7",
+        "matchedIncidentId": "INC_021"
+      },
+      {
+        "coordinate": "4.30.4",
+        "matchedIncidentId": "INC_027"
+      },
+      {
+        "coordinate": "6.18.10",
+        "matchedIncidentId": "EVT_YUDDHA_018"
+      },
+      {
+        "coordinate": "4.5.4",
+        "matchedIncidentId": "INC_025"
+      },
+      {
+        "coordinate": "3.37.13",
+        "matchedIncidentId": "EVT_ARANYA_037"
+      },
+      {
+        "coordinate": "4.30.6",
+        "matchedIncidentId": "INC_027"
+      },
+      {
+        "coordinate": "7.49.5",
+        "matchedIncidentId": "EVT_UTTARA_049"
+      },
+      {
+        "coordinate": "6.18.16",
+        "matchedIncidentId": "INC_021"
+      },
+      {
+        "coordinate": "6.18.17",
+        "matchedIncidentId": "INC_021"
+      },
+      {
+        "coordinate": "3.50.11",
+        "matchedIncidentId": "INC_005"
+      },
+      {
+        "coordinate": "4.30.10",
+        "matchedIncidentId": "INC_027"
+      }
+    ]
+  },
+  "needsReviewEntries": [],
+  "rejectedEntries": [],
+  "uniqueness": {
+    "uniqueCoordinates": 365,
+    "exactDuplicateLessons": 0,
+    "nearDuplicateLessonPairs": 0,
+    "exactDuplicateWisdoms": 0,
+    "nearDuplicateWisdomPairs": 0,
+    "maxLessonSimilarity": 0.35,
+    "maxWisdomSimilarity": 0.375
+  },
+  "humanScholarReviewStatus": "NOT_HUMAN_SCHOLAR_REVIEWED"
+}

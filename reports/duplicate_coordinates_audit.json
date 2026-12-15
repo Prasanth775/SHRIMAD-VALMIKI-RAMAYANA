@@ -1,0 +1,1228 @@
+{
+  "generatedAt": "2026-12-09T09:58:35.990Z",
+  "totalDuplicateGroups": 61,
+  "aranyaKandaDistinctGroups": 26,
+  "kishkindhaKandaIdenticalGroups": 35,
+  "details": [
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.1",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1036,
+          "originalSanskrit": "आश्रमम् प्रति याते तु खरे खर पराक्रमे ।तान् एव औत्पातिकान् रामः सह भ्रात्रा ददर्श ह ॥३-२४-१॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1037,
+          "originalSanskrit": "ततः शूर्पणखाम् दृष्ट्वा ब्रुवन्तीम् परुषम् वचः ।अमात्य मध्ये संकृउद्धः परिपप्रच्छ रावणः ॥३-३४-१॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.2",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1038,
+          "originalSanskrit": "तान् उत्पातान् महाघोरान् रामो दृष्ट्वा अति अमर्षण ।प्रजानाम् अहितान् दृष्ट्वा वाक्यम् लक्ष्मणम् अब्रवीत् ॥३-२४-२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1039,
+          "originalSanskrit": "कः च रामः कथम् वीर्यः किम् रूपः किम् पराक्रमः ।किम् अर्थम् दण्डकारण्यम् प्रविष्टः च सुदुस्तरम् ॥३-३४-२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.3",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1040,
+          "originalSanskrit": "इमान् पश्य महाबाहो सर्व भूत अपहारिणः ।समुत्थितान् महा उत्पातान् संहर्तुम् सर्व राक्षसान् ॥३-२४-३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1041,
+          "originalSanskrit": "आयुधम् किम् च रामस्य येन ते राक्षसाः हता ।खरः च निहतः संख्ये दूषणः त्रिशिराः तथा ॥३-३४-३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.4",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1042,
+          "originalSanskrit": "अमी रुधिर धाराः तु विसृजंतो खर स्वनाः ।व्योम्नि मेघा निवर्तन्ते परुषा गर्दभ अरुणाः ॥३-२४-४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1043,
+          "originalSanskrit": "तत् त्वम् ब्रूहि मनोज्ञान्गी केन त्वम् च विरूपिता ।इति उक्ता राक्षस इन्द्रेण राक्षसी क्रोध मूर्च्छिता ॥३-३४-४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.5",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1044,
+          "originalSanskrit": "स धूमाः च शराः सर्वे मम युद्ध अभिनन्दिताः ।रुक्म पृष्ठानि चापानि विचेष्टन्ते विचक्षण ॥३-२४-५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1045,
+          "originalSanskrit": "ततो रामम् यथा न्यायम् आख्यातुम् उपचक्रमे ।दीर्घबाहुः विशालाक्षः चीर कृष्ण अजिन अम्बरः ॥३-३४-५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.6",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1046,
+          "originalSanskrit": "यादृशा इह कूजन्ति पक्षिणो वन चारिणः ।अग्रतो नः भयम् प्राप्तम् संशयो जीवितस्य च ॥३-२४-६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1047,
+          "originalSanskrit": "कन्दर्प सम रूपः च रामो दशरथ आत्मजः ।शक्र चाप निभम् चापम् विकृष्य कनकांगदम् ॥३-३४-६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.7",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1048,
+          "originalSanskrit": "संप्रहारः तु सुमहान् भविष्यति न संशयः ।अयम् आख्याति मे बाहुः स्फुरमाणो मुहुर् मुहुः ॥३-२४-७॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1049,
+          "originalSanskrit": "दीप्तान् क्षिपति नाराचान् सर्पान् इव महा विषान् ।न आददानम् शरान् घोरान् न मुंचंतम् महाबलम् ॥३-३४-७॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.8",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1050,
+          "originalSanskrit": "संनिकर्षे तु नः शूर जयम् शत्रोः पराजयम् ।सुप्रभम् च प्रसन्नम् च तव वक्त्रम् हि लक्ष्यते ॥३-२४-८॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1051,
+          "originalSanskrit": "न कार्मुकम् विकर्षन्तम् रामम् पश्यामि संयुगे ।हन्यमानम् तु तत् सैन्यम् पश्यामि शर वृष्टिभिः ॥३-३४-८॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.9",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1052,
+          "originalSanskrit": "उद्यतानाम् हि युद्धार्थम् येषाम् भवति लक्ष्मणः ।निष्प्रभम् वदनम् तेषाम् भवति आयुः परिक्षयः ॥३-२४-९॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1053,
+          "originalSanskrit": "इन्द्रेण इव उत्तमम् सस्यम् आहतम् तु अश्म वृष्टिभिः ।रक्षसाम् भीम वीर्याणाम् सहस्राणि चतुर्दश ॥३-३४-९॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.10",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1054,
+          "originalSanskrit": "रक्षसाम् नर्दताम् घोरः श्रूयते अयम् महाध्वनिः ।आहतानाम् च भेरीणाम् राक्षसैः क्रूर कर्मभिः ॥३-२४-१०॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1055,
+          "originalSanskrit": "निहतानि शरैः तीक्ष्णैः तेन एकेन पदातिना ।अर्धाधिक मुहूर्तेन खरः च सह दूषणः ॥३-३४-१०॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.11",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1056,
+          "originalSanskrit": "अनागत विधानम् तु कर्तव्यम् शुभम् इच्छता ।आपदम् शंकमानेन पुरुषेण विपश्चिता ॥३-२४-११॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1057,
+          "originalSanskrit": "ऋषीणाम् अभयम् दत्तम् कृत क्षेमाः च दण्डकाः ॥३-३४-११॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.12",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1058,
+          "originalSanskrit": "तस्मात् गृहीत्वा वैदेहीम् शर पाणिः धनुर् धरः ।गुहाम् आश्रय शैलस्य दुर्गाम् पादप संकुलाम् ॥३-२४-१२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1059,
+          "originalSanskrit": "एका कथंचित् मुक्ता अहम् परिभूय महात्मना ।स्त्री वधम् शंकमानेन रामेण विदितात्मना ॥३-३४-१२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.13",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1060,
+          "originalSanskrit": "प्रतिकूलितुम् इच्छामि न हि वाक्यम् इदम् त्वया ।शापितो मम पादाभ्याम् गम्यताम् वत्स मा चिरम् ॥३-२४-१३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1061,
+          "originalSanskrit": "भ्राता च अस्य महातेजा गुणतः तुल्य विक्रमः ।अनुरक्तः च भक्तः च लक्ष्मणो नाम वीर्यवान् ॥३-३४-१३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.14",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1062,
+          "originalSanskrit": "त्वम् हि शूरः च बलवान् हन्या एतान् न संशयः ।स्वयम् निहन्तुम् इच्छमि सर्वान् एव निशाचरान् ॥३-२४-१४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1063,
+          "originalSanskrit": "अमर्षी दुर्जयो जेता विक्रान्तो बुद्धिमान् बली ।रामस्य दक्षिणे बाहुः नित्यम् प्राणो बहिः चरः ॥३-३४-१४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.15",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1064,
+          "originalSanskrit": "एवम् उक्तः तु रामेण लक्ष्मणः सह सीतया ।शरान् आदाय चापम् च गुहाम् दुर्गाम् समाश्रयत् ॥३-२४-१५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1065,
+          "originalSanskrit": "रामस्य तु विशालाक्षी पूर्णेन्दु सदृश आनना ।धर्म पत्नी प्रिया नित्यम् भर्तृः प्रिय हिते रता ॥३-३४-१५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.16",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1066,
+          "originalSanskrit": "तस्मिन् प्रविष्टे तु गुहाम् लक्ष्मणे सह सीतया ।हन्त निर्युक्तम् इति उक्त्वा रामः कवचम् आविशत् ॥३-२४-१६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1067,
+          "originalSanskrit": "सा सुकेशी सुनासोरुः सुरूपा च यशस्विनी ।देवत इव वनस्थ अस्यराजते श्रीर् इव अपरा ॥३-३४-१६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.17",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1068,
+          "originalSanskrit": "स तेन अग्नि निकाशेन कवचेन विभूषितः ।बभूव रामः तिमिरे महान् अग्निर् इव उत्थितः ॥३-२४-१७॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1069,
+          "originalSanskrit": "तप्त कांचन वर्ण आभा रक्त तुंग नखी शुभा ।सीता नाम वरारोहा वैदेही तनु मध्यमा ॥३-३४-१७॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.18",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1070,
+          "originalSanskrit": "स चापम् उद्यम्य महत् शरान् आदाय वीर्यवान् ।संबभूव अवस्थितः तत्र ज्या स्वनैः पूरयन् दिशः ॥३-२४-१८॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1071,
+          "originalSanskrit": "न एव देवी न गंधर्वा न यक्षी न च किंनरी ।तथा रूपा मया नारी दृष्ट पूर्वा महीतले ॥३-३४-१८॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.19",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1072,
+          "originalSanskrit": "ततो देवाः सगन्धर्वाः सिद्धाः च सह चारणैः ।समेयुः च महात्मनो युद्ध दर्शन कांक्षया ॥३-२४-१९॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1073,
+          "originalSanskrit": "यस्य सीता भवेत् भार्या यम् च हृष्टा परिष्वजेत् ।अति जीवेत् स सर्वेषु लोकेषु अपि पुरंदरात् ॥३-३४-१९॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.20",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1074,
+          "originalSanskrit": "ऋषयः च महात्मनो लोके ब्रह्मर्षि सत्तमाः ।समेत्य च ऊचुः सहिताः ते अन्योन्यम् पुण्य कर्मणः ॥३-२४-२०॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1075,
+          "originalSanskrit": "सा सुशीला वपुः श्लाघ्या रूपेण अप्रतिमा भुवि ।तव अनुरूपा भार्या सा त्वम् च तस्याः पतिः वरः ॥३-३४-२०॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.21",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1076,
+          "originalSanskrit": "स्वस्ति गो ब्राह्मणानाम् च लोकानाम् च इति संस्थिताः ।जयताम् राघवो युद्धे पौलस्त्यान् रजनी चरान् ॥३-२४-२१॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1077,
+          "originalSanskrit": "ताम् तु विस्तीर्ण जघनाम् पीन उत्तुंग पयो धराम् ।भार्या अर्थे तु तव आनेतुम् उद्यता अहम् वर आननाम् ॥३-३४-२१॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.22",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1078,
+          "originalSanskrit": "चक्र हस्तो यथा युद्धे सर्वान् असुर पुंगवान् ।एवम् उक्त्वा पुनः प्र ऊचुः आलोक्य च परस्परम् ॥३-२४-२२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1079,
+          "originalSanskrit": "ताम् तु दृष्ट्वा अद्य वैदेहीम् पूर्ण चन्द्र निभ आननाम् ॥३-३४-२२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.23",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1080,
+          "originalSanskrit": "चतुर्दश सहस्राणि रक्षसाम् भीम कर्मणाम् ।एकः च रामो धर्मात्मा कथम् युद्धम् भविष्यति ॥३-२४-२३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1081,
+          "originalSanskrit": "मन्मथस्य शराणाम् च त्वम् विधेयो भविष्यसि ।यदि तस्याम् अभिप्रायो भार्या अर्थे तव जायते ।शीघ्रम् उद् ध्रियताम् पादो जयार्थम् इह दक्षिणः ॥३-३४-२३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.24",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1082,
+          "originalSanskrit": "इति राजर्षयः सिद्धाः स गणाः च द्विजर्षभाः ।जात कौतूहलात् तस्थुर् विमानस्थाः च देवता ॥३-२४-२४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1083,
+          "originalSanskrit": "रोचते यदि ते वाक्यम् मम एतत् राक्षसेश्वर ।क्रियताम् निर्विशंकेन वचनम् मम रावण ॥३-३४-२४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.25",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1084,
+          "originalSanskrit": "आविष्टम् तेजसा रामम् संग्राम शिरसि स्थितम् ।दृष्ट्वा सर्वाणि भूतानि भयात् विव्यथिरे तदा ॥३-२४-२५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1085,
+          "originalSanskrit": "विज्ञाय इह आत्म शक्तिम् च क्रियताम् च महाबल ।सीता तव अनवद्यांगी भार्यत्वे राक्षसेश्वर ॥३-३४-२५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "coordinate": "3.34.26",
+      "occurrenceCount": 2,
+      "identicalSanskrit": false,
+      "handlingPolicy": "distinct_sanskrit_verse_preserved_independently_never_merged",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 1086,
+          "originalSanskrit": "रूपम् अप्रतिमम् तस्य रामस्य अक्लिष्ट कर्मणः ।बभूव रूपम् क्रुद्धस्य रुद्रस्य इव महात्मनः ॥३-२४-२६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 1087,
+          "originalSanskrit": "निशम्य रामेण शरैः अजिह्मगैःहतान् जनस्थान गतान् निशाचरान् ।खरम् च दृष्ट्वा निहतम् च दूषणम्त्वम् अद्य कृत्यम् प्रतिपत्तुम् अर्हसि ॥३-३४-२६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.1",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 389,
+          "originalSanskrit": "ततः क्रोध समाविष्टम् सम्रब्धम् तम् उपागतम् ।अहम् प्रसादयान् चक्रे भ्रातरम् हित काम्यया ॥४-१०-१॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 390,
+          "originalSanskrit": "ततः क्रोध समाविष्टम् सम्रब्धम् तम् उपागतम् ।अहम् प्रसादयान् चक्रे भ्रातरम् हित काम्यया ॥४-१०-१॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.2",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 391,
+          "originalSanskrit": "दिष्ट्या असि कुशली प्राप्तो निहतः च त्वया रिपुः ।अनाथस्य हि मे नाथः त्वम् एको अनाथ नन्दनः ॥४-१०-२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 392,
+          "originalSanskrit": "दिष्ट्या असि कुशली प्राप्तो निहतः च त्वया रिपुः ।अनाथस्य हि मे नाथः त्वम् एको अनाथ नन्दनः ॥४-१०-२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.3",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 393,
+          "originalSanskrit": "इदम् बहु शलाकम् ते पूर्ण चन्द्रम् इव उदितम् ।छत्रम् स वाल व्यजनम् प्रतीच्छस्व मया धृतम् ॥४-१०-३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 394,
+          "originalSanskrit": "इदम् बहु शलाकम् ते पूर्ण चन्द्रम् इव उदितम् ।छत्रम् स वाल व्यजनम् प्रतीच्छस्व मया धृतम् ॥४-१०-३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.4",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 395,
+          "originalSanskrit": "आर्तस्य अथ बिला द्वारि स्थितः संवत्सरम् नृप ।दृष्ट्वा च शोणितम् द्वारि बिलात् च अपि समुत्थितम् ॥४-१०-४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 396,
+          "originalSanskrit": "आर्तस्य अथ बिला द्वारि स्थितः संवत्सरम् नृप ।दृष्ट्वा च शोणितम् द्वारि बिलात् च अपि समुत्थितम् ॥४-१०-४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.5",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 397,
+          "originalSanskrit": "शोक संविग्न हृदयो भृशम् व्याकुलित इन्द्रियः ।अपिधाय बिल द्वारम् शैल शृङ्गेण तत् तदा ॥४-१०-५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 398,
+          "originalSanskrit": "शोक संविग्न हृदयो भृशम् व्याकुलित इन्द्रियः ।अपिधाय बिल द्वारम् शैल शृङ्गेण तत् तदा ॥४-१०-५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.6",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 399,
+          "originalSanskrit": "तस्मात् देशात् अपाक्रम्य किष्किन्धाम् प्राविशम् पुनः ।विषादात् इह माम् दृष्ट्वा पोउरैः मंत्रिभिर् एव च ॥४-१०-६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 400,
+          "originalSanskrit": "तस्मात् देशात् अपाक्रम्य किष्किन्धाम् प्राविशम् पुनः ।विषादात् इह माम् दृष्ट्वा पोउरैः मंत्रिभिर् एव च ॥४-१०-६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.7",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 401,
+          "originalSanskrit": "अभिषिक्तो न कामेन तन्मे क्षन्तुम् त्वम् अर्हसि ।त्वम् एव राजा मानार्हः सदा च अहम् यथा पुरा ॥४-१०-७॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 402,
+          "originalSanskrit": "अभिषिक्तो न कामेन तन्मे क्षन्तुम् त्वम् अर्हसि ।त्वम् एव राजा मानार्हः सदा च अहम् यथा पुरा ॥४-१०-७॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.8",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 403,
+          "originalSanskrit": "राजभावे नियोगः अयम् मम त्वत् विरहात् कृतः ।स अमात्य पौर नगरम् स्थितम् निहत कण्टकम् ॥४-१०-८॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 404,
+          "originalSanskrit": "राजभावे नियोगः अयम् मम त्वत् विरहात् कृतः ।स अमात्य पौर नगरम् स्थितम् निहत कण्टकम् ॥४-१०-८॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.9",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 405,
+          "originalSanskrit": "न्यास भूतम् इदम् राज्यम् तव निर्यातयामि अहम् ।मा च रोषम् कृथाः सौम्य मम शत्रु निषूदन॥४-१०-९॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 406,
+          "originalSanskrit": "न्यास भूतम् इदम् राज्यम् तव निर्यातयामि अहम् ।मा च रोषम् कृथाः सौम्य मम शत्रु निषूदन॥४-१०-९॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.10",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 407,
+          "originalSanskrit": "याचे त्वाम् शिरसा राजन् मया बद्धो अयम् अंजलिः ।बलात् अस्मिन् समागम्य मंत्रिभिः पुर वासिभिः ॥४-१०-१०॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 408,
+          "originalSanskrit": "याचे त्वाम् शिरसा राजन् मया बद्धो अयम् अंजलिः ।बलात् अस्मिन् समागम्य मंत्रिभिः पुर वासिभिः ॥४-१०-१०॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.11",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 409,
+          "originalSanskrit": "राजभावे नियुक्तो अहम् शून्य देश जिगीषया ।स्निग्धम् एवम् ब्रुवाणम् माम् स विनिर्भर्त्स्य वानरः ॥४-१०-११॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 410,
+          "originalSanskrit": "राजभावे नियुक्तो अहम् शून्य देश जिगीषया ।स्निग्धम् एवम् ब्रुवाणम् माम् स विनिर्भर्त्स्य वानरः ॥४-१०-११॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.12",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 411,
+          "originalSanskrit": "धिक् त्वाम् इति च माम् उक्त्वा बहु तत् तत् उवाच ह ।प्रकृतीः च समानीय मंत्रिणः चैव सम्मतान् ॥४-१०-१२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 412,
+          "originalSanskrit": "धिक् त्वाम् इति च माम् उक्त्वा बहु तत् तत् उवाच ह ।प्रकृतीः च समानीय मंत्रिणः चैव सम्मतान् ॥४-१०-१२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.13",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 413,
+          "originalSanskrit": "माम् आह सुहृदाम् मध्ये वाक्यम् परम गर्हितम् ।विदितम् वो मया रात्रौ मायावी स महाअसुरः ॥४-१०-१३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 414,
+          "originalSanskrit": "माम् आह सुहृदाम् मध्ये वाक्यम् परम गर्हितम् ।विदितम् वो मया रात्रौ मायावी स महाअसुरः ॥४-१०-१३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.14",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 415,
+          "originalSanskrit": "माम् समाह्वयत क्रुद्धो युद्ध कांक्षी तदा पुरा ।तस्य तद् भाषितम् श्रुत्वा निःसृतः अहम् नृपाअलयात् ॥४-१०-१४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 416,
+          "originalSanskrit": "माम् समाह्वयत क्रुद्धो युद्ध कांक्षी तदा पुरा ।तस्य तद् भाषितम् श्रुत्वा निःसृतः अहम् नृपाअलयात् ॥४-१०-१४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.15",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 417,
+          "originalSanskrit": "अनुयातः च माम् तूर्णम् अयम् भ्राता सुदारुणः ।स तु दृष्ट्वा एव माम् रात्रौ स द्वितीयम् महाबलः ॥४-१०-१५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 418,
+          "originalSanskrit": "अनुयातः च माम् तूर्णम् अयम् भ्राता सुदारुणः ।स तु दृष्ट्वा एव माम् रात्रौ स द्वितीयम् महाबलः ॥४-१०-१५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.16",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 419,
+          "originalSanskrit": "प्राद्रवत् भय संत्रस्तो वीक्ष्य आवाम् समुपागतौ ।अभिद्रुतः तु वेगेन विवेश स महाबिलम् ॥४-१०-१६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 420,
+          "originalSanskrit": "प्राद्रवत् भय संत्रस्तो वीक्ष्य आवाम् समुपागतौ ।अभिद्रुतः तु वेगेन विवेश स महाबिलम् ॥४-१०-१६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.17",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 421,
+          "originalSanskrit": "तम् प्रविष्टम् विदित्वा तु सुघोरम् सुमहद् बिलम् ।अयम् उक्तो अथ मे भ्राता मया तु क्रूर दर्शनः ॥४-१०-१७॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 422,
+          "originalSanskrit": "तम् प्रविष्टम् विदित्वा तु सुघोरम् सुमहद् बिलम् ।अयम् उक्तो अथ मे भ्राता मया तु क्रूर दर्शनः ॥४-१०-१७॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.18",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 423,
+          "originalSanskrit": "अहत्वा न अस्ति मे शक्तिः प्रति गन्तुम् इतः पुरीम् ।बिल द्वारि प्रतीक्ष त्वम् यावत् एनम् निहन्मि अहम् ॥४-१०-१८॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 424,
+          "originalSanskrit": "अहत्वा न अस्ति मे शक्तिः प्रति गन्तुम् इतः पुरीम् ।बिल द्वारि प्रतीक्ष त्वम् यावत् एनम् निहन्मि अहम् ॥४-१०-१८॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.19",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 425,
+          "originalSanskrit": "स्थितोऽयम् इति मत्वा अहम् प्रविष्टः तु दुरासदम् ।तम् मे मार्गयतः तत्र गतः संवत्सरः तदा ॥४-१०-१९॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 426,
+          "originalSanskrit": "स्थितोऽयम् इति मत्वा अहम् प्रविष्टः तु दुरासदम् ।तम् मे मार्गयतः तत्र गतः संवत्सरः तदा ॥४-१०-१९॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.20",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 427,
+          "originalSanskrit": "स तु दृष्टो मया शत्रुः अनिर्वेदात् भयाअवहः ।निहतः च मया सद्यः सः सर्वैः सह बन्धुभिः ॥४-१०-२०॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 428,
+          "originalSanskrit": "स तु दृष्टो मया शत्रुः अनिर्वेदात् भयाअवहः ।निहतः च मया सद्यः सः सर्वैः सह बन्धुभिः ॥४-१०-२०॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.21",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 429,
+          "originalSanskrit": "तस्य आस्यात् तु प्रवृत्तेन रुधिरौघेण तद् बिलम् ।पूर्णम् आसीत् दुराक्रामम् स्वनतः तस्य भूतले ॥४-१०-२१॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 430,
+          "originalSanskrit": "तस्य आस्यात् तु प्रवृत्तेन रुधिरौघेण तद् बिलम् ।पूर्णम् आसीत् दुराक्रामम् स्वनतः तस्य भूतले ॥४-१०-२१॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.22",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 431,
+          "originalSanskrit": "सूदयित्वा तु तम् शत्रुम् विक्रान्तम् तम् अहम् सुखम् ।निष्क्रामम् न एव पश्यामि बिलस्य पिहितम् मुखम् ॥४-१०-२२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 432,
+          "originalSanskrit": "सूदयित्वा तु तम् शत्रुम् विक्रान्तम् तम् अहम् सुखम् ।निष्क्रामम् न एव पश्यामि बिलस्य पिहितम् मुखम् ॥४-१०-२२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.23",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 433,
+          "originalSanskrit": "विक्रोशमानस्य तु मे सुग्रीव इति पुनः पुनः ।यतः प्रतिवचो नास्ति ततः अहम् भृश दुःखितः ॥४-१०-२३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 434,
+          "originalSanskrit": "विक्रोशमानस्य तु मे सुग्रीव इति पुनः पुनः ।यतः प्रतिवचो नास्ति ततः अहम् भृश दुःखितः ॥४-१०-२३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.24",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 435,
+          "originalSanskrit": "पाद प्रहारैः तु मया बहुभिः परिपातितम् ।ततः अहम् तेन निष्क्रम्य पथा पुरम् उपागतः ॥४-१०-२४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 436,
+          "originalSanskrit": "पाद प्रहारैः तु मया बहुभिः परिपातितम् ।ततः अहम् तेन निष्क्रम्य पथा पुरम् उपागतः ॥४-१०-२४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.25",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 437,
+          "originalSanskrit": "तत्र अनेन अस्मि सम्रुद्धः राज्यम् मृगयत आत्मनः ।सुग्रीवेण नृशंसेन विस्मृत्य भ्रातृ सौहृदम् ॥४-१०-२५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 438,
+          "originalSanskrit": "तत्र अनेन अस्मि सम्रुद्धः राज्यम् मृगयत आत्मनः ।सुग्रीवेण नृशंसेन विस्मृत्य भ्रातृ सौहृदम् ॥४-१०-२५॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.26",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 439,
+          "originalSanskrit": "एवम् उक्त्वा तु माम् तत्र वस्त्रेण एकेन वानरः ।तदा निर्वासयामास वाली विगत साध्वसः ॥४-१०-२६॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 440,
+          "originalSanskrit": "एवम् उक्त्वा तु माम् तत्र वस्त्रेण एकेन वानरः ।तदा निर्वासयामास वाली विगत साध्वसः ॥४-१०-२६॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.27",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 441,
+          "originalSanskrit": "तेन अहम् अपविद्धः च हृत दारः च राघव ।तत् भयात् च महीम् सर्वान् क्रान्तवान् स वन अर्णवाम् ॥४-१०-२७॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 442,
+          "originalSanskrit": "तेन अहम् अपविद्धः च हृत दारः च राघव ।तत् भयात् च महीम् सर्वान् क्रान्तवान् स वन अर्णवाम् ॥४-१०-२७॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.28",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 443,
+          "originalSanskrit": "ऋश्यमूकम् गिरि वरम् भार्या हरण दुःखितः ।प्रविष्टो अस्मि दुराधर्षम् वालिनः कारणान्तरे ॥४-१०-२८॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 444,
+          "originalSanskrit": "ऋश्यमूकम् गिरि वरम् भार्या हरण दुःखितः ।प्रविष्टो अस्मि दुराधर्षम् वालिनः कारणान्तरे ॥४-१०-२८॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.29",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 445,
+          "originalSanskrit": "एतत् ते सर्वम् आख्यातम् वैर अनुकथनम् महत् ।अनागसा मया प्राप्तम् व्यसनम् पश्य राघव ॥४-१०-२९॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 446,
+          "originalSanskrit": "एतत् ते सर्वम् आख्यातम् वैर अनुकथनम् महत् ।अनागसा मया प्राप्तम् व्यसनम् पश्य राघव ॥४-१०-२९॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.30",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 447,
+          "originalSanskrit": "वालिनः च भयात् तस्य सर्वलोक भयापह ।कर्तुम् अर्हसि मे वीर प्रसादम् तस्य निग्रहात् ॥४-१०-३०॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 448,
+          "originalSanskrit": "वालिनः च भयात् तस्य सर्वलोक भयापह ।कर्तुम् अर्हसि मे वीर प्रसादम् तस्य निग्रहात् ॥४-१०-३०॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.31",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 449,
+          "originalSanskrit": "एवम् उक्तः स तेजस्वी धर्मज्ञो धर्म संहितम् ।वचनम् वक्तुम् आरेभे सुग्रीवम् प्रहसन् इव ॥४-१०-३१॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 450,
+          "originalSanskrit": "एवम् उक्तः स तेजस्वी धर्मज्ञो धर्म संहितम् ।वचनम् वक्तुम् आरेभे सुग्रीवम् प्रहसन् इव ॥४-१०-३१॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.32",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 451,
+          "originalSanskrit": "अमोघाः सूर्य संकाशा निशिता मे शरा इमे ।तस्मिन् वालिनि दुर्वृत्ते पतिष्यन्ति रुष अन्विताः ॥४-१०-३२॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 452,
+          "originalSanskrit": "अमोघाः सूर्य संकाशा निशिता मे शरा इमे ।तस्मिन् वालिनि दुर्वृत्ते पतिष्यन्ति रुष अन्विताः ॥४-१०-३२॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.33",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 453,
+          "originalSanskrit": "यावत् तम् न हि पश्येयम् तव भार्य अपहारिणम् ।तावत् स जीवेत् पापात्मा वाली चारित्र दूषकः ॥४-१०-३३॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 454,
+          "originalSanskrit": "यावत् तम् न हि पश्येयम् तव भार्य अपहारिणम् ।तावत् स जीवेत् पापात्मा वाली चारित्र दूषकः ॥४-१०-३३॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.34",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 455,
+          "originalSanskrit": "आत्म अनुमानात् पश्यामि मग्नः त्वाम् शोक सागरे ।त्वाम् अहम् तारयिष्यामि बाढम् प्राप्स्यसि पुष्कलम् ॥४-१०-३४॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 456,
+          "originalSanskrit": "आत्म अनुमानात् पश्यामि मग्नः त्वाम् शोक सागरे ।त्वाम् अहम् तारयिष्यामि बाढम् प्राप्स्यसि पुष्कलम् ॥४-१०-३४॥"
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "coordinate": "4.10.35",
+      "occurrenceCount": 2,
+      "identicalSanskrit": true,
+      "handlingPolicy": "identical_sanskrit_preserved_in_duplicateOccurrences",
+      "occurrences": [
+        {
+          "occurrenceIndex": 1,
+          "rowIndex": 457,
+          "originalSanskrit": "तस्य तत् वचनम् श्रुत्वा हर्ष पौरुष वर्धनम् ।सुग्रीवः परम प्रीतः सु महत् वाक्यम् अब्रवीत् ॥४-१०-३५॥"
+        },
+        {
+          "occurrenceIndex": 2,
+          "rowIndex": 458,
+          "originalSanskrit": "तस्य तत् वचनम् श्रुत्वा हर्ष पौरुष वर्धनम् ।सुग्रीवः परम प्रीतः सु महत् वाक्यम् अब्रवीत् ॥४-१०-३५॥"
+        }
+      ]
+    }
+  ]
+}

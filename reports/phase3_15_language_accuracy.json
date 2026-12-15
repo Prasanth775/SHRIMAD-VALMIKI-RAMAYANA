@@ -1,0 +1,31 @@
+{
+  "overallCoveragePercent": 100,
+  "exactCount": 360,
+  "answerableTotal": 360,
+  "byLanguage": {
+    "english": {
+      "answerableTotal": 90,
+      "exactStrongMatch": 90,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_script": {
+      "answerableTotal": 90,
+      "exactStrongMatch": 90,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_translit": {
+      "answerableTotal": 90,
+      "exactStrongMatch": 90,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "mixed": {
+      "answerableTotal": 90,
+      "exactStrongMatch": 90,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    }
+  }
+}

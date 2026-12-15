@@ -1,0 +1,38 @@
+{
+  "english": {
+    "total": 125,
+    "exact": 124,
+    "langOk": 125,
+    "falseAbstention": 1,
+    "falseMatch": 0,
+    "coveragePercent": 99.2,
+    "languageDetectionPercent": 100
+  },
+  "telugu_script": {
+    "total": 125,
+    "exact": 120,
+    "langOk": 125,
+    "falseAbstention": 5,
+    "falseMatch": 0,
+    "coveragePercent": 96,
+    "languageDetectionPercent": 100
+  },
+  "telugu_translit": {
+    "total": 125,
+    "exact": 123,
+    "langOk": 120,
+    "falseAbstention": 2,
+    "falseMatch": 0,
+    "coveragePercent": 98.4,
+    "languageDetectionPercent": 96
+  },
+  "mixed": {
+    "total": 125,
+    "exact": 119,
+    "langOk": 102,
+    "falseAbstention": 6,
+    "falseMatch": 0,
+    "coveragePercent": 95.2,
+    "languageDetectionPercent": 81.6
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "phase3_5_recheck": {
+    "answerableTotal": 105,
+    "fullPassCount": 88,
+    "fullPassPercent": 83.8,
+    "partialPassCount": 0,
+    "failCount": 0,
+    "falseMatchCount": 14,
+    "falseAbstentionCount": 3,
+    "dimensionRatesPercent": {
+      "intentUnderstanding": 100,
+      "incidentRelevance": 83.8,
+      "storyAccuracy": 100,
+      "shlokaExistence": 100,
+      "shlokaStoryAlignment": 86.3,
+      "translationAccuracy": 100,
+      "lifeLessonRelevance": 100,
+      "languageQuality": 100,
+      "followUpAccuracy": 95,
+      "abstentionAccuracy": 100
+    }
+  },
+  "phase3_6_new_100": {
+    "total": 100,
+    "answerableTotal": 92,
+    "answerablePassed": 90,
+    "answerablePassRatePercent": 97.8,
+    "abstentionTotal": 8,
+    "abstentionPassed": 8,
+    "abstentionPassRatePercent": 100,
+    "overallPassed": 98,
+    "overallPassRatePercent": 98
+  }
+}

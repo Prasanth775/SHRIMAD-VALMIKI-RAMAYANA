@@ -1,0 +1,581 @@
+{
+  "generatedAt": "2026-12-13T07:18:09.722Z",
+  "A_originalSourceRecordCounts": {
+    "totalRawRecords": 22742,
+    "byKanda": {
+      "Bala Kanda": 2173,
+      "Ayodhya Kanda": 4307,
+      "Aranya Kanda": 2447,
+      "Kishkindha Kanda": 2369,
+      "Sundara Kanda": 2810,
+      "Yuddha Kanda": 5173,
+      "Uttara Kanda": 3463
+    }
+  },
+  "B_uniqueCanonicalCoordinateCount": {
+    "totalUniqueCoordinates": 22681,
+    "byKanda": {
+      "Bala Kanda": 2173,
+      "Ayodhya Kanda": 4307,
+      "Aranya Kanda": 2421,
+      "Kishkindha Kanda": 2334,
+      "Sundara Kanda": 2810,
+      "Yuddha Kanda": 5173,
+      "Uttara Kanda": 3463
+    }
+  },
+  "C_englishTranslationCoverage": {
+    "translatedOrPending": 72,
+    "approved": 56,
+    "pendingReview": 16,
+    "unavailable": 22670,
+    "percentOfUniqueApproved": 0.247
+  },
+  "D_teluguTranslationCoverage": {
+    "translatedOrPending": 72,
+    "approved": 56,
+    "pendingReview": 16,
+    "unavailable": 22670,
+    "percentOfUniqueApproved": 0.247
+  },
+  "E_recordsContainingBothTranslations": 72,
+  "F_approvedTranslationCounts": {
+    "englishApproved": 56,
+    "teluguApproved": 56,
+    "bothApproved": 56
+  },
+  "G_pendingReviewCounts": {
+    "englishPendingReview": 16,
+    "teluguPendingReview": 16,
+    "uniqueCoordinatesInReviewQueue": 16
+  },
+  "H_unavailableTranslationCounts": {
+    "englishUnavailable": 22670,
+    "teluguUnavailable": 22670
+  },
+  "I_failedTranslationCounts": {
+    "totalFailed": 0,
+    "failedRecords": []
+  },
+  "J_kandaWiseAndSargaWiseCompletion": [
+    {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "rawRecords": 2173,
+      "uniqueCoordinates": 2173,
+      "duplicateOccurrences": 0,
+      "sargaCount": 74,
+      "englishApproved": 9,
+      "teluguApproved": 9,
+      "pendingReview": 1,
+      "unavailable": 2163,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 1,
+          "total": 100,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 2,
+          "total": 43,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 22,
+          "total": 23,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 26,
+          "total": 36,
+          "enAvail": 3,
+          "teAvail": 3
+        },
+        {
+          "sarga": 42,
+          "total": 25,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 49,
+          "total": 22,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 76,
+          "total": 24,
+          "enAvail": 1,
+          "teAvail": 1
+        }
+      ]
+    },
+    {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "rawRecords": 4307,
+      "uniqueCoordinates": 4307,
+      "duplicateOccurrences": 0,
+      "sargaCount": 119,
+      "englishApproved": 15,
+      "teluguApproved": 15,
+      "pendingReview": 1,
+      "unavailable": 4291,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 7,
+          "total": 36,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 19,
+          "total": 40,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 22,
+          "total": 30,
+          "enAvail": 4,
+          "teAvail": 4
+        },
+        {
+          "sarga": 27,
+          "total": 23,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 63,
+          "total": 56,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 73,
+          "total": 28,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 100,
+          "total": 77,
+          "enAvail": 3,
+          "teAvail": 3
+        },
+        {
+          "sarga": 109,
+          "total": 39,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 112,
+          "total": 31,
+          "enAvail": 2,
+          "teAvail": 2
+        }
+      ]
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "rawRecords": 2447,
+      "uniqueCoordinates": 2421,
+      "duplicateOccurrences": 26,
+      "sargaCount": 74,
+      "englishApproved": 10,
+      "teluguApproved": 10,
+      "pendingReview": 0,
+      "unavailable": 2437,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 10,
+          "total": 22,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 15,
+          "total": 30,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 37,
+          "total": 25,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 43,
+          "total": 51,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 46,
+          "total": 37,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 50,
+          "total": 28,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 74,
+          "total": 35,
+          "enAvail": 1,
+          "teAvail": 1
+        }
+      ]
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "rawRecords": 2369,
+      "uniqueCoordinates": 2334,
+      "duplicateOccurrences": 35,
+      "sargaCount": 65,
+      "englishApproved": 8,
+      "teluguApproved": 8,
+      "pendingReview": 4,
+      "unavailable": 2357,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 1,
+          "total": 130,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 5,
+          "total": 31,
+          "enAvail": 3,
+          "teAvail": 3
+        },
+        {
+          "sarga": 14,
+          "total": 22,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 18,
+          "total": 66,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 34,
+          "total": 19,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 56,
+          "total": 24,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 66,
+          "total": 38,
+          "enAvail": 2,
+          "teAvail": 2
+        }
+      ]
+    },
+    {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "rawRecords": 2810,
+      "uniqueCoordinates": 2810,
+      "duplicateOccurrences": 0,
+      "sargaCount": 68,
+      "englishApproved": 7,
+      "teluguApproved": 7,
+      "pendingReview": 3,
+      "unavailable": 2800,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 1,
+          "total": 210,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 11,
+          "total": 47,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 13,
+          "total": 69,
+          "enAvail": 3,
+          "teAvail": 3
+        },
+        {
+          "sarga": 15,
+          "total": 54,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 21,
+          "total": 19,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 52,
+          "total": 26,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 55,
+          "total": 35,
+          "enAvail": 1,
+          "teAvail": 1
+        }
+      ]
+    },
+    {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "rawRecords": 5173,
+      "uniqueCoordinates": 5173,
+      "duplicateOccurrences": 0,
+      "sargaCount": 125,
+      "englishApproved": 6,
+      "teluguApproved": 6,
+      "pendingReview": 1,
+      "unavailable": 5166,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 17,
+          "total": 68,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 18,
+          "total": 42,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 22,
+          "total": 87,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 74,
+          "total": 79,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 107,
+          "total": 32,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 112,
+          "total": 27,
+          "enAvail": 1,
+          "teAvail": 1
+        }
+      ]
+    },
+    {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "rawRecords": 3463,
+      "uniqueCoordinates": 3463,
+      "duplicateOccurrences": 0,
+      "sargaCount": 111,
+      "englishApproved": 1,
+      "teluguApproved": 1,
+      "pendingReview": 6,
+      "unavailable": 3456,
+      "sargasWithApprovedOrPending": [
+        {
+          "sarga": 16,
+          "total": 50,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 36,
+          "total": 63,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 49,
+          "total": 24,
+          "enAvail": 2,
+          "teAvail": 2
+        },
+        {
+          "sarga": 53,
+          "total": 26,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 68,
+          "total": 20,
+          "enAvail": 1,
+          "teAvail": 1
+        },
+        {
+          "sarga": 111,
+          "total": 25,
+          "enAvail": 1,
+          "teAvail": 1
+        }
+      ]
+    }
+  ],
+  "K_missingCoordinateSummary": {
+    "totalCoordinatesMissingEnglishOrTelugu": 22670,
+    "sampleFirst50": [
+      "1.1.2",
+      "1.1.3",
+      "1.1.4",
+      "1.1.5",
+      "1.1.6",
+      "1.1.7",
+      "1.1.8",
+      "1.1.9",
+      "1.1.10",
+      "1.1.11",
+      "1.1.12",
+      "1.1.13",
+      "1.1.14",
+      "1.1.15",
+      "1.1.16",
+      "1.1.17",
+      "1.1.18",
+      "1.1.19",
+      "1.1.20",
+      "1.1.21",
+      "1.1.22",
+      "1.1.23",
+      "1.1.24",
+      "1.1.25",
+      "1.1.26",
+      "1.1.27",
+      "1.1.28",
+      "1.1.29",
+      "1.1.30",
+      "1.1.31",
+      "1.1.32",
+      "1.1.33",
+      "1.1.34",
+      "1.1.35",
+      "1.1.36",
+      "1.1.37",
+      "1.1.38",
+      "1.1.39",
+      "1.1.40",
+      "1.1.41",
+      "1.1.42",
+      "1.1.43",
+      "1.1.44",
+      "1.1.45",
+      "1.1.46",
+      "1.1.47",
+      "1.1.48",
+      "1.1.49",
+      "1.1.50",
+      "1.1.51"
+    ],
+    "fullMissingListFile": "reports/seven_kanda_missing_coordinates.txt"
+  },
+  "L_duplicateAndInconsistencyReport": {
+    "totalDuplicateOccurrences": 61,
+    "byKanda": {
+      "Bala Kanda": 0,
+      "Ayodhya Kanda": 0,
+      "Aranya Kanda": 26,
+      "Kishkindha Kanda": 35,
+      "Sundara Kanda": 0,
+      "Yuddha Kanda": 0,
+      "Uttara Kanda": 0
+    },
+    "duplicateCoordinatesSample": [
+      "3.34.1#2",
+      "3.34.2#2",
+      "3.34.3#2",
+      "3.34.4#2",
+      "3.34.5#2",
+      "3.34.6#2",
+      "3.34.7#2",
+      "3.34.8#2",
+      "3.34.9#2",
+      "3.34.10#2",
+      "3.34.11#2",
+      "3.34.12#2",
+      "3.34.13#2",
+      "3.34.14#2",
+      "3.34.15#2",
+      "3.34.16#2",
+      "3.34.17#2",
+      "3.34.18#2",
+      "3.34.19#2",
+      "3.34.20#2",
+      "3.34.21#2",
+      "3.34.22#2",
+      "3.34.23#2",
+      "3.34.24#2",
+      "3.34.25#2",
+      "3.34.26#2",
+      "4.10.1#2",
+      "4.10.2#2",
+      "4.10.3#2",
+      "4.10.4#2"
+    ],
+    "validationFlagCount": 0
+  },
+  "M_sha256Comparison": {
+    "allSevenMatchBaseline": true,
+    "baselineHashes": {
+      "1_balakanda.json": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+      "2_ayodhyakanda.json": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+      "3_aranyakanda.json": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+      "4_kishkindhakanda.json": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+      "5_sundarakanda.json": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+      "6_yudhhakanda.json": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+      "7_uttarakanda.json": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263"
+    },
+    "finalHashes": {
+      "1_balakanda.json": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+      "2_ayodhyakanda.json": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+      "3_aranyakanda.json": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+      "4_kishkindhakanda.json": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+      "5_sundarakanda.json": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+      "6_yudhhakanda.json": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+      "7_uttarakanda.json": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263"
+    }
+  },
+  "Q_remainingWorkAndLimitations": [
+    "No local Sanskrit-to-English or Sanskrit-to-Telugu sentence translation model/engine exists in the project; existing verified local packs (56 approved, 16 explanatory_only, 7 pending_review) are preserved without fabrication, and remaining un-translated shlokas are explicitly marked unavailable.",
+    "22670 records remain marked unavailable because no local Sanskrit-to-English/Telugu sentence translation engine or verified verse dataset exists for them inside the project.",
+    "0% fabrication guarantee preserved: un-translated shlokas are never fabricated or auto-approved."
+  ]
+}

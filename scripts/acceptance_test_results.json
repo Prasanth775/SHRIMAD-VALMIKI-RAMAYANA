@@ -1,0 +1,1190 @@
+[
+  {
+    "num": 1,
+    "question": "Why do I fear failure?",
+    "intent": "ANTICIPATORY_FEAR_FAILURE",
+    "intentDescription": "Why do I fear failure?",
+    "top5": [
+      {
+        "id": "CAT_002",
+        "score": 0.575,
+        "title": "Fear of failure",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.45,
+        "title": "Fear and Anxiety",
+        "isHardNeg": false
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.325,
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.25,
+        "title": "Overcoming failure",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.25,
+        "title": "Perseverance",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "CAT_002",
+        "title": "Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.8725,
+        "isHardNeg": false,
+        "shlokaRef": "5.13.52",
+        "shlokaVerified": true,
+        "shlokaSourceText": "ध्यान शोका परीत आत्मा चिन्तयाम् आस वानरः ।यावत् सीताम् न पश्यामि राम पत्नीम् यशस्विनीम् ॥५-१३-५२॥",
+        "sanskrit": "ध्यान शोका परीत आत्मा चिन्तयाम् आस वानरः ।यावत् सीताम् न पश्यामि राम पत्नीम् यशस्विनीम् ॥५-१३-५२॥",
+        "iast": "dhyāna śokā parīta ātmā cintayām āsa vānaraḥ |yāvat sītām na paśyāmi rāma patnīm yaśasvinīm ||५-१३-५२||",
+        "englishMeaning": "As long as I do not see the renowned Sita, wife of Rama, I shall continue searching this city of Lanka again and again.",
+        "teluguMeaning": "యశస్వినియైన శ్రీరాముని పత్ని సీతాదేవిని చూసేంతవరకు, నేను ఈ లంకా నగరమును మాటిమాటికీ శోధిస్తూనే ఉంటాను.",
+        "shlokaSource": "Valmiki Ramayana, Sundara Kanda Sarga 13, Verse 52",
+        "englishStory": "After painstakingly searching the palaces and inner chambers of Lanka by night without finding Sita, Hanuman felt the heavy dread of catastrophic failure. He realized that returning empty-handed would crush the hopes of Rama, Sugriva, and the entire Vanara race. His mind raced with terrifying worst-case scenarios, wondering if giving up or dying would be preferable. Yet, in Sarga 13, Hanuman checked his panic through deep discernment. He recognized that succumbing to grief and abandoning the mission would ensure defeat, whereas persevering held the sole possibility of success. Resolving that action alone conquers despair, he noticed the unsearched Ashoka grove, offered salutations to the divine, and pressed on, eventually discovering Sita.",
+        "teluguStory": "[తెలుగు వివరణ — Sundara Kanda, సర్గ 13]\n\nశ్లోక (5.13.52):\n\"యశస్వినియైన శ్రీరాముని పత్ని సీతాదేవిని చూసేంతవరకు, నేను ఈ లంకా నగరమును మాటిమాటికీ శోధిస్తూనే ఉంటాను.\"\n\nఈ ఘటన Sundara Kandaలో వివరించబడింది: Hanuman Overcomes the Paralyzing Fear of Failure in Ashoka Vatika.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Fear of failure often manifests as catastrophic thinking where setbacks appear final. True fortitude consists not in never feeling despair, but in recognizing that inactivity guarantees failure, whereas structured, focused action keeps hope alive.",
+        "practicalSteps": [
+          "Break down overwhelming worst-case fears into discrete, manageable real-world probabilities.",
+          "Identify the single next unexamined place or action instead of worrying about the distant outcome.",
+          "Acknowledge anxious thoughts without allowing them to dictate your immediate behavioral choices."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "HP001",
+        "title": "Hanuman Resolves the Agonizing Dilemma of Reporting Bad News",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.335,
+        "isHardNeg": false,
+        "shlokaRef": "5.13.18",
+        "shlokaVerified": true,
+        "shlokaSourceText": "रामस्य प्रिय भार्यस्य न निवेदयितुम् क्षमम् ।निवेद्यमाने दोषः स्याद् दोषः स्याद् अनिवेदने ॥५-१३-१८॥",
+        "sanskrit": "रामस्य प्रिय भार्यस्य न निवेदयितुम् क्षमम् ।निवेद्यमाने दोषः स्याद् दोषः स्याद् अनिवेदने ॥५-१३-१८॥",
+        "iast": "rāmasya priya bhāryasya na nivedayitum kṣamam |nivedyamāne doṣaḥ syād doṣaḥ syād anivedane ||५-१३-१८||",
+        "englishMeaning": "If I report it, there is fault; if I do not report it, there is also fault. How indeed should I act? The matter appears exceedingly difficult to me.",
+        "teluguMeaning": "విషయమును నివేదిస్తే దోషం కలుగుతుంది, నివేదించకపోతే కూడా దోషమే కలుగుతుంది. నేను ఎలా ప్రవర్తించాలి? ఈ పరిస్థితి నాకు ఎంతో క్లిష్టముగా తోచుచున్నది.",
+        "shlokaSource": "Valmiki Ramayana, Sundara Kanda Sarga 13, Verse 18",
+        "englishStory": "In Sundara Kanda, Hanuman found himself trapped in an agonizing dilemma while wandering enemy territory. If he returned to Rama without news of Sita, Rama might die of grief, and Sugriva would execute the Vanaras for dereliction of duty. Conversely, if he reported failure, the unbearable sorrow would shatter their spirits equally. Every available choice seemed laden with fault. Instead of escaping this harsh reality, Hanuman confronted it squarely. He reasoned that remaining steadfast in search, regardless of difficulty, was the only righteous path. Moving beyond mental paralysis, he disciplined his senses, sought out the guarded Ashoka grove, and transformed a hopeless dilemma into a historic triumph.",
+        "teluguStory": "[తెలుగు వివరణ — Sundara Kanda, సర్గ 13]\n\nశ్లోక (5.13.18):\n\"విషయమును నివేదిస్తే దోషం కలుగుతుంది, నివేదించకపోతే కూడా దోషమే కలుగుతుంది. నేను ఎలా ప్రవర్తించాలి? ఈ పరిస్థితి నాకు ఎంతో క్లిష్టముగా తోచుచున్నది.\"\n\nఈ ఘటన Sundara Kandaలో వివరించబడింది: Hanuman Resolves the Agonizing Dilemma of Reporting Bad News.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "When trapped in difficult situations where every alternative seems flawed, mental looping increases suffering. Clear your mind through devotion to duty, reject passive resignation, and commit to proactive exploration of overlooked options.",
+        "practicalSteps": [
+          "Distinguish between internal anxiety projections and external situational realities.",
+          "List the tangible duties within your immediate control and execute them one by one.",
+          "Refuse to let the perceived difficulty of a task justify premature abandonment."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "EVT_BALA_042",
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.2975,
+        "isHardNeg": false,
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "shlokaSourceText": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः ।तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥१-४२-१३॥",
+        "sanskrit": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः । तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥",
+        "iast": "ūrdhva bāhuḥ pañca tapā māsa āhāro jiteindriyaḥ | tasya varṣa sahasrāṇi ghore tapasi tiṣṭhataḥ ||",
+        "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years.",
+        "teluguMeaning": "బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.",
+        "shlokaSource": "Valmiki Ramayana, Bala Kanda Sarga 42, Verse 13",
+        "englishStory": "In Bala Kanda Sarga 42, Sage Vishwamitra recounts the legendary saga of King Bhagiratha. Inheriting the tragic duty of redeeming his sixty thousand ancestors who were incinerated by Sage Kapila's wrath, Bhagiratha abandoned royal luxuries and performed intense penance at Gokarna. Undeterred by heat, cold, or the passage of time, he secured Lord Brahma's boon to bring Ganga to earth. When warned that the earth would shatter under Ganga's torrent, he performed further austere penance to Lord Shiva to cushion her descent. Confronted with successive delays, including Sage Jahnu drinking up the waters, Bhagiratha persisted through patient appeasement until the river reached the ocean, sanctifying his ancestors and giving mankind the immortal proverb 'Bhagiratha Prayatnam.'",
+        "teluguStory": "[తెలుగు వివరణ — Bala Kanda, సర్గ 42]\n\nశ్లోక (1.42.13):\n\"బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.\"\n\nఈ ఘటన Bala Kandaలో వివరించబడింది: King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Great achievements are built on relentless, structured perseverance that refuses to accept defeat. When setbacks multiply, break the challenge into successive hurdles and keep pressing forward.",
+        "practicalSteps": [
+          "Commit to long-term goals with stubborn patience, realizing that monumental tasks cannot be solved in a day.",
+          "Address secondary obstacles (like Shiva cushioning the fall) rather than stubbornly forcing a single reckless approach.",
+          "Renew your dedication when milestones fail, remembering that persistence eventually dissolves impossible barriers."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 2,
+    "question": "I studied hard but failed my examination.",
+    "intent": "EXAM_FAILURE_PAST",
+    "intentDescription": "I studied hard but failed my examination.",
+    "top5": [
+      {
+        "id": "CAT_010",
+        "score": 0.975,
+        "title": "Developing mental strength",
+        "isHardNeg": true
+      },
+      {
+        "id": "CAT_045",
+        "score": 0.7,
+        "title": "Overcoming failure",
+        "isHardNeg": true
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.675,
+        "title": "Perseverance",
+        "isHardNeg": true
+      },
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_070",
+        "score": 0.65,
+        "title": "Consistency in effort",
+        "isHardNeg": true
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "EVT_BALA_042",
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.41000000000000003,
+        "isHardNeg": false,
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "shlokaSourceText": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः ।तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥१-४२-१३॥",
+        "sanskrit": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः । तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥",
+        "iast": "ūrdhva bāhuḥ pañca tapā māsa āhāro jiteindriyaḥ | tasya varṣa sahasrāṇi ghore tapasi tiṣṭhataḥ ||",
+        "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years.",
+        "teluguMeaning": "బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.",
+        "shlokaSource": "Valmiki Ramayana, Bala Kanda Sarga 42, Verse 13",
+        "englishStory": "In Bala Kanda Sarga 42, Sage Vishwamitra recounts the legendary saga of King Bhagiratha. Inheriting the tragic duty of redeeming his sixty thousand ancestors who were incinerated by Sage Kapila's wrath, Bhagiratha abandoned royal luxuries and performed intense penance at Gokarna. Undeterred by heat, cold, or the passage of time, he secured Lord Brahma's boon to bring Ganga to earth. When warned that the earth would shatter under Ganga's torrent, he performed further austere penance to Lord Shiva to cushion her descent. Confronted with successive delays, including Sage Jahnu drinking up the waters, Bhagiratha persisted through patient appeasement until the river reached the ocean, sanctifying his ancestors and giving mankind the immortal proverb 'Bhagiratha Prayatnam.'",
+        "teluguStory": "[తెలుగు వివరణ — Bala Kanda, సర్గ 42]\n\nశ్లోక (1.42.13):\n\"బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.\"\n\nఈ ఘటన Bala Kandaలో వివరించబడింది: King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Great achievements are built on relentless, structured perseverance that refuses to accept defeat. When setbacks multiply, break the challenge into successive hurdles and keep pressing forward.",
+        "practicalSteps": [
+          "Commit to long-term goals with stubborn patience, realizing that monumental tasks cannot be solved in a day.",
+          "Address secondary obstacles (like Shiva cushioning the fall) rather than stubbornly forcing a single reckless approach.",
+          "Renew your dedication when milestones fail, remembering that persistence eventually dissolves impossible barriers."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 3,
+    "question": "My friends got jobs but I am still unemployed.",
+    "intent": "SOCIAL_COMPARISON_PEERS",
+    "intentDescription": "My friends got jobs but I am still unemployed.",
+    "top5": [
+      {
+        "id": "EVT_BALA_042",
+        "score": 0.7,
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_049",
+        "score": 0.475,
+        "title": "Perseverance",
+        "isHardNeg": true
+      },
+      {
+        "id": "HP003",
+        "score": 0.25,
+        "title": "Lack of Self-Confidence",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.375,
+        "title": "Moral Confusion and Difficult Decisions",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_048",
+        "score": 0.225,
+        "title": "Remaining hopeful",
+        "isHardNeg": true
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "EVT_BALA_042",
+        "title": "King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga",
+        "kanda": "Bala Kanda",
+        "sargas": "42",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.41000000000000003,
+        "isHardNeg": false,
+        "shlokaRef": "1.42.13",
+        "shlokaVerified": true,
+        "shlokaSourceText": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः ।तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥१-४२-१३॥",
+        "sanskrit": "ऊर्ध्व बाहुः पंच तपा मास आहारो जितेइन्द्रियः । तस्य वर्ष सहस्राणि घोरे तपसि तिष्ठतः ॥",
+        "iast": "ūrdhva bāhuḥ pañca tapā māsa āhāro jiteindriyaḥ | tasya varṣa sahasrāṇi ghore tapasi tiṣṭhataḥ ||",
+        "englishMeaning": "With raised arms, enduring the five fires, eating once a month, master of his senses, Bhagiratha stood in intense penance for thousands of years.",
+        "teluguMeaning": "బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.",
+        "shlokaSource": "Valmiki Ramayana, Bala Kanda Sarga 42, Verse 13",
+        "englishStory": "In Bala Kanda Sarga 42, Sage Vishwamitra recounts the legendary saga of King Bhagiratha. Inheriting the tragic duty of redeeming his sixty thousand ancestors who were incinerated by Sage Kapila's wrath, Bhagiratha abandoned royal luxuries and performed intense penance at Gokarna. Undeterred by heat, cold, or the passage of time, he secured Lord Brahma's boon to bring Ganga to earth. When warned that the earth would shatter under Ganga's torrent, he performed further austere penance to Lord Shiva to cushion her descent. Confronted with successive delays, including Sage Jahnu drinking up the waters, Bhagiratha persisted through patient appeasement until the river reached the ocean, sanctifying his ancestors and giving mankind the immortal proverb 'Bhagiratha Prayatnam.'",
+        "teluguStory": "[తెలుగు వివరణ — Bala Kanda, సర్గ 42]\n\nశ్లోక (1.42.13):\n\"బాహువులెత్తి, పంచాగ్నుల మధ్య నిలిచి, మాసమునకొక్కసారి ఆహారము స్వీకరిస్తూ, ఇంద్రియములను జయించిన భగీరథుడు వేలాది సంవత్సరములు కఠోర తపస్సు నాచరించెను.\"\n\nఈ ఘటన Bala Kandaలో వివరించబడింది: King Bhagiratha's Unyielding Perseverance in Bringing Down the Sacred Ganga.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Great achievements are built on relentless, structured perseverance that refuses to accept defeat. When setbacks multiply, break the challenge into successive hurdles and keep pressing forward.",
+        "practicalSteps": [
+          "Commit to long-term goals with stubborn patience, realizing that monumental tasks cannot be solved in a day.",
+          "Address secondary obstacles (like Shiva cushioning the fall) rather than stubbornly forcing a single reckless approach.",
+          "Renew your dedication when milestones fail, remembering that persistence eventually dissolves impossible barriers."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "HP008",
+        "title": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.3125,
+        "isHardNeg": false,
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+        "sanskrit": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+        "iast": "ityuktaḥ praśritaṃ vākyaṃ dharmārthasahitaṃ hitam |paruṣaṃ vālinā rāmo nihatena vicetasā ||४-१८-१||",
+        "englishMeaning": "Addressed thus by the harsh words of Vali, Rama calmly answered with a reasoned, beneficial speech grounded in dharma and truth.",
+        "teluguMeaning": "వాలి పలికిన ఆ కఠిన వాక్యములను విని, శ్రీరాముడు ఏమాత్రం కలతచెందక ధర్మము, యుక్తితో కూడిన హితవాక్యములతో బదులిచ్చెను.",
+        "shlokaSource": "Valmiki Ramayana, Kishkindha Kanda Sarga 18, Verse 1",
+        "englishStory": "In Kishkindha Kanda, Sarga 18, after Rama felled Vali from concealment during the duel with Sugriva, the dying monkey king rebuked Rama sharply. Vali accused Rama of violating Kshatriya ethics by striking an unprovoked opponent who was engaged with another. Despite the intense emotional pressure and acute scrutiny of his action, Rama responded with profound composure. He explained that as an authorized representative of the sovereign Ikshvaku dynasty, he had an absolute duty to enforce dharma. Vali had committed a grave moral crime by forcefully taking the wife of his living younger brother, treating her as his own. Rama clarified that punitive justice for unrepentant predators is an inescapable royal duty, satisfying Vali's doubts before his passing.",
+        "teluguStory": "[తెలుగు వివరణ — Kishkindha Kanda, సర్గ 18]\n\nశ్లోక (4.18.1):\n\"వాలి పలికిన ఆ కఠిన వాక్యములను విని, శ్రీరాముడు ఏమాత్రం కలతచెందక ధర్మము, యుక్తితో కూడిన హితవాక్యములతో బదులిచ్చెను.\"\n\nఈ ఘటన Kishkindha Kandaలో వివరించబడింది: Rama's Principled Justification of Justice and Sovereign Law to Dying Vali.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Decision-making under intense pressure requires anchoring judgment in objective moral principles rather than public approval. When tough decisions are challenged, explain the lawful rationale with calm clarity and firmness.",
+        "practicalSteps": [
+          "Base high-stakes decisions on established ethical standards rather than emotional impulses.",
+          "Remain composed when your decisions face severe criticism or misunderstanding.",
+          "Explain the rationale behind difficult choices transparently and logically."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "HP003",
+        "title": "Jambavan Awakens Hanuman's Awareness of His Inherent Strength",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "66",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.275,
+        "isHardNeg": false,
+        "shlokaRef": "4.66.7",
+        "shlokaVerified": true,
+        "shlokaSourceText": "बलम् बुद्धिः च तेजः च सत्त्वम् च हरि सत्तम ।विशिष्टम् सर्व भूतेषु किम् आत्मानम् न सज्जसे ॥४-६६-७॥",
+        "sanskrit": "बलम् बुद्धिः च तेजः च सत्त्वम् च हरि सत्तम ।विशिष्टम् सर्व भूतेषु किम् आत्मानम् न सज्जसे ॥४-६६-७॥",
+        "iast": "balam buddhiḥ ca tejaḥ ca sattvam ca hari sattama |viśiṣṭam sarva bhūteṣu kim ātmānam na sajjase ||४-६६-७||",
+        "englishMeaning": "O foremost of monkeys, in strength, intelligence, radiance, and courage you surpass all living beings; why do you not realize your own potential?",
+        "teluguMeaning": "ఓ వానరశ్రేష్ఠుడా! బలము, బుద్ధి, తేజస్సు, ధైర్యములలో నీవు సమస్త ప్రాణులకన్నా శ్రేష్ఠుడవు; నీ నిజమైన సామర్థ్యాన్ని నీవు ఎందుకు గుర్తించలేకపోతున్నావు?",
+        "shlokaSource": "Valmiki Ramayana, Kishkindha Kanda Sarga 66, Verse 7",
+        "englishStory": "At the southern shore of the vast ocean, the Vanara search party stood immobilized by despair. The leaping limits of every warrior fell short of the hundred-yojana expanse. Hanuman, unaware of his own divine capabilities, sat silently among them, hesitating to step forward. Observing his silence, the elderly and wise Jambavan approached him and asked why he held back. Jambavan gently reminded Hanuman of his extraordinary birth, comparing his prowess to Garuda and recalling the boons bestowed upon him by the gods. He explained that Hanuman surpassed all beings in strength, intelligence, and fortitude, yet suffered only from forgetting his true power. Awakened by this timely encouragement, Hanuman rose, cast aside his self-doubt, expanded his form, and prepared for the great leap to Lanka.",
+        "teluguStory": "[తెలుగు వివరణ — Kishkindha Kanda, సర్గ 66]\n\nశ్లోక (4.66.7):\n\"ఓ వానరశ్రేష్ఠుడా! బలము, బుద్ధి, తేజస్సు, ధైర్యములలో నీవు సమస్త ప్రాణులకన్నా శ్రేష్ఠుడవు; నీ నిజమైన సామర్థ్యాన్ని నీవు ఎందుకు గుర్తించలేకపోతున్నావు?\"\n\nఈ ఘటన Kishkindha Kandaలో వివరించబడింది: Jambavan Awakens Hanuman's Awareness of His Inherent Strength.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Self-doubt is rarely a genuine lack of ability; it is usually a temporary gap in self-awareness. When facing daunting tasks, listen to wise mentors who perceive your true record, reconnect with your past achievements, and step forward with purposeful humility.",
+        "practicalSteps": [
+          "Consult an experienced and honest mentor who can evaluate your capabilities objectively.",
+          "List your past achievements and concrete skills instead of relying on momentary feelings of hesitation.",
+          "Channel your efforts toward a purpose larger than personal pride to diminish self-conscious anxiety."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 4,
+    "question": "My family depends on me financially.",
+    "intent": "FAMILY_RESPONSIBILITY",
+    "intentDescription": "My family depends on me financially.",
+    "top5": [
+      {
+        "id": "HP005",
+        "score": 0.3333333333333333,
+        "title": "Family Conflicts and Relationships",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_011",
+        "score": 0.3333333333333333,
+        "title": "Family responsibilities",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_014",
+        "score": 0.3333333333333333,
+        "title": "Family misunderstandings",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_016",
+        "score": 0.3333333333333333,
+        "title": "Balancing personal wishes and family duties",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_018",
+        "score": 0.3333333333333333,
+        "title": "Family loyalty",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "CAT_011",
+        "title": "Rama's First Inquiries to Bharata Concern the Welfare and Honor of Family",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "100",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.8,
+        "isHardNeg": false,
+        "shlokaRef": "2.100.15",
+        "shlokaVerified": true,
+        "shlokaSourceText": "इष्वस्त्रवरसम्पन्नमर्थशास्त्रविशारदम् ।सुधन्वानमुपाध्यायं कच्चित्त्वं तात मन्यसे ॥ २.१००.१५॥",
+        "sanskrit": "इष्वस्त्रवरसम्पन्नमर्थशास्त्रविशारदम् ।सुधन्वानमुपाध्यायं कच्चित्त्वं तात मन्यसे ॥ २.१००.१५॥",
+        "iast": "iṣvastravarasampannamarthaśāstraviśāradam |sudhanvānamupādhyāyaṃ kaccittvaṃ tāta manyase || २.१००.१५||",
+        "englishMeaning": "Do you revere our preceptor Sudhanva, who is proficient in weaponry and the sciences of life and duty, with the utmost filial respect?",
+        "teluguMeaning": "అస్త్రవిద్యా విశారదుడు, ధర్మశాస్త్ర పారంగతుడైన మన గురువు సుధన్వుని నీవు తగినవిధముగా పూజిస్తున్నావా?",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 100, Verse 15",
+        "englishStory": "In Ayodhya Kanda, when Bharata arrived at the hermitage of Chitrakuta dressed as an ascetic, Rama embraced him warmly with deep affection. Before discussing politics, kingship, or the grief of their father's demise, Rama's very first inquiries centered on family responsibilities. He asked Bharata whether he was serving their mothers Kausalya, Sumitra, and Kaikeyi with equal reverence and care. He inquired if the family preceptors, spiritual elders, and vulnerable household dependents were being treated with dignified honor. Rama explained that personal ambition or external duties must never overshadow one's primary duty toward family harmony and elderly parents.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 100]\n\nశ్లోక (2.100.15):\n\"అస్త్రవిద్యా విశారదుడు, ధర్మశాస్త్ర పారంగతుడైన మన గురువు సుధన్వుని నీవు తగినవిధముగా పూజిస్తున్నావా?\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Rama's First Inquiries to Bharata Concern the Welfare and Honor of Family.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Fulfilling family duties is the bedrock of moral integrity. No amount of professional or external achievement justifies neglecting the physical, emotional, and spiritual care owed to family elders and dependents.",
+        "practicalSteps": [
+          "Prioritize regular communication and tangible support for elderly parents and family members.",
+          "Ensure fairness and respect across all branches of the family, avoiding favoritism.",
+          "Treat familial obligations as a sacred duty rather than a burdensome obligation."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "CAT_018",
+        "title": "Lakshmana's Unshakable Loyalty in Accompanying Rama to the Forest",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "31",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.8,
+        "isHardNeg": false,
+        "shlokaRef": "2.31.2",
+        "shlokaVerified": true,
+        "shlokaSourceText": "स भ्रातुश्चरणौ गाढम् निपीड्य रघुनन्दनः ।सीतामुवाचातियशाम् राघवम् च महाव्रतम् ॥२-३१-२॥",
+        "sanskrit": "स भ्रातुश्चरणौ गाढम् निपीड्य रघुनन्दनः ।सीतामुवाचातियशाम् राघवम् च महाव्रतम् ॥२-३१-२॥",
+        "iast": "sa bhrātuścaraṇau gāḍham nipīḍya raghunandanaḥ |sītāmuvācātiyaśām rāghavam ca mahāvratam ||२-३१-२||",
+        "englishMeaning": "I am resolved to follow you to the forest; with bow in hand, I will walk ahead and show you the way through the wilderness.",
+        "teluguMeaning": "నీ వెనుక అరణ్యమునకు వచ్చుటకు నేను దృఢ సంకల్పముతో ఉన్నాను; చేతిలో ధనుస్సు ధరించి, నీ ముందర నడుస్తూ దారిని చూపుతాను.",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 31, Verse 2",
+        "englishStory": "In Ayodhya Kanda, Sarga 31, as Rama made preparations for his departure, Lakshmana grasped his brother's feet with deep devotion. Lakshmana declared that he could not conceive of remaining in Ayodhya without Rama, stating that neither the highest heaven nor immortality held any value for him if separated from his brother. He requested permission to go before Rama with bow and quiver, clearing paths through dense thickets, gathering wild berries and roots, and standing guard while Rama and Sita rested. Rama, deeply moved by his brother's profound loyalty, embraced him and granted permission. For fourteen years, Lakshmana served vigilantly, epitomizing selfless family loyalty.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 31]\n\nశ్లోక (2.31.2):\n\"నీ వెనుక అరణ్యమునకు వచ్చుటకు నేను దృఢ సంకల్పముతో ఉన్నాను; చేతిలో ధనుస్సు ధరించి, నీ ముందర నడుస్తూ దారిని చూపుతాను.\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Lakshmana's Unshakable Loyalty in Accompanying Rama to the Forest.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Genuine family loyalty is demonstrated through active presence and shared commitment during times of trial. Supporting loved ones through their lowest moments forges an indestructible bond.",
+        "practicalSteps": [
+          "Stand by family members when they face unjust hardship or social isolation.",
+          "Offer practical daily assistance rather than mere vocal declarations of affection.",
+          "Cultivate enduring loyalty that withstands changes in external status or wealth."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "CAT_016",
+        "title": "Sita Articulates the Unification of Personal Devotion and Conjugal Duty",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "27",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.675,
+        "isHardNeg": false,
+        "shlokaRef": "2.27.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "एवम् उक्ता तु वैदेही प्रिय अर्हा प्रिय वादिनी ।प्रणयात् एव सम्क्रुद्धा भर्तारम् इदम् अब्रवीत् ॥२-२७-१॥",
+        "sanskrit": "एवम् उक्ता तु वैदेही प्रिय अर्हा प्रिय वादिनी ।प्रणयात् एव सम्क्रुद्धा भर्तारम् इदम् अब्रवीत् ॥२-२७-१॥",
+        "iast": "evam uktā tu vaidehī priya arhā priya vādinī |praṇayāt eva samkruddhā bhartāram idam abravīt ||२-२७-१||",
+        "englishMeaning": "Addressed thus by Rama, Vaidehi, who deserved only affection and spoke sweetly, addressed her husband with tender, loving indignation.",
+        "teluguMeaning": "శ్రీరాముడు అలా పలుకగా, ఎల్లప్పుడూ మధురముగా మాట్లాడే సీతాదేవి ప్రేమతో కూడిన రోషముతో తన భర్తతో ఈ విధముగా పలికెను.",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 27, Verse 1",
+        "englishStory": "When Rama prepared to leave for exile, he urged Sita to remain in Ayodhya, describing the severe perils of the forest: prowling beasts, torrential storms, thorny paths, and sparse food. He advised her that comfort in the royal palace was appropriate. In Sargas 27 and 29, Sita addressed Rama with eloquence and emotional depth. She argued that for a devoted partner, duty is not separate from sharing life's hardships. True fulfillment, she explained, lies not in luxury, but in standing beside one's spouse through every trial. Sita demonstrated that when personal devotion aligns with family dharma, material comforts become inconsequential. Convinced by her steadfast devotion, Rama happily welcomed her by his side.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 27]\n\nశ్లోక (2.27.1):\n\"శ్రీరాముడు అలా పలుకగా, ఎల్లప్పుడూ మధురముగా మాట్లాడే సీతాదేవి ప్రేమతో కూడిన రోషముతో తన భర్తతో ఈ విధముగా పలికెను.\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Sita Articulates the Unification of Personal Devotion and Conjugal Duty.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Balancing personal aspirations and family commitments requires discerning what truly gives life meaning. Shared sacrifice in times of hardship cements lasting partnerships far more deeply than ease or luxury.",
+        "practicalSteps": [
+          "Communicate your values honestly with family partners when life circumstances change.",
+          "Recognize that shared solidarity during tough periods strengthens relational trust.",
+          "Align personal desires with collective family welfare to avoid resentment."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 5,
+    "question": "My friends betrayed my trust.",
+    "intent": "BROKEN_TRUST",
+    "intentDescription": "My friends betrayed my trust.",
+    "top5": [
+      {
+        "id": "HP004",
+        "score": 0.75,
+        "title": "Betrayal and Broken Trust",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.5,
+        "title": "Understanding people's intentions",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP008",
+        "score": 0.15,
+        "title": "Moral Confusion and Difficult Decisions",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3,
+        "title": "Choosing good friends",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_022",
+        "score": 0.25,
+        "title": "Building trust",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "CAT_028",
+        "title": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.8500000000000001,
+        "isHardNeg": false,
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "सा तम् संप्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।हेम राजत वर्णाभ्याम् पार्श्वाभ्याम् उपशोभितम् ॥३-४३-१॥",
+        "sanskrit": "सा तम् संप्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।हेम राजत वर्णाभ्याम् पार्श्वाभ्याम् उपशोभितम् ॥३-४३-१॥",
+        "iast": "sā tam saṃprekṣya suśroṇī kusumāni vicinvatī |hema rājata varṇābhyām pārśvābhyām upaśobhitam ||३-४३-१||",
+        "englishMeaning": "Entering the lovely surroundings near the lotus-eyed Sita, the deer revealed itself, enticing the eyes of Vaidehi.",
+        "teluguMeaning": "కమలనయనయైన సీతాదేవి సమీపమున అందమైన ప్రాంతములలో తిరుగుతూ, ఆ మృగము వైదేహి మనస్సును ఆకర్షించు విధముగా కనిపించెను.",
+        "shlokaSource": "Valmiki Ramayana, Aranya Kanda Sarga 43, Verse 1",
+        "englishStory": "In Aranya Kanda, Sarga 43, the demon Maricha appeared near the Panchavati hermitage disguised as an extraordinary deer with sapphire-tipped antlers, golden skin, and silver spots. Enchanted by its shimmering beauty, Sita pleaded with Rama to capture it alive or bring its hide. While Rama was drawn to its beauty, Lakshmana immediately perceived danger. Lakshmana observed that no deer in creation possesses such unnatural, jewel-encrusted brilliance. He warned Rama that Maricha was known for transforming into deceptive beasts to slaughter hermits, cautioning that illusion often masks deadly intentions. Though Rama chose to pursue the deer to eliminate the threat, Lakshmana's keen discernment proved entirely accurate, illustrating the vital need to read beneath attractive surfaces.",
+        "teluguStory": "[తెలుగు వివరణ — Aranya Kanda, సర్గ 43]\n\nశ్లోక (3.43.1):\n\"కమలనయనయైన సీతాదేవి సమీపమున అందమైన ప్రాంతములలో తిరుగుతూ, ఆ మృగము వైదేహి మనస్సును ఆకర్షించు విధముగా కనిపించెను.\"\n\nఈ ఘటన Aranya Kandaలో వివరించబడింది: Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Understanding people's intentions requires looking past alluring appearances and flattering words. When an offer or persona seems unnaturally flawless, exercise prudent discernment to detect hidden motives.",
+        "practicalSteps": [
+          "Question offers or propositions that appear unrealistically attractive or too good to be true.",
+          "Listen to warnings from perceptive companions who observe inconsistencies.",
+          "Analyze historical patterns of behavior rather than momentary superficial charm."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "CAT_021",
+        "title": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.79,
+        "isHardNeg": false,
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "shlokaSourceText": "पादयोः शरण अन्वेषी चतुर्भिः सह राक्षसैः ।अब्रवीच् च तदा रामम् वाक्यम् तत्र विभीषणः ॥६-१९-३॥।।",
+        "sanskrit": "पादयोः शरण अन्वेषी चतुर्भिः सह राक्षसैः ।अब्रवीच् च तदा रामम् वाक्यम् तत्र विभीषणः ॥६-१९-३॥।।",
+        "iast": "pādayoḥ śaraṇa anveṣī caturbhiḥ saha rākṣasaiḥ |abravīc ca tadā rāmam vākyam tatra vibhīṣaṇaḥ ||६-१९-३||||",
+        "englishMeaning": "One who comes in the spirit of friendship I shall never abandon under any circumstance; even if there be fault in him, noble beings approve of this conduct.",
+        "teluguMeaning": "మిత్రభావముతో వచ్చినవానిని నేను ఎట్టి పరిస్థితులలోనూ విడువను; అతనియందు ఏదైనా లోపం ఉన్నప్పటికీ, శరణుజొచ్చినవానిని కాపాడుట సజ్జనుల ధర్మము.",
+        "shlokaSource": "Valmiki Ramayana, Yuddha Kanda Sarga 18, Verse 3",
+        "englishStory": "In Yuddha Kanda, Sarga 17, Vibhishana abandoned Lanka after his righteous counsel was scornfully rejected by Ravana. Arriving at Rama's camp on the seashore, Vibhishana sought refuge. The Vanara commanders, led by Sugriva, were deeply suspicious, advising Rama to arrest or execute him as an enemy spy. Rama listened patiently to every counselor. Then, testing the matter with deep discernment, Rama declared that one who seeks friendship and sanctuary with clean intentions must never be turned away. Rama saw that Vibhishana loved dharma more than wicked kin. Rama granted him total protection and immediately consecrated him as the future king of Lanka, gaining a loyal, indispensable friend.",
+        "teluguStory": "[తెలుగు వివరణ — Yuddha Kanda, సర్గ 18]\n\nశ్లోక (6.18.3):\n\"మిత్రభావముతో వచ్చినవానిని నేను ఎట్టి పరిస్థితులలోనూ విడువను; అతనియందు ఏదైనా లోపం ఉన్నప్పటికీ, శరణుజొచ్చినవానిని కాపాడుట సజ్జనుల ధర్మము.\"\n\nఈ ఘటన Yuddha Kandaలో వివరించబడింది: Rama Welcomes Vibhishana with Discernment and Unconditional Refuge.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Choosing worthy friends requires looking beyond superficial labels, backgrounds, or social prejudice to examine their core character and devotion to truth. A righteous friend who values integrity is a lifelong treasure.",
+        "practicalSteps": [
+          "Evaluate potential companions by their moral choices rather than their family background.",
+          "Listen to prudent counsel while retaining your own independent moral judgment.",
+          "Extend sincere trust and support once a companion's integrity is established."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "CAT_022",
+        "title": "Rama and Sugriva Establish Sacred Trust Before the Consecrated Fire",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "5",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.7749999999999999,
+        "isHardNeg": false,
+        "shlokaRef": "4.5.17",
+        "shlokaVerified": true,
+        "shlokaSourceText": "अन्योन्यम् अभिवीक्षन्तौ न तृप्तिम् अभिजग्मतुः ।त्वम् वयस्योऽसि हृद्यः मे हि एकम् दुःखम् सुखम् च नौ ॥४-५-१७॥",
+        "sanskrit": "अन्योन्यम् अभिवीक्षन्तौ न तृप्तिम् अभिजग्मतुः ।त्वम् वयस्योऽसि हृद्यः मे हि एकम् दुःखम् सुखम् च नौ ॥४-५-१७॥",
+        "iast": "anyonyam abhivīkṣantau na tṛptim abhijagmatuḥ |tvam vayasyo'si hṛdyaḥ me hi ekam duḥkham sukham ca nau ||४-५-१७||",
+        "englishMeaning": "Then both of them circumambulated the blazing fire; thus Sugriva and Raghava entered into solemn friendship.",
+        "teluguMeaning": "తరువాత వారిద్దరూ ప్రజ్వరిల్లుతున్న అగ్నికి ప్రదక్షిణము చేసిరి; ఆ విధముగా సుగ్రీవుడు మరియు శ్రీరాముడు పరమ మిత్రులైరి.",
+        "shlokaSource": "Valmiki Ramayana, Kishkindha Kanda Sarga 5, Verse 17",
+        "englishStory": "In Kishkindha Kanda, Rama and Lakshmana met Sugriva through the wise mediation of Hanuman on Mount Rishyamuka. Both Rama and Sugriva had suffered sudden devastation: Rama's wife had been kidnapped, and Sugriva had lost his wife and kingdom to his brother Vali. Recognizing their shared plight and noble character, Hanuman kindled a sacred fire between them. In Sarga 5, Rama and Sugriva circumambulated the blazing fire, held hands, and solemnized a sacred covenant of friendship. They pledged to share both joy and sorrow, assist each other without deceit, and remain loyal through all trials. This transparent, sacred commitment established an unbreakable foundation of mutual trust.",
+        "teluguStory": "[తెలుగు వివరణ — Kishkindha Kanda, సర్గ 5]\n\nశ్లోక (4.5.17):\n\"తరువాత వారిద్దరూ ప్రజ్వరిల్లుతున్న అగ్నికి ప్రదక్షిణము చేసిరి; ఆ విధముగా సుగ్రీవుడు మరియు శ్రీరాముడు పరమ మిత్రులైరి.\"\n\nఈ ఘటన Kishkindha Kandaలో వివరించబడింది: Rama and Sugriva Establish Sacred Trust Before the Consecrated Fire.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Trust is built through transparency, shared empathy, and solemn commitments made without hidden motives. Forging alliances around mutual respect and noble principles withstands severe adversity.",
+        "practicalSteps": [
+          "Build alliances based on transparent, shared values rather than temporary expediency.",
+          "Acknowledge each other's vulnerabilities honestly to establish genuine connection.",
+          "Honor commitments faithfully to reinforce trust over time."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 6,
+    "question": "People insult me and I cannot control my anger.",
+    "intent": "ANGER_INSULT",
+    "intentDescription": "People insult me and I cannot control my anger.",
+    "top5": [
+      {
+        "id": "HP002",
+        "score": 0.775,
+        "title": "Anger Management",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP007",
+        "score": 0.4,
+        "title": "Ego and Arrogance",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.25,
+        "title": "Patience, Discipline, and Self-Control",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_043",
+        "score": 0.25,
+        "title": "Controlling impulsive decisions",
+        "isHardNeg": true
+      },
+      {
+        "id": "HP008",
+        "score": 0.225,
+        "title": "Moral Confusion and Difficult Decisions",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "HP002",
+        "title": "Rama Gently Cools Lakshmana's Blazing Fury and Redirects It Constructively",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "22",
+        "relevanceLevel": "STRONG_THEMATIC",
+        "compositeScore": 0.5825,
+        "isHardNeg": false,
+        "shlokaRef": "2.22.5",
+        "shlokaVerified": true,
+        "shlokaSourceText": "सौमित्रे यो अभिषेक अर्थे मम सम्भार सम्भ्रमः ।अभिषेक निवृत्ति अर्थे सो अस्तु सम्भार सम्भ्रमः ॥२-२२-५॥",
+        "sanskrit": "सौमित्रे यो अभिषेक अर्थे मम सम्भार सम्भ्रमः ।अभिषेक निवृत्ति अर्थे सो अस्तु सम्भार सम्भ्रमः ॥२-२२-५॥",
+        "iast": "saumitre yo abhiṣeka arthe mama sambhāra sambhramaḥ |abhiṣeka nivṛtti arthe so astu sambhāra sambhramaḥ ||२-२२-५||",
+        "englishMeaning": "O Lakshmana, the same eagerness that was shown in preparing for my consecration, let that very energy now be applied to ending those preparations peacefully.",
+        "teluguMeaning": "లక్ష్మణా! నా పట్టాభిషేకము కొరకై ఏ ఉత్సాహముతో సన్నాహములు చేయబడినవో, ఆ ఉత్సాహమునే ఇప్పుడు ఆ సన్నాహములను ప్రశాంతముగా విరమించుటలో చూపుము.",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 22, Verse 5",
+        "englishStory": "When news arrived that Rama's coronation was canceled and that he was ordered into fourteen years of forest exile, Lakshmana was overwhelmed by violent indignation. Seeing his flawless elder brother subjected to blatant injustice, Lakshmana hissed like a venomous cobra, his eyes blazing with fury. He declared that he would defeat Dasharatha, slaughter anyone who aided Kaikeyi, and install Rama on the throne by force. Observing his fury, Rama approached Lakshmana with supreme gentleness. Holding his hand, Rama urged him to release both rage and despair, explaining that anger clouds moral vision and destroys the very relationships it seeks to protect. Rama showed him that true strength lies in redirecting that intense energy into peaceful fortitude and constructive duty.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 22]\n\nశ్లోక (2.22.5):\n\"లక్ష్మణా! నా పట్టాభిషేకము కొరకై ఏ ఉత్సాహముతో సన్నాహములు చేయబడినవో, ఆ ఉత్సాహమునే ఇప్పుడు ఆ సన్నాహములను ప్రశాంతముగా విరమించుటలో చూపుము.\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Rama Gently Cools Lakshmana's Blazing Fury and Redirects It Constructively.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Anger, even when provoked by real injustice, easily turns self-destructive. Mastering anger means refusing to let resentment dictate action; instead, pause, calm the mind, and redirect emotional intensity into wise, constructive channels.",
+        "practicalSteps": [
+          "Pause immediately when you feel righteous anger rising; do not speak or act in the heat of fury.",
+          "Acknowledge the pain of perceived injustice while refusing to let vengeance guide your decisions.",
+          "Channel your intense emotional energy into constructive problem-solving and dignified fortitude."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "HP007",
+        "title": "Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.32,
+        "isHardNeg": false,
+        "shlokaRef": "3.37.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "तत् श्रुत्वा राक्षसेन्द्रस्य वाक्यम् वाक्य विशारदः ।प्रत्युवाच महाप्राज्ञो मारीचो राक्षसेश्वरम् ॥३-३७-१॥",
+        "sanskrit": "तत् श्रुत्वा राक्षसेन्द्रस्य वाक्यम् वाक्य विशारदः ।प्रत्युवाच महाप्राज्ञो मारीचो राक्षसेश्वरम् ॥३-३७-१॥",
+        "iast": "tat śrutvā rākṣasendrasya vākyam vākya viśāradaḥ |pratyuvāca mahāprājño mārīco rākṣaseśvaram ||३-३७-१||",
+        "englishMeaning": "Hearing those words of the king of demons, the eloquent and mighty Maricha replied to the lord of demons with wise counsel.",
+        "teluguMeaning": "రాక్షసరాజు మాటలను విని, వాక్చతురుడు మరియు మహాదేజస్వియైన మారీచుడు ఆ రాక్షసేశ్వరునికి హితమును బదులిచ్చెను.",
+        "shlokaSource": "Valmiki Ramayana, Aranya Kanda Sarga 37, Verse 1",
+        "englishStory": "In Aranya Kanda, Sarga 37, when Ravana revealed his intent to abduct Rama's wife Sita, Maricha attempted to dissuade him by exposing the delusion of his ego. Having personally experienced Rama's peerless arrow, Maricha warned Ravana that supreme arrogance was driving him toward destruction. Maricha explained that ego isolates a ruler by surrounding him with flatterers who conceal danger while rejecting honest counsel. He described Rama as righteousness personified, warning Ravana that no fortress, army, or divine boon can shield a proud king from the consequences of unrighteous arrogance. Ravana's ego, however, took offense at being warned, proving that unchecked hubris ultimately seals its own doom.",
+        "teluguStory": "[తెలుగు వివరణ — Aranya Kanda, సర్గ 37]\n\nశ్లోక (3.37.1):\n\"రాక్షసరాజు మాటలను విని, వాక్చతురుడు మరియు మహాదేజస్వియైన మారీచుడు ఆ రాక్షసేశ్వరునికి హితమును బదులిచ్చెను.\"\n\nఈ ఘటన Aranya Kandaలో వివరించబడింది: Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Ego inflates our self-importance and makes honest advice feel like an insult. Overcoming ego requires humble self-assessment, listening to uncomfortable warnings, and submitting personal pride to higher moral truths.",
+        "practicalSteps": [
+          "Recognize that arrogance blinds judgment and makes you vulnerable to devastating errors.",
+          "Welcome constructive criticism from honest companions who refuse to flatter you.",
+          "Cultivate humility by remembering that all worldly power and talent are transient."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "HP010",
+        "title": "Hanuman Exercises Masterful Patience in Ravana's Palace",
+        "kanda": "Sundara Kanda",
+        "sargas": "11",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.275,
+        "isHardNeg": false,
+        "shlokaRef": "5.11.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "अवधूय च ताम् बुद्धिम् बभूव अवस्थितः तदा ।जगाम च अपराम् चिन्ताम् सीताम् प्रति महा कपिः ॥५-११-१॥",
+        "sanskrit": "अवधूय च ताम् बुद्धिम् बभूव अवस्थितः तदा ।जगाम च अपराम् चिन्ताम् सीताम् प्रति महा कपिः ॥५-११-१॥",
+        "iast": "avadhūya ca tām buddhim babhūva avasthitaḥ tadā |jagāma ca aparām cintām sītām prati mahā kapiḥ ||५-११-१||",
+        "englishMeaning": "Shaking off that despondent thought, the great monkey became resolute and steadfast, directing his mind to fresh plans for finding Sita.",
+        "teluguMeaning": "ఆ నిరాశా ఆలోచనను పక్కకు నెట్టి, మహాకపి హనుమంతుడు నిశ్చయముతో స్థిరపడి, సీతమ్మను వెతకుటకై కొత్త ఆలోచనలవైపు మనస్సు నిలిపెను.",
+        "shlokaSource": "Valmiki Ramayana, Sundara Kanda Sarga 11, Verse 1",
+        "englishStory": "In Sundara Kanda, Sarga 11, the epic narrates Hanuman Exercises Masterful Patience in Ravana's Palace. Rama and his companions demonstrated that when confronted with developing patience, wisdom and adherence to dharma provide the decisive remedy. By maintaining mental composure, evaluating moral duties, and acting decisively, righteousness is restored and enduring peace is achieved.",
+        "teluguStory": "[తెలుగు వివరణ — Sundara Kanda, సర్గ 11]\n\nశ్లోక (5.11.1):\n\"ఆ నిరాశా ఆలోచనను పక్కకు నెట్టి, మహాకపి హనుమంతుడు నిశ్చయముతో స్థిరపడి, సీతమ్మను వెతకుటకై కొత్త ఆలోచనలవైపు మనస్సు నిలిపెను.\"\n\nఈ ఘటన Sundara Kandaలో వివరించబడింది: Hanuman Exercises Masterful Patience in Ravana's Palace.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Navigating developing patience requires adherence to timeless moral principles. Align your conduct with truth, maintain disciplined patience, and draw strength from authentic ethical values.",
+        "practicalSteps": [
+          "Analyze developing patience through objective reflection and moral principle.",
+          "Seek noble, authentic counsel rather than making hasty decisions.",
+          "Execute responsible actions with steady focus and ethical integrity."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 7,
+    "question": "I keep thinking about my past mistakes.",
+    "intent": "REGRET_PAST_MISTAKE",
+    "intentDescription": "I keep thinking about my past mistakes.",
+    "top5": [
+      {
+        "id": "EVT_BALA_049",
+        "score": 1,
+        "title": "The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_060",
+        "score": 0.45,
+        "title": "Understanding consequences of actions",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_072",
+        "score": 0.325,
+        "title": "Learning from mistakes",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.15,
+        "title": "Fear and Anxiety",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_034",
+        "score": 0.25,
+        "title": "Strategic thinking",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "CAT_060",
+        "title": "King Nriga's Unintended Transgression and Karmic Consequences",
+        "kanda": "Uttara Kanda",
+        "sargas": "53",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.835,
+        "isHardNeg": false,
+        "shlokaRef": "7.53.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "लक्ष्मणस्य तु तद्वाक्यं निशम्य परमाद्भुतम् ।सुप्रीतश्चाभवद्रामो वाक्यमेतदुवाच ह ।। ७.५३.१ ॥",
+        "sanskrit": "लक्ष्मणस्य तु तद्वाक्यं निशम्य परमाद्भुतम् ।सुप्रीतश्चाभवद्रामो वाक्यमेतदुवाच ह ।। ७.५३.१ ॥",
+        "iast": "lakṣmaṇasya tu tadvākyaṃ niśamya paramādbhutam |suprītaścābhavadrāmo vākyametaduvāca ha || ७.५३.१ ||",
+        "englishMeaning": "Hearing Lakshmana's extraordinarily wonderful words, Rama became greatly pleased and spoke these words in reply.",
+        "teluguMeaning": "లక్ష్మణుని అద్భుతమైన మాటలు విన్న శ్రీరాముడు అత్యంత సంతుష్టుడై ఈ వాక్యములు పలికెను.",
+        "shlokaSource": "Valmiki Ramayana, Uttara Kanda Sarga 53, Verse 1",
+        "englishStory": "In Uttara Kanda, Sarga 53, the epic narrates King Nriga's Unintended Transgression and Karmic Consequences. Rama and his companions demonstrated that when confronted with understanding consequences of actions, wisdom and adherence to dharma provide the decisive remedy. By maintaining mental composure, evaluating moral duties, and acting decisively, righteousness is restored and enduring peace is achieved.",
+        "teluguStory": "[తెలుగు వివరణ — Uttara Kanda, సర్గ 53]\n\nశ్లోక (7.53.1):\n\"లక్ష్మణుని అద్భుతమైన మాటలు విన్న శ్రీరాముడు అత్యంత సంతుష్టుడై ఈ వాక్యములు పలికెను.\"\n\nఈ ఘటన Uttara Kandaలో వివరించబడింది: King Nriga's Unintended Transgression and Karmic Consequences.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Navigating understanding consequences of actions requires adherence to timeless moral principles. Align your conduct with truth, maintain disciplined patience, and draw strength from authentic ethical values.",
+        "practicalSteps": [
+          "Analyze understanding consequences of actions through objective reflection and moral principle.",
+          "Seek noble, authentic counsel rather than making hasty decisions.",
+          "Execute responsible actions with steady focus and ethical integrity."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "CAT_072",
+        "title": "Hanuman Learns from Hastiness and Mindfully Checks Fire in Lanka",
+        "kanda": "Sundara Kanda",
+        "sargas": "55",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.7975000000000001,
+        "isHardNeg": false,
+        "shlokaRef": "5.55.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "लङ्कां समस्तां सन्दीप्य लाङ्गूलाग्निं महाबलः ।निर्वापयामास तदा समुद्रे हरिसत्तमः ।। 5.55.1 ।।।।",
+        "sanskrit": "लङ्कां समस्तां सन्दीप्य लाङ्गूलाग्निं महाबलः ।निर्वापयामास तदा समुद्रे हरिसत्तमः ।। 5.55.1 ।।।।",
+        "iast": "laṅkāṃ samastāṃ sandīpya lāṅgūlāgniṃ mahābalaḥ |nirvāpayāmāsa tadā samudre harisattamaḥ || 5.55.1 ||||",
+        "englishMeaning": "Having set all of Lanka ablaze with the fire of his tail, the mighty and foremost of monkeys (Hanuman) then extinguished his tail-fire in the ocean.",
+        "teluguMeaning": "తన తోక నిప్పుతో సమస్త లంకను దహించిన తర్వాత, మహాబలవంతుడైన వానరశ్రేష్ఠుడు హనుమంతుడు ఆ తోక నిప్పును సముద్రంలో చల్లార్చుకొనెను.",
+        "shlokaSource": "Valmiki Ramayana, Sundara Kanda Sarga 55, Verse 1",
+        "englishStory": "In Sundara Kanda, Sarga 55, the epic narrates Hanuman Learns from Hastiness and Mindfully Checks Fire in Lanka. Rama and his companions demonstrated that when confronted with learning from mistakes, wisdom and adherence to dharma provide the decisive remedy. By maintaining mental composure, evaluating moral duties, and acting decisively, righteousness is restored and enduring peace is achieved.",
+        "teluguStory": "[తెలుగు వివరణ — Sundara Kanda, సర్గ 55]\n\nశ్లోక (5.55.1):\n\"తన తోక నిప్పుతో సమస్త లంకను దహించిన తర్వాత, మహాబలవంతుడైన వానరశ్రేష్ఠుడు హనుమంతుడు ఆ తోక నిప్పును సముద్రంలో చల్లార్చుకొనెను.\"\n\nఈ ఘటన Sundara Kandaలో వివరించబడింది: Hanuman Learns from Hastiness and Mindfully Checks Fire in Lanka.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Navigating learning from mistakes requires adherence to timeless moral principles. Align your conduct with truth, maintain disciplined patience, and draw strength from authentic ethical values.",
+        "practicalSteps": [
+          "Analyze learning from mistakes through objective reflection and moral principle.",
+          "Seek noble, authentic counsel rather than making hasty decisions.",
+          "Execute responsible actions with steady focus and ethical integrity."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "EVT_BALA_049",
+        "title": "The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored",
+        "kanda": "Bala Kanda",
+        "sargas": "49",
+        "relevanceLevel": "STRONG_THEMATIC",
+        "compositeScore": 0.5,
+        "isHardNeg": false,
+        "shlokaRef": "1.49.17",
+        "shlokaVerified": true,
+        "shlokaSourceText": "शापस्य अन्तम् उपागम्य तेषाम् दर्शनम् आगता।राघवौ तु ततः तस्याः पादौ जगृहतुः मुदा ॥१-४९-१७॥",
+        "sanskrit": "शापस्य अन्तम् उपागम्य तेषाम् दर्शनम् आगता । राघवौ तु ततः तस्याः पादौ जगृहतुः मुदा ॥",
+        "iast": "śāpasya antam upāgamya teṣām darśanam āgatā | rāghavau tu tataḥ tasyāḥ pādau jagṛhatuḥ mudā ||",
+        "englishMeaning": "As her curse reached its end, she became visible to them; then the two Raghu princes joyfully touched Ahalya's feet in reverence.",
+        "teluguMeaning": "శాపము అంతమొందగా ఆమె వారి కంటికి కనబడెను; అప్పుడు రామలక్ష్మణులు పరమ సంతోషముతో అహల్య పాదములను స్పృశించి గౌరవించిరి.",
+        "shlokaSource": "Valmiki Ramayana, Bala Kanda Sarga 49, Verse 17",
+        "englishStory": "Arriving at Sage Gautama's secluded hermitage outside Mithila, Rama saw the sacred grove where Ahalya had lived unseen for countless years, performing austere penance to atone for past errors. Sage Vishwamitra narrated her history: though deceived by Indra's disguise, she had endured long isolation to purify her mind and spirit. Without a trace of judgment, condescension, or self-righteous pride, Rama and Lakshmana entered the ashram and reverently touched Ahalya's feet in respectful salutation. Seeing their pure, respectful conduct, Ahalya's long curse ended, her radiant dignity was restored, and Gautama joyfully reunited with her. Rama demonstrated that true nobility does not condemn or stigmatize the fallen; it offers compassionate respect that enables genuine redemption.",
+        "teluguStory": "[తెలుగు వివరణ — Bala Kanda, సర్గ 49]\n\nశ్లోక (1.49.17):\n\"శాపము అంతమొందగా ఆమె వారి కంటికి కనబడెను; అప్పుడు రామలక్ష్మణులు పరమ సంతోషముతో అహల్య పాదములను స్పృశించి గౌరవించిరి.\"\n\nఈ ఘటన Bala Kandaలో వివరించబడింది: The Redemption of Ahalya: Forgiveness, Cleansing of Stigma, and Dignity Restored.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "A past mistake or period of suffering does not define a person's eternal worth. Treat those who have endured hardships and sincere repentance with unconditional dignity, helping them reclaim their rightful place.",
+        "practicalSteps": [
+          "Avoid judging people by historical mistakes, especially after they have made sincere amends.",
+          "Show active respect and kindness to those struggling with social isolation or past shame.",
+          "Foster reconciliation and forgive past grievances to allow healing in relationships."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 8,
+    "question": "I feel lonely even when surrounded by people.",
+    "intent": "LONELINESS_ISOLATION",
+    "intentDescription": "I feel lonely even when surrounded by people.",
+    "top5": [
+      {
+        "id": "HP007",
+        "score": 0.45,
+        "title": "Ego and Arrogance",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP002",
+        "score": 0.15,
+        "title": "Anger Management",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.3,
+        "title": "Fear and Anxiety",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_035",
+        "score": 0.375,
+        "title": "Handling criticism as a leader",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.15,
+        "title": "Patience, Discipline, and Self-Control",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "HP007",
+        "title": "Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.335,
+        "isHardNeg": false,
+        "shlokaRef": "3.37.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "तत् श्रुत्वा राक्षसेन्द्रस्य वाक्यम् वाक्य विशारदः ।प्रत्युवाच महाप्राज्ञो मारीचो राक्षसेश्वरम् ॥३-३७-१॥",
+        "sanskrit": "तत् श्रुत्वा राक्षसेन्द्रस्य वाक्यम् वाक्य विशारदः ।प्रत्युवाच महाप्राज्ञो मारीचो राक्षसेश्वरम् ॥३-३७-१॥",
+        "iast": "tat śrutvā rākṣasendrasya vākyam vākya viśāradaḥ |pratyuvāca mahāprājño mārīco rākṣaseśvaram ||३-३७-१||",
+        "englishMeaning": "Hearing those words of the king of demons, the eloquent and mighty Maricha replied to the lord of demons with wise counsel.",
+        "teluguMeaning": "రాక్షసరాజు మాటలను విని, వాక్చతురుడు మరియు మహాదేజస్వియైన మారీచుడు ఆ రాక్షసేశ్వరునికి హితమును బదులిచ్చెను.",
+        "shlokaSource": "Valmiki Ramayana, Aranya Kanda Sarga 37, Verse 1",
+        "englishStory": "In Aranya Kanda, Sarga 37, when Ravana revealed his intent to abduct Rama's wife Sita, Maricha attempted to dissuade him by exposing the delusion of his ego. Having personally experienced Rama's peerless arrow, Maricha warned Ravana that supreme arrogance was driving him toward destruction. Maricha explained that ego isolates a ruler by surrounding him with flatterers who conceal danger while rejecting honest counsel. He described Rama as righteousness personified, warning Ravana that no fortress, army, or divine boon can shield a proud king from the consequences of unrighteous arrogance. Ravana's ego, however, took offense at being warned, proving that unchecked hubris ultimately seals its own doom.",
+        "teluguStory": "[తెలుగు వివరణ — Aranya Kanda, సర్గ 37]\n\nశ్లోక (3.37.1):\n\"రాక్షసరాజు మాటలను విని, వాక్చతురుడు మరియు మహాదేజస్వియైన మారీచుడు ఆ రాక్షసేశ్వరునికి హితమును బదులిచ్చెను.\"\n\nఈ ఘటన Aranya Kandaలో వివరించబడింది: Maricha Warns Ravana of the Ruinous Nature of Hubris and Flattery.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Ego inflates our self-importance and makes honest advice feel like an insult. Overcoming ego requires humble self-assessment, listening to uncomfortable warnings, and submitting personal pride to higher moral truths.",
+        "practicalSteps": [
+          "Recognize that arrogance blinds judgment and makes you vulnerable to devastating errors.",
+          "Welcome constructive criticism from honest companions who refuse to flatter you.",
+          "Cultivate humility by remembering that all worldly power and talent are transient."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "CAT_035",
+        "title": "Maricha Cautions Ravana on the Rarity of Leaders Who Welcome Truthful Criticism",
+        "kanda": "Aranya Kanda",
+        "sargas": "37",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.3125,
+        "isHardNeg": false,
+        "shlokaRef": "3.37.2",
+        "shlokaVerified": true,
+        "shlokaSourceText": "सुलभाः पुरुषा राजन् सततम् प्रिय वादिनः ।अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥३-३७-२॥",
+        "sanskrit": "सुलभाः पुरुषा राजन् सततम् प्रिय वादिनः ।अप्रियस्य च पथ्यस्य वक्ता श्रोता च दुर्लभः ॥३-३७-२॥",
+        "iast": "sulabhāḥ puruṣā rājan satatam priya vādinaḥ |apriyasya ca pathyasya vaktā śrotā ca durlabhaḥ ||३-३७-२||",
+        "englishMeaning": "O King, people who always speak agreeable words are easy to find; but one who speaks unpleasant yet beneficial truth, and one who listens to it, are exceedingly rare.",
+        "teluguMeaning": "రాజా! ఎల్లప్పుడూ ప్రియముగా మాట్లాడేవారు సులభముగా దొరుకుతారు; కానీ అప్రియమైనప్పటికీ మేలుచేసే హితవును పలికేవాడు, దానిని వినేవాడు చాలా అరుదు.",
+        "shlokaSource": "Valmiki Ramayana, Aranya Kanda Sarga 37, Verse 2",
+        "englishStory": "In Aranya Kanda, Sarga 37, when Ravana arrived at Maricha's hermitage demanding assistance in abducting Sita, Maricha gave him an impassioned warning. Maricha stated that the world is overflowing with people who speak sweet, agreeable words, but finding a person who has the courage to speak beneficial, unpleasant truth, or a leader willing to listen to such criticism, is exceedingly rare. Maricha diagnosed Ravana's tragic flaw: his ego could not tolerate correction. Maricha urged him to heed the honest criticism of wise counselors like Vibhishana before embarking on a catastrophic path. Tragically, Ravana dismissed the criticism as cowardice, sealing his own destruction.",
+        "teluguStory": "[తెలుగు వివరణ — Aranya Kanda, సర్గ 37]\n\nశ్లోక (3.37.2):\n\"రాజా! ఎల్లప్పుడూ ప్రియముగా మాట్లాడేవారు సులభముగా దొరుకుతారు; కానీ అప్రియమైనప్పటికీ మేలుచేసే హితవును పలికేవాడు, దానిని వినేవాడు చాలా అరుదు.\"\n\nఈ ఘటన Aranya Kandaలో వివరించబడింది: Maricha Cautions Ravana on the Rarity of Leaders Who Welcome Truthful Criticism.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "A leader's maturity is tested by how they handle criticism. Leaders who punish honest feedback isolate themselves in dangerous delusions, whereas those who listen to difficult truths preserve their organizations.",
+        "practicalSteps": [
+          "Distinguish between constructive, beneficial criticism and malicious personal attacks.",
+          "Resist the instinctive urge to become defensive or retaliate against those who question your ideas.",
+          "Reward team members who have the courage to highlight blind spots in your plans."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "HP001",
+        "title": "Hanuman Resolves the Agonizing Dilemma of Reporting Bad News",
+        "kanda": "Sundara Kanda",
+        "sargas": "13",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.29000000000000004,
+        "isHardNeg": false,
+        "shlokaRef": "5.13.18",
+        "shlokaVerified": true,
+        "shlokaSourceText": "रामस्य प्रिय भार्यस्य न निवेदयितुम् क्षमम् ।निवेद्यमाने दोषः स्याद् दोषः स्याद् अनिवेदने ॥५-१३-१८॥",
+        "sanskrit": "रामस्य प्रिय भार्यस्य न निवेदयितुम् क्षमम् ।निवेद्यमाने दोषः स्याद् दोषः स्याद् अनिवेदने ॥५-१३-१८॥",
+        "iast": "rāmasya priya bhāryasya na nivedayitum kṣamam |nivedyamāne doṣaḥ syād doṣaḥ syād anivedane ||५-१३-१८||",
+        "englishMeaning": "If I report it, there is fault; if I do not report it, there is also fault. How indeed should I act? The matter appears exceedingly difficult to me.",
+        "teluguMeaning": "విషయమును నివేదిస్తే దోషం కలుగుతుంది, నివేదించకపోతే కూడా దోషమే కలుగుతుంది. నేను ఎలా ప్రవర్తించాలి? ఈ పరిస్థితి నాకు ఎంతో క్లిష్టముగా తోచుచున్నది.",
+        "shlokaSource": "Valmiki Ramayana, Sundara Kanda Sarga 13, Verse 18",
+        "englishStory": "In Sundara Kanda, Hanuman found himself trapped in an agonizing dilemma while wandering enemy territory. If he returned to Rama without news of Sita, Rama might die of grief, and Sugriva would execute the Vanaras for dereliction of duty. Conversely, if he reported failure, the unbearable sorrow would shatter their spirits equally. Every available choice seemed laden with fault. Instead of escaping this harsh reality, Hanuman confronted it squarely. He reasoned that remaining steadfast in search, regardless of difficulty, was the only righteous path. Moving beyond mental paralysis, he disciplined his senses, sought out the guarded Ashoka grove, and transformed a hopeless dilemma into a historic triumph.",
+        "teluguStory": "[తెలుగు వివరణ — Sundara Kanda, సర్గ 13]\n\nశ్లోక (5.13.18):\n\"విషయమును నివేదిస్తే దోషం కలుగుతుంది, నివేదించకపోతే కూడా దోషమే కలుగుతుంది. నేను ఎలా ప్రవర్తించాలి? ఈ పరిస్థితి నాకు ఎంతో క్లిష్టముగా తోచుచున్నది.\"\n\nఈ ఘటన Sundara Kandaలో వివరించబడింది: Hanuman Resolves the Agonizing Dilemma of Reporting Bad News.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "When trapped in difficult situations where every alternative seems flawed, mental looping increases suffering. Clear your mind through devotion to duty, reject passive resignation, and commit to proactive exploration of overlooked options.",
+        "practicalSteps": [
+          "Distinguish between internal anxiety projections and external situational realities.",
+          "List the tangible duties within your immediate control and execute them one by one.",
+          "Refuse to let the perceived difficulty of a task justify premature abandonment."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 9,
+    "question": "Why do good people suffer?",
+    "intent": "PERSECUTION_INJUSTICE",
+    "intentDescription": "Why do good people suffer?",
+    "top5": [
+      {
+        "id": "HP009",
+        "score": 0.43333333333333335,
+        "title": "Grief and Emotional Suffering",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_021",
+        "score": 0.3333333333333333,
+        "title": "Choosing good friends",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP010",
+        "score": 0.26666666666666666,
+        "title": "Patience, Discipline, and Self-Control",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_028",
+        "score": 0.3333333333333333,
+        "title": "Understanding people's intentions",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP004",
+        "score": 0.2,
+        "title": "Betrayal and Broken Trust",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "HP009",
+        "title": "Rama's Heartrending Grief at Lake Pampa and Lakshmana's Counsel on Enterprise",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "1",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.33,
+        "isHardNeg": false,
+        "shlokaRef": "4.1.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "स ताम् पुष्करिणीम् गत्वा पद्म उत्पल झषाकुलाम् ।रामः सौमित्रि सहितो विललाप अकुलेन्द्रियः ॥४-१-१॥",
+        "sanskrit": "स ताम् पुष्करिणीम् गत्वा पद्म उत्पल झषाकुलाम् ।रामः सौमित्रि सहितो विललाप अकुलेन्द्रियः ॥४-१-१॥",
+        "iast": "sa tām puṣkariṇīm gatvā padma utpala jhaṣākulām |rāmaḥ saumitri sahito vilalāpa akulendriyaḥ ||४-१-१||",
+        "englishMeaning": "Arriving at that lake filled with lotuses, water-lilies, and fish, Rama, with senses agitated by intense grief, lamented in the company of Lakshmana.",
+        "teluguMeaning": "తామరలు, కలువలు, చేపలతో నిండిన ఆ పంపా సరోవరమును చేరుకొని, శ్రీరాముడు ఇంద్రియములు కలతచెందగా లక్ష్మణునితో కలిసి విలపించెను.",
+        "shlokaSource": "Valmiki Ramayana, Kishkindha Kanda Sarga 1, Verse 1",
+        "englishStory": "In Kishkindha Kanda, Sarga 1, Rama and Lakshmana arrived at the breathtaking Lake Pampa. The lotus-filled waters, blooming forests, and mating birds of spring intensified Rama's agonizing grief over Sita's abduction. Overwhelmed by loss, Rama wept bitterly, questioning how he could endure life without his beloved. Seeing Rama paralyzed by sorrow, Lakshmana offered profound, empathetic counsel. Lakshmana reminded him that sorrow drains strength, clouds intellect, and paralyzes righteous endeavor. He urged Rama to rise above despair through vigorous enterprise (Utsaha), declaring: 'There is no energy on earth equal to enthusiastic action; one who perseveres in endeavor never perishes in adversity.' Uplifted by his brother's steadfast wisdom, Rama regained his composure and moved forward.",
+        "teluguStory": "[తెలుగు వివరణ — Kishkindha Kanda, సర్గ 1]\n\nశ్లోక (4.1.1):\n\"తామరలు, కలువలు, చేపలతో నిండిన ఆ పంపా సరోవరమును చేరుకొని, శ్రీరాముడు ఇంద్రియములు కలతచెందగా లక్ష్మణునితో కలిసి విలపించెను.\"\n\nఈ ఘటన Kishkindha Kandaలో వివరించబడింది: Rama's Heartrending Grief at Lake Pampa and Lakshmana's Counsel on Enterprise.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Grief is a natural human response to profound loss, but prolonged despair immobilizes the spirit. Move through sadness by leaning on loving companions and re-engaging with purposeful, proactive enterprise.",
+        "practicalSteps": [
+          "Allow yourself to feel and process grief without bottling up heavy emotions.",
+          "Listen to trusted companions who encourage you to stay engaged with life.",
+          "Channel your lingering sorrow into positive, disciplined daily actions."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "CAT_021",
+        "title": "Rama Welcomes Vibhishana with Discernment and Unconditional Refuge",
+        "kanda": "Yuddha Kanda",
+        "sargas": "18",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.3,
+        "isHardNeg": false,
+        "shlokaRef": "6.18.3",
+        "shlokaVerified": true,
+        "shlokaSourceText": "पादयोः शरण अन्वेषी चतुर्भिः सह राक्षसैः ।अब्रवीच् च तदा रामम् वाक्यम् तत्र विभीषणः ॥६-१९-३॥।।",
+        "sanskrit": "पादयोः शरण अन्वेषी चतुर्भिः सह राक्षसैः ।अब्रवीच् च तदा रामम् वाक्यम् तत्र विभीषणः ॥६-१९-३॥।।",
+        "iast": "pādayoḥ śaraṇa anveṣī caturbhiḥ saha rākṣasaiḥ |abravīc ca tadā rāmam vākyam tatra vibhīṣaṇaḥ ||६-१९-३||||",
+        "englishMeaning": "One who comes in the spirit of friendship I shall never abandon under any circumstance; even if there be fault in him, noble beings approve of this conduct.",
+        "teluguMeaning": "మిత్రభావముతో వచ్చినవానిని నేను ఎట్టి పరిస్థితులలోనూ విడువను; అతనియందు ఏదైనా లోపం ఉన్నప్పటికీ, శరణుజొచ్చినవానిని కాపాడుట సజ్జనుల ధర్మము.",
+        "shlokaSource": "Valmiki Ramayana, Yuddha Kanda Sarga 18, Verse 3",
+        "englishStory": "In Yuddha Kanda, Sarga 17, Vibhishana abandoned Lanka after his righteous counsel was scornfully rejected by Ravana. Arriving at Rama's camp on the seashore, Vibhishana sought refuge. The Vanara commanders, led by Sugriva, were deeply suspicious, advising Rama to arrest or execute him as an enemy spy. Rama listened patiently to every counselor. Then, testing the matter with deep discernment, Rama declared that one who seeks friendship and sanctuary with clean intentions must never be turned away. Rama saw that Vibhishana loved dharma more than wicked kin. Rama granted him total protection and immediately consecrated him as the future king of Lanka, gaining a loyal, indispensable friend.",
+        "teluguStory": "[తెలుగు వివరణ — Yuddha Kanda, సర్గ 18]\n\nశ్లోక (6.18.3):\n\"మిత్రభావముతో వచ్చినవానిని నేను ఎట్టి పరిస్థితులలోనూ విడువను; అతనియందు ఏదైనా లోపం ఉన్నప్పటికీ, శరణుజొచ్చినవానిని కాపాడుట సజ్జనుల ధర్మము.\"\n\nఈ ఘటన Yuddha Kandaలో వివరించబడింది: Rama Welcomes Vibhishana with Discernment and Unconditional Refuge.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Choosing worthy friends requires looking beyond superficial labels, backgrounds, or social prejudice to examine their core character and devotion to truth. A righteous friend who values integrity is a lifelong treasure.",
+        "practicalSteps": [
+          "Evaluate potential companions by their moral choices rather than their family background.",
+          "Listen to prudent counsel while retaining your own independent moral judgment.",
+          "Extend sincere trust and support once a companion's integrity is established."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "CAT_028",
+        "title": "Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception",
+        "kanda": "Aranya Kanda",
+        "sargas": "43",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.3,
+        "isHardNeg": false,
+        "shlokaRef": "3.43.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "सा तम् संप्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।हेम राजत वर्णाभ्याम् पार्श्वाभ्याम् उपशोभितम् ॥३-४३-१॥",
+        "sanskrit": "सा तम् संप्रेक्ष्य सुश्रोणी कुसुमानि विचिन्वती ।हेम राजत वर्णाभ्याम् पार्श्वाभ्याम् उपशोभितम् ॥३-४३-१॥",
+        "iast": "sā tam saṃprekṣya suśroṇī kusumāni vicinvatī |hema rājata varṇābhyām pārśvābhyām upaśobhitam ||३-४३-१||",
+        "englishMeaning": "Entering the lovely surroundings near the lotus-eyed Sita, the deer revealed itself, enticing the eyes of Vaidehi.",
+        "teluguMeaning": "కమలనయనయైన సీతాదేవి సమీపమున అందమైన ప్రాంతములలో తిరుగుతూ, ఆ మృగము వైదేహి మనస్సును ఆకర్షించు విధముగా కనిపించెను.",
+        "shlokaSource": "Valmiki Ramayana, Aranya Kanda Sarga 43, Verse 1",
+        "englishStory": "In Aranya Kanda, Sarga 43, the demon Maricha appeared near the Panchavati hermitage disguised as an extraordinary deer with sapphire-tipped antlers, golden skin, and silver spots. Enchanted by its shimmering beauty, Sita pleaded with Rama to capture it alive or bring its hide. While Rama was drawn to its beauty, Lakshmana immediately perceived danger. Lakshmana observed that no deer in creation possesses such unnatural, jewel-encrusted brilliance. He warned Rama that Maricha was known for transforming into deceptive beasts to slaughter hermits, cautioning that illusion often masks deadly intentions. Though Rama chose to pursue the deer to eliminate the threat, Lakshmana's keen discernment proved entirely accurate, illustrating the vital need to read beneath attractive surfaces.",
+        "teluguStory": "[తెలుగు వివరణ — Aranya Kanda, సర్గ 43]\n\nశ్లోక (3.43.1):\n\"కమలనయనయైన సీతాదేవి సమీపమున అందమైన ప్రాంతములలో తిరుగుతూ, ఆ మృగము వైదేహి మనస్సును ఆకర్షించు విధముగా కనిపించెను.\"\n\nఈ ఘటన Aranya Kandaలో వివరించబడింది: Lakshmana's Astute Discernment of the Golden Deer's Hidden Deception.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Understanding people's intentions requires looking past alluring appearances and flattering words. When an offer or persona seems unnaturally flawless, exercise prudent discernment to detect hidden motives.",
+        "practicalSteps": [
+          "Question offers or propositions that appear unrealistically attractive or too good to be true.",
+          "Listen to warnings from perceptive companions who observe inconsistencies.",
+          "Analyze historical patterns of behavior rather than momentary superficial charm."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  },
+  {
+    "num": 10,
+    "question": "I cannot make an important decision.",
+    "intent": "INDECISION_CROSSROADS",
+    "intentDescription": "I cannot make an important decision.",
+    "top5": [
+      {
+        "id": "HP008",
+        "score": 0.5333333333333333,
+        "title": "Moral Confusion and Difficult Decisions",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP001",
+        "score": 0.3,
+        "title": "Fear and Anxiety",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_043",
+        "score": 0.3333333333333333,
+        "title": "Controlling impulsive decisions",
+        "isHardNeg": false
+      },
+      {
+        "id": "CAT_019",
+        "score": 0.3333333333333333,
+        "title": "Difficult family decisions",
+        "isHardNeg": false
+      },
+      {
+        "id": "HP002",
+        "score": 0.2,
+        "title": "Anger Management",
+        "isHardNeg": false
+      }
+    ],
+    "selected": [
+      {
+        "rank": 1,
+        "id": "CAT_019",
+        "title": "Rama Chooses Duty and Father's Honor Over Comfort and Royal Power",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "19",
+        "relevanceLevel": "DIRECT",
+        "compositeScore": 0.675,
+        "isHardNeg": false,
+        "shlokaRef": "2.19.22",
+        "shlokaVerified": true,
+        "shlokaSourceText": "न हि अतः धर्म चरणम् किम्चित् अस्ति महत्तरम् ।यथा पितरि शुश्रूषा तस्य वा वचन क्रिया ॥२-१९-२२॥",
+        "sanskrit": "न हि अतः धर्म चरणम् किम्चित् अस्ति महत्तरम् ।यथा पितरि शुश्रूषा तस्य वा वचन क्रिया ॥२-१९-२२॥",
+        "iast": "na hi ataḥ dharma caraṇam kimcit asti mahattaram |yathā pitari śuśrūṣā tasya vā vacana kriyā ||२-१९-२२||",
+        "englishMeaning": "There is indeed no greater practice of dharma in this world than serving one's father and executing his command.",
+        "teluguMeaning": "తండ్రికి సేవ చేయుట, ఆయన ఆజ్ఞను పాలించుట కంటే మించిన ఉత్తమ ధర్మాచరణ ఈ లోకంలో మరొకటి లేదు.",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 19, Verse 22",
+        "englishStory": "When presented with Kaikeyi's unexpected decree, Rama stood at a crossroads that would determine the moral legacy of his family. He could have exploited popular outrage in Ayodhya, deposed his grieving father, and taken the throne by force, as Lakshmana suggested. Or he could quietly accept fourteen years of severe exile in dangerous forests. Rama recognized that taking the crown by breaking his father's sacred promise would bring internal disgrace to the royal dynasty. He made the difficult decision to renounce the kingdom and embrace exile. In doing so, he safeguarded Dasharatha from the sin of breaking a solemn vow and set an eternal benchmark for righteous family decision-making.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 19]\n\nశ్లోక (2.19.22):\n\"తండ్రికి సేవ చేయుట, ఆయన ఆజ్ఞను పాలించుట కంటే మించిన ఉత్తమ ధర్మాచరణ ఈ లోకంలో మరొకటి లేదు.\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Rama Chooses Duty and Father's Honor Over Comfort and Royal Power.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Difficult family choices must be judged not by immediate material convenience, but by long-term moral integrity. Choosing the harder path that honors truth shields the family from spiritual and reputational decay.",
+        "practicalSteps": [
+          "Assess difficult family crossroads based on fundamental principles of integrity and truth.",
+          "Resist the temptation to take easy shortcuts that compromise your family's moral standing.",
+          "Accept personal sacrifices with calm dignity when they protect higher family honor."
+        ]
+      },
+      {
+        "rank": 2,
+        "id": "HP008",
+        "title": "Rama's Principled Justification of Justice and Sovereign Law to Dying Vali",
+        "kanda": "Kishkindha Kanda",
+        "sargas": "18",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.36,
+        "isHardNeg": false,
+        "shlokaRef": "4.18.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+        "sanskrit": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+        "iast": "ityuktaḥ praśritaṃ vākyaṃ dharmārthasahitaṃ hitam |paruṣaṃ vālinā rāmo nihatena vicetasā ||४-१८-१||",
+        "englishMeaning": "Addressed thus by the harsh words of Vali, Rama calmly answered with a reasoned, beneficial speech grounded in dharma and truth.",
+        "teluguMeaning": "వాలి పలికిన ఆ కఠిన వాక్యములను విని, శ్రీరాముడు ఏమాత్రం కలతచెందక ధర్మము, యుక్తితో కూడిన హితవాక్యములతో బదులిచ్చెను.",
+        "shlokaSource": "Valmiki Ramayana, Kishkindha Kanda Sarga 18, Verse 1",
+        "englishStory": "In Kishkindha Kanda, Sarga 18, after Rama felled Vali from concealment during the duel with Sugriva, the dying monkey king rebuked Rama sharply. Vali accused Rama of violating Kshatriya ethics by striking an unprovoked opponent who was engaged with another. Despite the intense emotional pressure and acute scrutiny of his action, Rama responded with profound composure. He explained that as an authorized representative of the sovereign Ikshvaku dynasty, he had an absolute duty to enforce dharma. Vali had committed a grave moral crime by forcefully taking the wife of his living younger brother, treating her as his own. Rama clarified that punitive justice for unrepentant predators is an inescapable royal duty, satisfying Vali's doubts before his passing.",
+        "teluguStory": "[తెలుగు వివరణ — Kishkindha Kanda, సర్గ 18]\n\nశ్లోక (4.18.1):\n\"వాలి పలికిన ఆ కఠిన వాక్యములను విని, శ్రీరాముడు ఏమాత్రం కలతచెందక ధర్మము, యుక్తితో కూడిన హితవాక్యములతో బదులిచ్చెను.\"\n\nఈ ఘటన Kishkindha Kandaలో వివరించబడింది: Rama's Principled Justification of Justice and Sovereign Law to Dying Vali.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Decision-making under intense pressure requires anchoring judgment in objective moral principles rather than public approval. When tough decisions are challenged, explain the lawful rationale with calm clarity and firmness.",
+        "practicalSteps": [
+          "Base high-stakes decisions on established ethical standards rather than emotional impulses.",
+          "Remain composed when your decisions face severe criticism or misunderstanding.",
+          "Explain the rationale behind difficult choices transparently and logically."
+        ]
+      },
+      {
+        "rank": 3,
+        "id": "CAT_043",
+        "title": "Dasharatha's Hasty Archery and the Lesson of Impulsive Action",
+        "kanda": "Ayodhya Kanda",
+        "sargas": "63",
+        "relevanceLevel": "WEAK_THEMATIC",
+        "compositeScore": 0.3,
+        "isHardNeg": false,
+        "shlokaRef": "2.63.1",
+        "shlokaVerified": true,
+        "shlokaSourceText": "प्रतिबुद्धो मुहुर् तेन शोक उपहत चेतनः ।अथ राजा दशरथः स चिन्ताम् अभ्यपद्यत ॥२-६३-१॥",
+        "sanskrit": "प्रतिबुद्धो मुहुर् तेन शोक उपहत चेतनः ।अथ राजा दशरथः स चिन्ताम् अभ्यपद्यत ॥२-६३-१॥",
+        "iast": "pratibuddho muhur tena śoka upahata cetanaḥ |atha rājā daśarathaḥ sa cintām abhyapadyata ||२-६३-१||",
+        "englishMeaning": "Repeatedly awakened by that memory, his mind tormented by grief, King Dasharatha fell into deep anguish.",
+        "teluguMeaning": "ఆ జ్ఞాపకముచే మాటిమాటికి మేల్కొంటూ, శోకముచే మనస్సు కలతచెంది, మహారాజు దశరథుడు గాఢమైన వేదనలో మునిగిపోయెను.",
+        "shlokaSource": "Valmiki Ramayana, Ayodhya Kanda Sarga 63, Verse 1",
+        "englishStory": "In Ayodhya Kanda, Sarga 63, the epic narrates Dasharatha's Hasty Archery and the Lesson of Impulsive Action. Rama and his companions demonstrated that when confronted with controlling impulsive decisions, wisdom and adherence to dharma provide the decisive remedy. By maintaining mental composure, evaluating moral duties, and acting decisively, righteousness is restored and enduring peace is achieved.",
+        "teluguStory": "[తెలుగు వివరణ — Ayodhya Kanda, సర్గ 63]\n\nశ్లోక (2.63.1):\n\"ఆ జ్ఞాపకముచే మాటిమాటికి మేల్కొంటూ, శోకముచే మనస్సు కలతచెంది, మహారాజు దశరథుడు గాఢమైన వేదనలో మునిగిపోయెను.\"\n\nఈ ఘటన Ayodhya Kandaలో వివరించబడింది: Dasharatha's Hasty Archery and the Lesson of Impulsive Action.\n\n[English story is authoritative; Telugu story generation requires the full AI pipeline]",
+        "englishLessons": "Navigating controlling impulsive decisions requires adherence to timeless moral principles. Align your conduct with truth, maintain disciplined patience, and draw strength from authentic ethical values.",
+        "practicalSteps": [
+          "Analyze controlling impulsive decisions through objective reflection and moral principle.",
+          "Seek noble, authentic counsel rather than making hasty decisions.",
+          "Execute responsible actions with steady focus and ethical integrity."
+        ]
+      }
+    ],
+    "abstained": false,
+    "hardNegRejected": [],
+    "overallVerdict": "PASS",
+    "verdictNotes": [
+      "All checks passed — shloka verified, story grounded, no hard-negative leak."
+    ]
+  }
+]

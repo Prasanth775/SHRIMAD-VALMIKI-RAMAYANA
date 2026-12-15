@@ -1,0 +1,28 @@
+{
+  "byLanguage": {
+    "english": {
+      "total": 100,
+      "exactStrongMatch": 100,
+      "noMatch": 0,
+      "percent": 100
+    },
+    "telugu_script": {
+      "total": 100,
+      "exactStrongMatch": 100,
+      "noMatch": 0,
+      "percent": 100
+    },
+    "telugu_translit": {
+      "total": 100,
+      "exactStrongMatch": 90,
+      "noMatch": 10,
+      "percent": 90
+    },
+    "mixed": {
+      "total": 100,
+      "exactStrongMatch": 95,
+      "noMatch": 5,
+      "percent": 95
+    }
+  }
+}

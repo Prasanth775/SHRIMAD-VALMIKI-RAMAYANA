@@ -1,0 +1,95 @@
+[
+  {
+    "label": "nammakam (trust/confidence)",
+    "question": "Naa friend meedha naaku chala nammakam undi, kani job vishayam lo bayam ga undi.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "general_fear",
+    "emotionalContext": [
+      "fear"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "EVT_BALA_042",
+    "shlokaRef": "1.42.13"
+  },
+  {
+    "label": "nammakam lekapovadam (lack of confidence)",
+    "question": "Naa talent meedha naaku nammakam lekapovadam valla interview ki vellalekapothunna.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "self_doubt_impostor",
+    "emotionalContext": [],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "EVT_BALA_042",
+    "shlokaRef": "1.42.13"
+  },
+  {
+    "label": "nammakam potundi (losing confidence)",
+    "question": "Naa talent meedha naake nammakam potundi, give up cheyalani anipisthondi.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "self_doubt_impostor",
+    "emotionalContext": [],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_008",
+    "shlokaRef": "6.107.1"
+  },
+  {
+    "label": "mosam (cheating)",
+    "question": "Nannu namminavallu mosam chesaru, chala badha ga undhi.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "friendship_betrayal",
+    "emotionalContext": [
+      "sorrow",
+      "betrayal"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_024",
+    "shlokaRef": "3.46.32"
+  },
+  {
+    "label": "droham (betrayal)",
+    "question": "Naa snehithudu naaku droham chesadu.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "friendship_betrayal",
+    "emotionalContext": [
+      "betrayal"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_024",
+    "shlokaRef": "3.46.32"
+  },
+  {
+    "label": "atma vishwasam (self-confidence)",
+    "question": "Naaku aatma vishwasam penchukovali, stage fear taggali.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "presentation_fear",
+    "emotionalContext": [
+      "fear"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_009",
+    "shlokaRef": "1.26.25"
+  },
+  {
+    "label": "Telugu script negation",
+    "question": "నాకు కోపం లేదు, కానీ నా స్నేహితుడు నాతో మాట్లాడటం లేదు.",
+    "detectedLanguage": "telugu_script",
+    "situationType": "anger_frustration",
+    "emotionalContext": [
+      "anger"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_042",
+    "shlokaRef": "2.22.3"
+  },
+  {
+    "label": "Mixed Telugu-English",
+    "question": "Friends nannu ignore chestunnaru, chala lonely ga undhi.",
+    "detectedLanguage": "telugu_transliteration",
+    "situationType": "loneliness_isolation",
+    "emotionalContext": [
+      "sorrow"
+    ],
+    "responseType": "GUIDANCE",
+    "topIncidentId": "INC_024",
+    "shlokaRef": "3.46.32"
+  }
+]

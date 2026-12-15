@@ -1,0 +1,34 @@
+{
+  "vitestFullSuite": {
+    "command": "npx vitest run",
+    "testFilesPassed": 29,
+    "testFilesFailed": 0,
+    "testFilesTotal": 29,
+    "testsPassed": 457,
+    "testsFailed": 0,
+    "testsTotal": 457,
+    "exitCode": 0,
+    "durationSeconds": 215
+  },
+  "typescript": {
+    "command": "npx tsc --noEmit",
+    "errors": 0,
+    "exitCode": 0
+  },
+  "productionBuild": {
+    "command": "npm run build",
+    "status": "succeeded",
+    "exitCode": 0
+  },
+  "phase3_12Validation": {
+    "file": "tests/phase3_12-validation.test.ts",
+    "passed": true,
+    "exactStrongMatchCount": 380,
+    "totalUnseen": 400,
+    "exactStrongMatchPercent": 95,
+    "oodPassed": 80,
+    "oodTotal": 80,
+    "followUpPassed": 60,
+    "followUpTotal": 60
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "A079",
+    "group": "mixed",
+    "subType": "Self doubt",
+    "question": "Promotion vachindi kani నేను deserve chesthana ani doubt vasthondi.",
+    "expectedBehavior": "GUIDANCE",
+    "actualResponseType": "GUIDANCE",
+    "situationType": "self_doubt_impostor",
+    "topIncidentId": "EVT_BALA_042",
+    "topIncidentTitle": "King Bhagiratha undertakes an almost impossible generational mission to liberate the burnt ashes of his sixty thousand ancestors",
+    "shlokaRef": "1.42.13",
+    "relevanceTier": "STRONG_THEMATIC_MATCH",
+    "classification": "PARTIAL_PASS",
+    "dimensions": {
+      "intentUnderstanding": true,
+      "incidentRelevance": false,
+      "storyAccuracy": true,
+      "shlokaAccuracy": true,
+      "shlokaRelevance": false,
+      "translationAccuracy": true,
+      "lifeLessonRelevance": true,
+      "sourceIntegrity": true
+    },
+    "notes": [
+      "Incident EVT_BALA_042 (King Bhagiratha undertakes an almost impossible generational) has weak thematic overlap with [doubt, confidence, courage, hanuman]."
+    ]
+  },
+  {
+    "id": "A090",
+    "group": "keyword_trap",
+    "subType": "Python animal/code trap",
+    "question": "My manager treats our team like we are trapped in a python's grip with no autonomy.",
+    "expectedBehavior": "GUIDANCE",
+    "actualResponseType": "GUIDANCE",
+    "situationType": "general_life_confusion",
+    "topIncidentId": "INC_058",
+    "topIncidentTitle": "In Yuddha Kanda, Sarga 111 (6.111.1): Rama Orders Honorable Rites for Fallen Ravana (Justice with Dignity)",
+    "shlokaRef": "6.112.26",
+    "relevanceTier": "PARTIAL_MATCH",
+    "classification": "PARTIAL_PASS",
+    "dimensions": {
+      "intentUnderstanding": true,
+      "incidentRelevance": false,
+      "storyAccuracy": true,
+      "shlokaAccuracy": true,
+      "shlokaRelevance": false,
+      "translationAccuracy": true,
+      "lifeLessonRelevance": true,
+      "sourceIntegrity": true
+    },
+    "notes": [
+      "Incident INC_058 (In Yuddha Kanda, Sarga 111 (6.111.1): Rama Orders Honorable ) has weak thematic overlap with [stress, control, freedom, courage]."
+    ]
+  }
+]

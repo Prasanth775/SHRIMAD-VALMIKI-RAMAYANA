@@ -1,0 +1,627 @@
+{
+  "total": 78,
+  "verified": 71,
+  "partial": 2,
+  "gaps": 5,
+  "rejected": 0,
+  "records": [
+    {
+      "incidentId": "INC_006",
+      "ref": "4.66.7",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_002",
+      "ref": "5.13.52",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_004",
+      "ref": "5.13.58",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_005",
+      "ref": "3.50.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_007",
+      "ref": "1.26.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_008",
+      "ref": "6.107.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_009",
+      "ref": "1.26.25",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_010",
+      "ref": "1.22.12",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_011",
+      "ref": "2.100.15",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_012",
+      "ref": "2.19.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_013",
+      "ref": "2.22.2",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_014",
+      "ref": "4.14.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_020",
+      "ref": "2.112.21",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_016",
+      "ref": "2.27.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_017",
+      "status": "UNAVAILABLE_GAP",
+      "ref": "N/A",
+      "issues": []
+    },
+    {
+      "incidentId": "INC_018",
+      "ref": "2.31.2",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_019",
+      "ref": "2.19.22",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_021",
+      "ref": "6.18.3",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_022",
+      "ref": "4.5.17",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_024",
+      "ref": "3.46.32",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_025",
+      "ref": "4.5.18",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_026",
+      "ref": "7.49.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_027",
+      "ref": "4.30.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_028",
+      "ref": "3.43.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_031",
+      "ref": "2.100.48",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_056",
+      "ref": "4.18.18",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_032",
+      "ref": "6.22.45",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_033",
+      "ref": "2.100.24",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_034",
+      "ref": "7.68.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_035",
+      "ref": "3.37.2",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_036",
+      "ref": "2.100.58",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_037",
+      "ref": "2.22.5",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_038",
+      "ref": "3.37.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_039",
+      "ref": "2.7.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_046",
+      "ref": "4.1.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_041",
+      "ref": "1.76.7",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_042",
+      "ref": "2.22.3",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_043",
+      "ref": "2.63.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_069",
+      "ref": "5.11.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_045",
+      "ref": "4.56.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_047",
+      "ref": "3.15.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_048",
+      "ref": "6.107.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_049",
+      "ref": "5.13.52",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_050",
+      "ref": "4.30.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_051",
+      "ref": "6.74.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_052",
+      "ref": "5.21.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_053",
+      "ref": "2.109.13",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_054",
+      "ref": "2.112.26",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_055",
+      "ref": "2.100.1",
+      "status": "Partially Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": false,
+      "issues": [
+        "Translation mentions 'Bharata' which is absent from Sanskrit verse 2.100.1."
+      ]
+    },
+    {
+      "incidentId": "INC_057",
+      "ref": "1.26.5",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_058",
+      "ref": "6.112.26",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_059",
+      "ref": "4.5.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_060",
+      "ref": "7.53.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_061",
+      "ref": "3.74.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_062",
+      "ref": "2.27.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_063",
+      "ref": "5.11.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_064",
+      "status": "UNAVAILABLE_GAP",
+      "ref": "N/A",
+      "issues": []
+    },
+    {
+      "incidentId": "INC_065",
+      "ref": "4.34.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_066",
+      "ref": "6.112.26",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_067",
+      "ref": "6.17.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_068",
+      "ref": "4.66.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_070",
+      "ref": "5.13.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_071",
+      "status": "UNAVAILABLE_GAP",
+      "ref": "N/A",
+      "issues": []
+    },
+    {
+      "incidentId": "INC_072",
+      "ref": "5.55.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_073",
+      "status": "UNAVAILABLE_GAP",
+      "ref": "N/A",
+      "issues": []
+    },
+    {
+      "incidentId": "INC_074",
+      "status": "UNAVAILABLE_GAP",
+      "ref": "N/A",
+      "issues": []
+    },
+    {
+      "incidentId": "INC_075",
+      "ref": "5.1.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_001",
+      "ref": "1.1.1",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_002",
+      "ref": "1.2.15",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_042",
+      "ref": "1.42.13",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_049",
+      "ref": "1.49.17",
+      "status": "Partially Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": false,
+      "issues": [
+        "Translation mentions 'Ahalya' which is absent from Sanskrit verse 1.49.17."
+      ]
+    },
+    {
+      "incidentId": "EVT_BALA_076",
+      "ref": "1.76.6",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_AYODHYA_109",
+      "ref": "2.109.13",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_ARANYA_051",
+      "ref": "3.50.21",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_YUDDHA_074",
+      "ref": "6.74.32",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_016",
+      "ref": "7.16.26",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_049",
+      "ref": "7.49.10",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_111",
+      "ref": "7.111.11",
+      "status": "Verified",
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "issues": []
+    }
+  ]
+}

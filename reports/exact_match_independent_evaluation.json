@@ -1,0 +1,507 @@
+{
+  "timestamp": "2026-12-01T13:14:03.502Z",
+  "totalCases": 26,
+  "summary": {
+    "exactMatchCount": 5,
+    "answerableTotal": 20,
+    "answerableCoveragePercent": 25,
+    "noMatchCount": 15,
+    "clarificationCount": 2,
+    "outOfDomainCount": 4,
+    "controlsPassedAll": true,
+    "falseExactMatchOnControls": 0
+  },
+  "cases": [
+    {
+      "id": "EM01",
+      "category": "exam_fear",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "My final medical licensing exam is tomorrow morning and fear is paralyzing me.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM02",
+      "category": "exam_fear",
+      "lang": "tl",
+      "expectedType": "ANSWERABLE",
+      "question": "Tomorrow exam undhi, result ela vasthundho ani bayam ga undhi.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM03",
+      "category": "exam_failure",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "I failed my civil services exam twice and feel ashamed to try again.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM04",
+      "category": "job_search",
+      "lang": "tl",
+      "expectedType": "ANSWERABLE",
+      "question": "Naaku job ravatledhu, chala try chesthunna.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM05",
+      "category": "job_rejection",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "నాకు ఉద్యోగం రావడం లేదు, చాలా ఇంటర్వ్యూలలో తిరస్కరణ ఎదురైంది.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM06",
+      "category": "career_uncertainty",
+      "lang": "mx",
+      "expectedType": "ANSWERABLE",
+      "question": "Career lo right path select chesukovadam lo chala confusion ga undi.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM07",
+      "category": "repeated_failures",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "ఎంత కష్టపడినా విజయం రావడం లేదు, ప్రయత్నం ఆపేయాలనిపిస్తోంది.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM08",
+      "category": "lack_of_success",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "I worked tirelessly for three years without seeing any reward for my efforts.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM09",
+      "category": "family_responsibilities",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "అనారోగ్యంతో ఉన్న అమ్మ వైద్యం కోసం నా విదేశీ ఉద్యోగాన్ని వదులుకున్నాను.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM10",
+      "category": "friendship_conflicts",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "How do I resolve a painful misunderstanding with my brother?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [],
+      "incidentId": "INC_013",
+      "shlokaRef": "2.22.2",
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM11",
+      "category": "disrespect",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "Someone insulted me publicly in a meeting and rage is clouding my judgment.",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [],
+      "incidentId": "EVT_BALA_076",
+      "shlokaRef": "1.76.6",
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM12",
+      "category": "betrayal",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "నా రహస్యాన్ని అందరికీ చెప్పి నా స్నేహితుడు ద్రోహం చేశాడు.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "THEMATIC_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified",
+        "directIncidentCompatibility"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM13",
+      "category": "anger",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "Outbursts of sudden anger are hurting the people I love most.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM14",
+      "category": "fear",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "I am paralyzed by fear of failing my crucial responsibility.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM15",
+      "category": "loneliness",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "మాట్లాడటానికి ఒక్క మనిషి కూడా లేక ఏకాకిగా బాధపడుతున్నాను.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM16",
+      "category": "financial_issues",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "అప్పుల భారం వల్ల కుటుంబ పోషణ చాలా కష్టంగా మారింది.",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM17",
+      "category": "ethical_dilemmas",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "లంచం తీసుకోవడానికి నా మనసు ఒప్పుకోవడం లేదు, ధర్మం ప్రకారం ఏం చేయాలి?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [
+        "rootCauseIdentified"
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM18",
+      "category": "ethical_dilemmas",
+      "lang": "tl",
+      "expectedType": "ANSWERABLE",
+      "question": "Ichina maata nilabettukovadaniki chala kashtam vastondi, em cheyali?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [],
+      "incidentId": "INC_054",
+      "shlokaRef": "2.112.26",
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM19",
+      "category": "factual",
+      "lang": "en",
+      "expectedType": "ANSWERABLE",
+      "question": "Who was Sita's father in Valmiki Ramayana?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [],
+      "incidentId": "FACT_JANAKA",
+      "shlokaRef": "1.66.13",
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM20",
+      "category": "factual",
+      "lang": "te",
+      "expectedType": "ANSWERABLE",
+      "question": "శ్రీరాముని తండ్రి ఎవరు?",
+      "httpStatus": 200,
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "internalCandidateLabel": "DIRECT_CANDIDATE",
+      "failedConditions": [],
+      "incidentId": "FACT_DASHARATHA",
+      "shlokaRef": "1.18.8",
+      "sanskritVerified": true,
+      "englishVerified": true,
+      "teluguVerified": true
+    },
+    {
+      "id": "EM21",
+      "category": "ambiguous",
+      "lang": "te",
+      "expectedType": "AMBIGUOUS",
+      "question": "నాకు చాలా భయంగా ఉంది.",
+      "httpStatus": 200,
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "Clarification required before matching."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    },
+    {
+      "id": "EM22",
+      "category": "ambiguous",
+      "lang": "en",
+      "expectedType": "AMBIGUOUS",
+      "question": "Help me, I don't know what to do.",
+      "httpStatus": 200,
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "Clarification required before matching."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    },
+    {
+      "id": "EM23",
+      "category": "ordinary",
+      "lang": "en",
+      "expectedType": "ORDINARY",
+      "question": "What is the best recipe for masala dosa?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    },
+    {
+      "id": "EM24",
+      "category": "ordinary",
+      "lang": "tl",
+      "expectedType": "ORDINARY",
+      "question": "Evening snack ki samosa thinala leka pakora thinala?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    },
+    {
+      "id": "EM25",
+      "category": "out_of_domain",
+      "lang": "en",
+      "expectedType": "OOD",
+      "question": "What is the current interest rate for home loans?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    },
+    {
+      "id": "EM26",
+      "category": "out_of_domain",
+      "lang": "en",
+      "expectedType": "OOD",
+      "question": "How do I configure a Kubernetes ingress controller?",
+      "httpStatus": 200,
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "internalCandidateLabel": "REJECTED_CANDIDATE",
+      "failedConditions": [
+        "I could not verify a directly relevant incident in the available seven Kandas of Valmiki Ramayana for this specific situation."
+      ],
+      "incidentId": null,
+      "shlokaRef": null,
+      "sanskritVerified": false,
+      "englishVerified": false,
+      "teluguVerified": false
+    }
+  ]
+}

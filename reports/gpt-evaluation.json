@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-19T15:39:08.599Z",
+  "totalAnswerEvaluations": 30,
+  "inDomainEvaluations": 25,
+  "groundedResponsesCount": 25,
+  "groundedRate": 1,
+  "outOfDomainHandledCorrectly": 5,
+  "hallucinationRate": 0
+}

@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-03T01:24:49.550Z",
+  "totalSourceFiles": 7,
+  "totalKandas": 7,
+  "totalSargas": 636,
+  "totalShlokasInSourceFiles": 22742,
+  "totalSuccessfullyParsedAndIndexed": 22681,
+  "totalFailedOrMissing": 0,
+  "totalDuplicateRecords": 61,
+  "totalRecordsMissingMetadata": 0,
+  "totalExcludedFromIndexing": 61,
+  "exclusionReason": "Duplicate (sarg, shlok) keys deduplicated at read time in 3_aranyakanda.json and 4_kishkindhakanda.json without modifying original files.",
+  "kandas": [
+    {
+      "kandaNumber": 1,
+      "kandaName": "Bala Kanda",
+      "fileName": "1_balakanda.json",
+      "sha256": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+      "totalRecordsInFile": 2173,
+      "totalSargas": 74,
+      "successfullyParsedAndIndexed": 2173,
+      "duplicateRecordsExcluded": 0,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 0
+    },
+    {
+      "kandaNumber": 2,
+      "kandaName": "Ayodhya Kanda",
+      "fileName": "2_ayodhyakanda.json",
+      "sha256": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+      "totalRecordsInFile": 4307,
+      "totalSargas": 119,
+      "successfullyParsedAndIndexed": 4307,
+      "duplicateRecordsExcluded": 0,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 0
+    },
+    {
+      "kandaNumber": 3,
+      "kandaName": "Aranya Kanda",
+      "fileName": "3_aranyakanda.json",
+      "sha256": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+      "totalRecordsInFile": 2447,
+      "totalSargas": 74,
+      "successfullyParsedAndIndexed": 2421,
+      "duplicateRecordsExcluded": 26,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 26
+    },
+    {
+      "kandaNumber": 4,
+      "kandaName": "Kishkindha Kanda",
+      "fileName": "4_kishkindhakanda.json",
+      "sha256": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+      "totalRecordsInFile": 2369,
+      "totalSargas": 65,
+      "successfullyParsedAndIndexed": 2334,
+      "duplicateRecordsExcluded": 35,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 35
+    },
+    {
+      "kandaNumber": 5,
+      "kandaName": "Sundara Kanda",
+      "fileName": "5_sundarakanda.json",
+      "sha256": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+      "totalRecordsInFile": 2810,
+      "totalSargas": 68,
+      "successfullyParsedAndIndexed": 2810,
+      "duplicateRecordsExcluded": 0,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 0
+    },
+    {
+      "kandaNumber": 6,
+      "kandaName": "Yuddha Kanda",
+      "fileName": "6_yudhhakanda.json",
+      "sha256": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+      "totalRecordsInFile": 5173,
+      "totalSargas": 125,
+      "successfullyParsedAndIndexed": 5173,
+      "duplicateRecordsExcluded": 0,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 0
+    },
+    {
+      "kandaNumber": 7,
+      "kandaName": "Uttara Kanda",
+      "fileName": "7_uttarakanda.json",
+      "sha256": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263",
+      "totalRecordsInFile": 3463,
+      "totalSargas": 111,
+      "successfullyParsedAndIndexed": 3463,
+      "duplicateRecordsExcluded": 0,
+      "missingMetadataExcluded": 0,
+      "totalExcluded": 0
+    }
+  ]
+}

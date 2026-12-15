@@ -1,0 +1,506 @@
+{
+  "total": 50,
+  "allSectionsPopulated": 50,
+  "records": [
+    {
+      "id": "N001",
+      "category": "Exam Panic",
+      "incidentId": "INC_002",
+      "shlokaRef": "5.13.52",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N002",
+      "category": "Exam Failure",
+      "incidentId": "INC_068",
+      "shlokaRef": "4.66.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N003",
+      "category": "Presentation Fear",
+      "incidentId": "INC_036",
+      "shlokaRef": "2.100.58",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N005",
+      "category": "Job Rejection",
+      "incidentId": "INC_005",
+      "shlokaRef": "3.50.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N006",
+      "category": "Job Insecurity",
+      "incidentId": "INC_035",
+      "shlokaRef": "3.37.2",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N007",
+      "category": "Peer Comparison",
+      "incidentId": "INC_021",
+      "shlokaRef": "6.18.3",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N008",
+      "category": "Credit Stealing",
+      "incidentId": "EVT_AYODHYA_109",
+      "shlokaRef": "2.109.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N009",
+      "category": "Public Insult",
+      "incidentId": "INC_035",
+      "shlokaRef": "3.37.2",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N010",
+      "category": "Workplace Ethics",
+      "incidentId": "INC_026",
+      "shlokaRef": "7.49.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N011",
+      "category": "Unappreciated",
+      "incidentId": "INC_070",
+      "shlokaRef": "5.13.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N012",
+      "category": "Team Conflict",
+      "incidentId": "INC_057",
+      "shlokaRef": "1.26.5",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N013",
+      "category": "Burnout",
+      "incidentId": "INC_048",
+      "shlokaRef": "6.107.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N014",
+      "category": "Fear of Failure",
+      "incidentId": "INC_048",
+      "shlokaRef": "6.107.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N015",
+      "category": "Impostor Syndrome",
+      "incidentId": "EVT_BALA_042",
+      "shlokaRef": "1.42.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N016",
+      "category": "Repeated Effort",
+      "incidentId": "INC_049",
+      "shlokaRef": "5.13.52",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N017",
+      "category": "Moral Choice",
+      "incidentId": "EVT_BALA_042",
+      "shlokaRef": "1.42.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N018",
+      "category": "Bribe Temptation",
+      "incidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N019",
+      "category": "Patience",
+      "incidentId": "INC_048",
+      "shlokaRef": "6.107.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N020",
+      "category": "Criticism",
+      "incidentId": "INC_035",
+      "shlokaRef": "3.37.2",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N021",
+      "category": "Father Conflict",
+      "incidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N022",
+      "category": "Family Duty",
+      "incidentId": "INC_013",
+      "shlokaRef": "2.22.2",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N023",
+      "category": "Family Dispute",
+      "incidentId": "INC_053",
+      "shlokaRef": "2.109.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N024",
+      "category": "Betrayal",
+      "incidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N025",
+      "category": "Friends Ignoring",
+      "incidentId": "INC_026",
+      "shlokaRef": "7.49.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N026",
+      "category": "Loneliness",
+      "incidentId": "INC_070",
+      "shlokaRef": "5.13.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N028",
+      "category": "Anger",
+      "incidentId": "INC_034",
+      "shlokaRef": "7.68.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N029",
+      "category": "Injustice Anger",
+      "incidentId": "INC_042",
+      "shlokaRef": "2.22.3",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N030",
+      "category": "Guilt",
+      "incidentId": "INC_053",
+      "shlokaRef": "2.109.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N031",
+      "category": "Past Regret",
+      "incidentId": "INC_026",
+      "shlokaRef": "7.49.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N032",
+      "category": "Grief",
+      "incidentId": "INC_046",
+      "shlokaRef": "4.1.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N033",
+      "category": "Debt",
+      "incidentId": "INC_002",
+      "shlokaRef": "5.13.52",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N034",
+      "category": "Rebuilding Trust",
+      "incidentId": "INC_052",
+      "shlokaRef": "5.21.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N035",
+      "category": "Company",
+      "incidentId": "INC_024",
+      "shlokaRef": "3.46.32",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N036",
+      "category": "Self-Discipline",
+      "incidentId": "INC_070",
+      "shlokaRef": "5.13.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N037",
+      "category": "Forgiveness",
+      "incidentId": "INC_016",
+      "shlokaRef": "2.27.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N038",
+      "category": "Keeping Promises",
+      "incidentId": "INC_025",
+      "shlokaRef": "4.5.18",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N039",
+      "category": "Ego",
+      "incidentId": "INC_075",
+      "shlokaRef": "5.1.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N041",
+      "category": "Respecting Elders",
+      "incidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N043",
+      "category": "Conflicting Duties",
+      "incidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N044",
+      "category": "Social Pressure",
+      "incidentId": "EVT_BALA_042",
+      "shlokaRef": "1.42.13",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N045",
+      "category": "Setback Recovery",
+      "incidentId": "INC_051",
+      "shlokaRef": "6.74.1",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N046",
+      "category": "Caregiver",
+      "incidentId": "INC_011",
+      "shlokaRef": "2.100.15",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N047",
+      "category": "Peer Envy",
+      "incidentId": "INC_057",
+      "shlokaRef": "1.26.5",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N048",
+      "category": "Unfair Blame",
+      "incidentId": "EVT_BALA_002",
+      "shlokaRef": "1.2.15",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N049",
+      "category": "Career Change",
+      "incidentId": "INC_002",
+      "shlokaRef": "5.13.52",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N050",
+      "category": "Multi-Emotion",
+      "incidentId": "INC_022",
+      "shlokaRef": "4.5.17",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N051",
+      "category": "Exam Fear",
+      "incidentId": "INC_004",
+      "shlokaRef": "5.13.58",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N052",
+      "category": "Job Rejection",
+      "incidentId": "EVT_YUDDHA_074",
+      "shlokaRef": "6.74.32",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N054",
+      "category": "Anger",
+      "incidentId": "INC_042",
+      "shlokaRef": "2.22.3",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    },
+    {
+      "id": "N055",
+      "category": "Betrayal",
+      "incidentId": "INC_024",
+      "shlokaRef": "3.46.32",
+      "allSectionsPopulated": true,
+      "scripturalMessagePresent": true,
+      "separationNoticePresent": true,
+      "verificationStatus": "Verified"
+    }
+  ]
+}

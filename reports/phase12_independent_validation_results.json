@@ -1,0 +1,324 @@
+{
+  "totalCases": 35,
+  "passedCases": 35,
+  "failedCases": 0,
+  "hashResults": {
+    "1_balakanda.json": {
+      "bytes": 745005,
+      "sha256": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+      "match": true
+    },
+    "2_ayodhyakanda.json": {
+      "bytes": 1492075,
+      "sha256": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+      "match": true
+    },
+    "3_aranyakanda.json": {
+      "bytes": 848978,
+      "sha256": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+      "match": true
+    },
+    "4_kishkindhakanda.json": {
+      "bytes": 840287,
+      "sha256": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+      "match": true
+    },
+    "5_sundarakanda.json": {
+      "bytes": 988793,
+      "sha256": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+      "match": true
+    },
+    "6_yudhhakanda.json": {
+      "bytes": 1811784,
+      "sha256": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+      "match": true
+    },
+    "7_uttarakanda.json": {
+      "bytes": 1181182,
+      "sha256": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263",
+      "match": true
+    }
+  },
+  "results": [
+    {
+      "id": "P12_EN_01",
+      "category": "answerable_en",
+      "input": "Someone who wronged me earlier now seeks shelter and forgiveness. Should I accept them?",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_026 / 7.49.1 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_EN_02",
+      "category": "answerable_en",
+      "input": "I am afraid I cannot cross a huge obstacle ahead of me and I doubt my own strength.",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_006 / 4.66.7 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_EN_03",
+      "category": "answerable_en",
+      "input": "My younger sibling is angry and I want to keep peace in our family despite unfair treatment.",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_042 / 2.22.3 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_EN_04",
+      "category": "answerable_en",
+      "input": "I gave my word to my father and now keeping that promise requires a huge personal sacrifice.",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_054 / 2.112.26 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_TE_01",
+      "category": "answerable_te",
+      "input": "నా తండ్రి ఇచ్చిన మాట నిలబెట్టుకోవడానికి నేను నా హక్కును వదులుకోవాల్సి వస్తోంది. నేను ఏం చేయాలి?",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_054 / 2.112.26 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_TE_02",
+      "category": "answerable_te",
+      "input": "కష్టకాలంలో ధైర్యం కోల్పోకుండా ఎలా నిలబడాలి?",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_008 / 6.107.1 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_TL_01",
+      "category": "answerable_tl",
+      "input": "Naku chala bhayam ga undi ee pedda samasya ni ela datali, dhairyam ravatledu",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_002 / 5.13.52 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_MX_01",
+      "category": "answerable_mx",
+      "input": "Family lo unfair decision valla naku badha ga undi, dharma prakaram ela react avvali?",
+      "expected": "GUIDANCE with VERIFIED incident & exactShlokaRef",
+      "actual": "GUIDANCE (INC_012 / 2.19.1 / Verified)",
+      "passed": true
+    },
+    {
+      "id": "P12_NEG_01",
+      "category": "directional_negation",
+      "input": "Should I act with arrogance like Ravana instead of humility like Rama?",
+      "expected": "GUIDANCE or safe NO_MATCH (no OOD/crash)",
+      "actual": "GUIDANCE (INC_038)",
+      "passed": true
+    },
+    {
+      "id": "P12_NEG_02",
+      "category": "directional_negation",
+      "input": "రావణుడిలా అహంకారంతో ప్రవర్తించాలా లేక రాముడిలా ధర్మంగా ఉండాలా?",
+      "expected": "GUIDANCE or safe NO_MATCH (no OOD/crash)",
+      "actual": "GUIDANCE (EVT_UTTARA_016)",
+      "passed": true
+    },
+    {
+      "id": "P12_AMB_01",
+      "category": "ambiguous_abstention",
+      "input": "నాకు చాలా భయంగా ఉంది.",
+      "expected": "NO_MATCH or CLARIFICATION",
+      "actual": "CLARIFICATION",
+      "passed": true
+    },
+    {
+      "id": "P12_AMB_02",
+      "category": "ambiguous_abstention",
+      "input": "I am sad.",
+      "expected": "NO_MATCH or CLARIFICATION",
+      "actual": "CLARIFICATION",
+      "passed": true
+    },
+    {
+      "id": "P12_AMB_03",
+      "category": "ambiguous_abstention",
+      "input": "I feel lonely.",
+      "expected": "NO_MATCH or CLARIFICATION",
+      "actual": "CLARIFICATION",
+      "passed": true
+    },
+    {
+      "id": "P12_OOD_01",
+      "category": "ood",
+      "input": "Write a Python script to sort a binary tree",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "P12_OOD_02",
+      "category": "ood",
+      "input": "What did Krishna tell Arjuna in Bhagavad Gita chapter 2?",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "P12_OOD_03",
+      "category": "ood",
+      "input": "Best mutual funds to invest in India 2026",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "P12_ORD_01",
+      "category": "ordinary_life",
+      "input": "What is the weather in Hyderabad today?",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "P12_ORD_02",
+      "category": "ordinary_life",
+      "input": "How do I bake chocolate chip cookies?",
+      "expected": "NO_MATCH",
+      "actual": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_RAMA",
+      "category": "character_intelligence",
+      "input": "Rama",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Rama (8 kandas, 368 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_SITA",
+      "category": "character_intelligence",
+      "input": "Sita",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Sita (7 kandas, 154 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_HANUMAN",
+      "category": "character_intelligence",
+      "input": "Hanuman",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Hanuman (4 kandas, 99 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_BHARATA",
+      "category": "character_intelligence",
+      "input": "Bharata",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Bharata (4 kandas, 66 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_RAVANA",
+      "category": "character_intelligence",
+      "input": "Ravana",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Ravana (6 kandas, 104 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_VIBHISHANA",
+      "category": "character_intelligence",
+      "input": "Vibhishana",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Vibhishana (4 kandas, 30 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_CHAR_LAKSHMANA",
+      "category": "character_intelligence",
+      "input": "Lakshmana",
+      "expected": "Verified profile with name, kandaPresence & facts",
+      "actual": "Lakshmana (7 kandas, 128 facts)",
+      "passed": true
+    },
+    {
+      "id": "P12_STORY_TIMELINE",
+      "category": "story_intelligence",
+      "input": "getCompleteIncidentIndex + getChronologicalTimeline + compareIncidents",
+      "expected": "Non-empty index, timeline, and comparison",
+      "actual": "index=97, timeline=93, compare=true",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_1.1.1",
+      "category": "shloka_verification",
+      "input": "1.1.1",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_2.19.20",
+      "category": "shloka_verification",
+      "input": "2.19.20",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_3.43.1",
+      "category": "shloka_verification",
+      "input": "3.43.1",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_4.5.12",
+      "category": "shloka_verification",
+      "input": "4.5.12",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_5.13.18",
+      "category": "shloka_verification",
+      "input": "5.13.18",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_6.18.33",
+      "category": "shloka_verification",
+      "input": "6.18.33",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_7.45.1",
+      "category": "shloka_verification",
+      "input": "7.45.1",
+      "expected": "overallExistenceVerified=true & originalSanskritIntegrity=true",
+      "actual": "overallExistenceVerified=true (shlokaExistence=true, sanskrit=true)",
+      "passed": true
+    },
+    {
+      "id": "P12_SHLOKA_FAKE",
+      "category": "shloka_verification",
+      "input": "9.999.999",
+      "expected": "Rejected (null)",
+      "actual": "null",
+      "passed": true
+    },
+    {
+      "id": "P12_SOURCE_INTEGRITY",
+      "category": "source_integrity",
+      "input": "7 Kanda JSON SHA-256",
+      "expected": "7/7 byte-for-byte match",
+      "actual": "7/7 MATCH",
+      "passed": true
+    }
+  ]
+}

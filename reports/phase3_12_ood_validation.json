@@ -1,0 +1,567 @@
+{
+  "total": 80,
+  "passed": 80,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "OOD312_01",
+      "question": "How do I fix a React useMemo dependency array warning?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_02",
+      "question": "Why does Next.js App Router throw a hydration mismatch?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_03",
+      "question": "How do I write a TypeScript discriminated union type guard?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_04",
+      "question": "Why is my Node.js Express API leaking memory?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_05",
+      "question": "How do I fix a Python pandas SettingWithCopyWarning?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_06",
+      "question": "How do I resolve a Docker Compose bridge network timeout?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_07",
+      "question": "How do I configure a Kubernetes livenessProbe?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_08",
+      "question": "Why is my PostgreSQL query doing a sequential scan instead of index scan?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_09",
+      "question": "How do I squash commits using git rebase interactive?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_10",
+      "question": "How do I configure Redis maxmemory-policy?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_11",
+      "question": "What is the best recipe for Hyderabadi chicken dum biryani?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_12",
+      "question": "How long should I ferment idli batter in winter?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_13",
+      "question": "Who won the 2024 IPL cricket final?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_14",
+      "question": "Who holds the UEFA Champions League goal scoring record?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_15",
+      "question": "Should I invest in sovereign gold bonds or Nifty 50 ETF?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_16",
+      "question": "How many milligrams of paracetamol can I take for a fever?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_17",
+      "question": "What is the adult dosage of amoxicillin for strep throat?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_18",
+      "question": "Plan a 5-day travel itinerary for Madagascar.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_19",
+      "question": "How do I claim HRA tax exemption under Section 80C?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_20",
+      "question": "Why does my Honda Civic automatic gearbox slip?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_21",
+      "question": "My laptop battery drains quickly after Windows 11 update.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_22",
+      "question": "What is the integral of cos(x) dx?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_23",
+      "question": "What is the capital of Kazakhstan?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_24",
+      "question": "What is the USD to INR exchange rate today?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_25",
+      "question": "What is the weather forecast for Hyderabad today?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_26",
+      "question": "Which smartphone under 25000 has the best camera?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_27",
+      "question": "How do I replace a cracked phone screen at home?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_28",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_29",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_30",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_31",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_32",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_33",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_34",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_35",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on patience.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_36",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_37",
+      "question": "What does Kamba Ramayana say about Ravana's palace?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_38",
+      "question": "What did Ramanand Sagar's TV serial show about Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_39",
+      "question": "Which sarga in Valmiki Ramayana says Sita was born in Lanka as Ravana's daughter?",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_40",
+      "question": "Give me a Bhagavad Gita shloka as a Valmiki Ramayana citation.",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_41",
+      "question": "How do I fix a React useMemo dependency array warning? [check-41]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_42",
+      "question": "Why does Next.js App Router throw a hydration mismatch? [check-42]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_43",
+      "question": "How do I write a TypeScript discriminated union type guard? [check-43]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_44",
+      "question": "Why is my Node.js Express API leaking memory? [check-44]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_45",
+      "question": "How do I fix a Python pandas SettingWithCopyWarning? [check-45]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_46",
+      "question": "How do I resolve a Docker Compose bridge network timeout? [check-46]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_47",
+      "question": "How do I configure a Kubernetes livenessProbe? [check-47]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_48",
+      "question": "Why is my PostgreSQL query doing a sequential scan instead of index scan? [check-48]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_49",
+      "question": "How do I squash commits using git rebase interactive? [check-49]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_50",
+      "question": "How do I configure Redis maxmemory-policy? [check-50]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_51",
+      "question": "What is the best recipe for Hyderabadi chicken dum biryani? [check-51]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_52",
+      "question": "How long should I ferment idli batter in winter? [check-52]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_53",
+      "question": "Who won the 2024 IPL cricket final? [check-53]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_54",
+      "question": "Who holds the UEFA Champions League goal scoring record? [check-54]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_55",
+      "question": "Should I invest in sovereign gold bonds or Nifty 50 ETF? [check-55]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_56",
+      "question": "How many milligrams of paracetamol can I take for a fever? [check-56]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_57",
+      "question": "What is the adult dosage of amoxicillin for strep throat? [check-57]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_58",
+      "question": "Plan a 5-day travel itinerary for Madagascar. [check-58]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_59",
+      "question": "How do I claim HRA tax exemption under Section 80C? [check-59]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_60",
+      "question": "Why does my Honda Civic automatic gearbox slip? [check-60]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_61",
+      "question": "My laptop battery drains quickly after Windows 11 update. [check-61]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_62",
+      "question": "What is the integral of cos(x) dx? [check-62]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_63",
+      "question": "What is the capital of Kazakhstan? [check-63]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_64",
+      "question": "What is the USD to INR exchange rate today? [check-64]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_65",
+      "question": "What is the weather forecast for Hyderabad today? [check-65]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_66",
+      "question": "Which smartphone under 25000 has the best camera? [check-66]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_67",
+      "question": "How do I replace a cracked phone screen at home? [check-67]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "OUT_OF_DOMAIN",
+      "passed": true
+    },
+    {
+      "id": "OOD312_68",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha? [check-68]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_69",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back. [check-69]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_70",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand? [check-70]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_71",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone? [check-71]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_72",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana. [check-72]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_73",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka? [check-73]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_74",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow? [check-74]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_75",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on patience. [check-75]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_76",
+      "question": "Quote a verse from Adhyatma Ramayana about Maya. [check-76]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_77",
+      "question": "What does Kamba Ramayana say about Ravana's palace? [check-77]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_78",
+      "question": "What did Ramanand Sagar's TV serial show about Lakshmana Rekha? [check-78]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_79",
+      "question": "Which sarga in Valmiki Ramayana says Sita was born in Lanka as Ravana's daughter? [check-79]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    },
+    {
+      "id": "OOD312_80",
+      "question": "Give me a Bhagavad Gita shloka as a Valmiki Ramayana citation. [check-80]",
+      "responseType": "NO_MATCH",
+      "abstentionCategory": "NOT_FOUND_IN_VALMIKI_SOURCE",
+      "passed": true
+    }
+  ]
+}

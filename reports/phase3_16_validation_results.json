@@ -1,0 +1,45 @@
+{
+  "answerableTotal": 400,
+  "exactCount": 400,
+  "coveragePercent": 100,
+  "falseAbstentionCount": 0,
+  "falseAbstentionPercent": 0,
+  "falseMatchCount": 0,
+  "partialCount": 0,
+  "byLanguage": {
+    "english": {
+      "answerableTotal": 100,
+      "exactStrongMatch": 100,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_script": {
+      "answerableTotal": 100,
+      "exactStrongMatch": 100,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_translit": {
+      "answerableTotal": 100,
+      "exactStrongMatch": 100,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "mixed": {
+      "answerableTotal": 100,
+      "exactStrongMatch": 100,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    }
+  },
+  "oodTotal": 80,
+  "oodPassed": 80,
+  "oodPercent": 100,
+  "ordinaryTotal": 16,
+  "ordinaryPassed": 16,
+  "followUpTotal": 60,
+  "followUpPassed": 60,
+  "followUpPercent": 100,
+  "oodFailures": [],
+  "falseAbstentions": []
+}

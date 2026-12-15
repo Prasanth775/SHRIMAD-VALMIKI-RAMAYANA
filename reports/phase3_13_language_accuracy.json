@@ -1,0 +1,31 @@
+{
+  "overallCoveragePercent": 97.4,
+  "exactCount": 370,
+  "answerableTotal": 380,
+  "byLanguage": {
+    "english": {
+      "answerableTotal": 95,
+      "exactStrongMatch": 95,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_script": {
+      "answerableTotal": 95,
+      "exactStrongMatch": 95,
+      "falseAbstention": 0,
+      "coveragePercent": 100
+    },
+    "telugu_translit": {
+      "answerableTotal": 95,
+      "exactStrongMatch": 90,
+      "falseAbstention": 5,
+      "coveragePercent": 94.7
+    },
+    "mixed": {
+      "answerableTotal": 95,
+      "exactStrongMatch": 90,
+      "falseAbstention": 5,
+      "coveragePercent": 94.7
+    }
+  }
+}

@@ -1,0 +1,2199 @@
+{
+  "auditDate": "2026-11-30",
+  "categoriesSummary": {
+    "total": 75,
+    "verified": 34,
+    "verifiedWithWarnings": 36,
+    "unavailableGap": 5,
+    "failed": 0
+  },
+  "incidentsSummary": {
+    "total": 78,
+    "verified": 70,
+    "partial": 2,
+    "unavailable": 5,
+    "failed": 1,
+    "duplicateRefsCount": 8
+  },
+  "duplicateRefs": [
+    {
+      "ref": "4.66.7",
+      "incidentIds": [
+        "INC_001",
+        "INC_006"
+      ]
+    },
+    {
+      "ref": "5.13.52",
+      "incidentIds": [
+        "INC_002",
+        "INC_049"
+      ]
+    },
+    {
+      "ref": "6.107.1",
+      "incidentIds": [
+        "INC_008",
+        "INC_048"
+      ]
+    },
+    {
+      "ref": "2.27.1",
+      "incidentIds": [
+        "INC_016",
+        "INC_062"
+      ]
+    },
+    {
+      "ref": "4.30.1",
+      "incidentIds": [
+        "INC_027",
+        "INC_050"
+      ]
+    },
+    {
+      "ref": "4.1.1",
+      "incidentIds": [
+        "INC_040",
+        "INC_046"
+      ]
+    },
+    {
+      "ref": "5.11.1",
+      "incidentIds": [
+        "INC_044",
+        "INC_063",
+        "INC_069"
+      ]
+    },
+    {
+      "ref": "6.112.26",
+      "incidentIds": [
+        "INC_058",
+        "INC_066"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "categoryId": "CAT_001",
+      "categoryName": "Lack of self-confidence",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_001",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "ref": "4.66.7",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_002",
+      "categoryName": "Fear of failure",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.52",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_003",
+      "categoryName": "Fear of difficult situations",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_003",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.18",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_004",
+      "categoryName": "Fear of uncertainty",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_004",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.58",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_005",
+      "categoryName": "Lack of courage",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_005",
+      "kanda": "Aranya Kanda",
+      "sarga": "50",
+      "ref": "3.50.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_006",
+      "categoryName": "Self-doubt",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_006",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "ref": "4.66.7",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_007",
+      "categoryName": "Overcoming hesitation",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_007",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_008",
+      "categoryName": "Finding inner strength",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_008",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "ref": "6.107.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_009",
+      "categoryName": "Facing challenges",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_009",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.25",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_010",
+      "categoryName": "Developing mental strength",
+      "groupName": "Self-confidence, Fear and Courage",
+      "status": "VERIFIED",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "ref": "1.22.12",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_011",
+      "categoryName": "Family responsibilities",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.15",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_012",
+      "categoryName": "Respecting parents",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_012",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "ref": "2.19.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_013",
+      "categoryName": "Relationship with siblings",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.2",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_014",
+      "categoryName": "Family misunderstandings",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_014",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "14",
+      "ref": "4.14.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_015",
+      "categoryName": "Family conflicts",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_015",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "73",
+      "ref": "2.73.28",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_016",
+      "categoryName": "Balancing personal wishes and family duties",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "ref": "2.27.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_017",
+      "categoryName": "Responsibility towards children",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "UNAVAILABLE_GAP",
+      "incidentId": "INC_017",
+      "ref": null,
+      "issues": [
+        "Marked as Uncovered Gap — no reliable Valmiki Ramayana incident mapped."
+      ]
+    },
+    {
+      "categoryId": "CAT_018",
+      "categoryName": "Family loyalty",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_018",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "31",
+      "ref": "2.31.2",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_019",
+      "categoryName": "Difficult family decisions",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "ref": "2.19.22",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_020",
+      "categoryName": "Maintaining family relationships",
+      "groupName": "Family Relationships and Responsibilities",
+      "status": "VERIFIED",
+      "incidentId": "INC_020",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "ref": "2.112.21",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_021",
+      "categoryName": "Choosing good friends",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED",
+      "incidentId": "INC_021",
+      "kanda": "Yuddha Kanda",
+      "sarga": "18",
+      "ref": "6.18.3",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_022",
+      "categoryName": "Building trust",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED",
+      "incidentId": "INC_022",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.17",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_023",
+      "categoryName": "Broken trust",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED",
+      "incidentId": "INC_023",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "ref": "3.46.34",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_024",
+      "categoryName": "Betrayal by friends",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "ref": "3.46.32",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_025",
+      "categoryName": "Loyalty in friendship",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED",
+      "incidentId": "INC_025",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.18",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_026",
+      "categoryName": "Helping friends during difficulties",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_026",
+      "kanda": "Uttara Kanda",
+      "sarga": "49",
+      "ref": "7.49.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_027",
+      "categoryName": "Friendship and responsibility",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_027",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "ref": "4.30.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_028",
+      "categoryName": "Understanding people's intentions",
+      "groupName": "Friendship, Trust and Betrayal",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_028",
+      "kanda": "Aranya Kanda",
+      "sarga": "43",
+      "ref": "3.43.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_029",
+      "categoryName": "Leadership qualities",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_029",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.22",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_030",
+      "categoryName": "Decision-making under pressure",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_030",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "ref": "4.18.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_031",
+      "categoryName": "Taking responsibility",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.48",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_032",
+      "categoryName": "Managing a team",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_032",
+      "kanda": "Yuddha Kanda",
+      "sarga": "22",
+      "ref": "6.22.45",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_033",
+      "categoryName": "Choosing the right advisors",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_033",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.24",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_034",
+      "categoryName": "Strategic thinking",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_034",
+      "kanda": "Uttara Kanda",
+      "sarga": "68",
+      "ref": "7.68.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_035",
+      "categoryName": "Handling criticism as a leader",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "ref": "3.37.2",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_036",
+      "categoryName": "Responsible use of authority",
+      "groupName": "Leadership and Decision-Making",
+      "status": "VERIFIED",
+      "incidentId": "INC_036",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.58",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_037",
+      "categoryName": "Controlling anger",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED",
+      "incidentId": "INC_037",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.5",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_038",
+      "categoryName": "Overcoming ego",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_038",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "ref": "3.37.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_039",
+      "categoryName": "Managing jealousy",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_039",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "7",
+      "ref": "2.7.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_040",
+      "categoryName": "Handling sadness",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_040",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "ref": "4.1.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_041",
+      "categoryName": "Emotional balance",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED",
+      "incidentId": "INC_041",
+      "kanda": "Bala Kanda",
+      "sarga": "76",
+      "ref": "1.76.7",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_042",
+      "categoryName": "Managing frustration",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.3",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_043",
+      "categoryName": "Controlling impulsive decisions",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_043",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "63",
+      "ref": "2.63.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_044",
+      "categoryName": "Developing patience",
+      "groupName": "Anger, Ego and Emotional Control",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_044",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "ref": "5.11.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_045",
+      "categoryName": "Overcoming failure",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_045",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "56",
+      "ref": "4.56.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_046",
+      "categoryName": "Handling unexpected loss",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_046",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "ref": "4.1.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_047",
+      "categoryName": "Dealing with difficult circumstances",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_047",
+      "kanda": "Aranya Kanda",
+      "sarga": "15",
+      "ref": "3.15.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_048",
+      "categoryName": "Remaining hopeful",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "ref": "6.107.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_049",
+      "categoryName": "Perseverance",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED",
+      "incidentId": "INC_049",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.52",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_050",
+      "categoryName": "Coping with disappointment",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "ref": "4.30.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_051",
+      "categoryName": "Recovering from setbacks",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_051",
+      "kanda": "Yuddha Kanda",
+      "sarga": "74",
+      "ref": "6.74.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_052",
+      "categoryName": "Staying determined during hardship",
+      "groupName": "Difficulties, Failures and Resilience",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_052",
+      "kanda": "Sundara Kanda",
+      "sarga": "21",
+      "ref": "5.21.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_053",
+      "categoryName": "Speaking the truth",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED",
+      "incidentId": "INC_053",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "109",
+      "ref": "2.109.13",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_054",
+      "categoryName": "Keeping promises",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED",
+      "incidentId": "INC_054",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "ref": "2.112.26",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_055",
+      "categoryName": "Understanding responsibility and duty",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_055",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_056",
+      "categoryName": "Choosing between right and wrong",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED",
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "ref": "4.18.18",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_057",
+      "categoryName": "Acting ethically under pressure",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.5",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_058",
+      "categoryName": "Justice and fairness",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED",
+      "incidentId": "INC_058",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "ref": "6.112.26",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_059",
+      "categoryName": "Honoring commitments",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_059",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_060",
+      "categoryName": "Understanding consequences of actions",
+      "groupName": "Ethics, Truth and Dharma",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_060",
+      "kanda": "Uttara Kanda",
+      "sarga": "53",
+      "ref": "7.53.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_061",
+      "categoryName": "Respecting others",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_061",
+      "kanda": "Aranya Kanda",
+      "sarga": "74",
+      "ref": "3.74.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_062",
+      "categoryName": "Loyalty in relationships",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_062",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "ref": "2.27.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_063",
+      "categoryName": "Maintaining healthy boundaries",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_063",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "ref": "5.11.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_064",
+      "categoryName": "Understanding different perspectives",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "UNAVAILABLE_GAP",
+      "incidentId": "INC_064",
+      "ref": null,
+      "issues": [
+        "Marked as Uncovered Gap — no reliable Valmiki Ramayana incident mapped."
+      ]
+    },
+    {
+      "categoryId": "CAT_065",
+      "categoryName": "Handling relationship conflicts",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_065",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "34",
+      "ref": "4.34.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_066",
+      "categoryName": "Respecting individual dignity",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED",
+      "incidentId": "INC_066",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "ref": "6.112.26",
+      "sanskritInJson": true,
+      "issues": []
+    },
+    {
+      "categoryId": "CAT_067",
+      "categoryName": "Balancing loyalty and personal judgment",
+      "groupName": "Relationships, Respect and Loyalty",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_067",
+      "kanda": "Yuddha Kanda",
+      "sarga": "17",
+      "ref": "6.17.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_068",
+      "categoryName": "Finding purpose in life",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_068",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "ref": "4.66.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_069",
+      "categoryName": "Self-discipline",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_069",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "ref": "5.11.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_070",
+      "categoryName": "Consistency in effort",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_070",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_071",
+      "categoryName": "Personal development",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "UNAVAILABLE_GAP",
+      "incidentId": "INC_071",
+      "ref": null,
+      "issues": [
+        "Marked as Uncovered Gap — no reliable Valmiki Ramayana incident mapped."
+      ]
+    },
+    {
+      "categoryId": "CAT_072",
+      "categoryName": "Learning from mistakes",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_072",
+      "kanda": "Sundara Kanda",
+      "sarga": "55",
+      "ref": "5.55.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    },
+    {
+      "categoryId": "CAT_073",
+      "categoryName": "Developing wisdom",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "UNAVAILABLE_GAP",
+      "incidentId": "INC_073",
+      "ref": null,
+      "issues": [
+        "Marked as Uncovered Gap — no reliable Valmiki Ramayana incident mapped."
+      ]
+    },
+    {
+      "categoryId": "CAT_074",
+      "categoryName": "Time and responsibility management",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "UNAVAILABLE_GAP",
+      "incidentId": "INC_074",
+      "ref": null,
+      "issues": [
+        "Marked as Uncovered Gap — no reliable Valmiki Ramayana incident mapped."
+      ]
+    },
+    {
+      "categoryId": "CAT_075",
+      "categoryName": "Making meaningful life choices",
+      "groupName": "Purpose, Discipline and Personal Growth",
+      "status": "VERIFIED_WITH_WARNINGS",
+      "incidentId": "INC_075",
+      "kanda": "Sundara Kanda",
+      "sarga": "1",
+      "ref": "5.1.1",
+      "sanskritInJson": true,
+      "issues": [
+        "Cites opening verse .1 of Sarga (narrative transition risk)"
+      ]
+    }
+  ],
+  "incidents": [
+    {
+      "incidentId": "INC_006",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "ref": "4.66.7",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.52",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_004",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.58",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_005",
+      "kanda": "Aranya Kanda",
+      "sarga": "50",
+      "ref": "3.50.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_007",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_008",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "ref": "6.107.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_009",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.25",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "sarga": "22",
+      "ref": "1.22.12",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.15",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_012",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "ref": "2.19.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.2",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_014",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "14",
+      "ref": "4.14.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_020",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "ref": "2.112.21",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "ref": "2.27.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_017",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "ref": "Uncovered Gap",
+      "status": "UNAVAILABLE",
+      "issues": [
+        "Gap category without canonical Valmiki verse."
+      ]
+    },
+    {
+      "incidentId": "INC_018",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "31",
+      "ref": "2.31.2",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "19",
+      "ref": "2.19.22",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_021",
+      "kanda": "Yuddha Kanda",
+      "sarga": "18",
+      "ref": "6.18.3",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_022",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.17",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "sarga": "46",
+      "ref": "3.46.32",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_025",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.18",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_026",
+      "kanda": "Uttara Kanda",
+      "sarga": "49",
+      "ref": "7.49.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_027",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "ref": "4.30.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_028",
+      "kanda": "Aranya Kanda",
+      "sarga": "43",
+      "ref": "3.43.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_031",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.48",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_056",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "18",
+      "ref": "4.18.18",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_032",
+      "kanda": "Yuddha Kanda",
+      "sarga": "22",
+      "ref": "6.22.45",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_033",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.24",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_034",
+      "kanda": "Uttara Kanda",
+      "sarga": "68",
+      "ref": "7.68.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "ref": "3.37.2",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_036",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.58",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_037",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.5",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_038",
+      "kanda": "Aranya Kanda",
+      "sarga": "37",
+      "ref": "3.37.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_039",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "7",
+      "ref": "2.7.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_046",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "1",
+      "ref": "4.1.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_041",
+      "kanda": "Bala Kanda",
+      "sarga": "76",
+      "ref": "1.76.7",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "22",
+      "ref": "2.22.3",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_043",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "63",
+      "ref": "2.63.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_069",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "ref": "5.11.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_045",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "56",
+      "ref": "4.56.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_047",
+      "kanda": "Aranya Kanda",
+      "sarga": "15",
+      "ref": "3.15.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "sarga": "107",
+      "ref": "6.107.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_049",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.52",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "30",
+      "ref": "4.30.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_051",
+      "kanda": "Yuddha Kanda",
+      "sarga": "74",
+      "ref": "6.74.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_052",
+      "kanda": "Sundara Kanda",
+      "sarga": "21",
+      "ref": "5.21.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_053",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "109",
+      "ref": "2.109.13",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_054",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "112",
+      "ref": "2.112.26",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_055",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "100",
+      "ref": "2.100.1",
+      "status": "PARTIAL",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": false,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": [
+        "Translation mentions 'Bharata' which is absent from Sanskrit verse 2.100.1."
+      ]
+    },
+    {
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "sarga": "26",
+      "ref": "1.26.5",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_058",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "ref": "6.112.26",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_059",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "5",
+      "ref": "4.5.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_060",
+      "kanda": "Uttara Kanda",
+      "sarga": "53",
+      "ref": "7.53.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_061",
+      "kanda": "Aranya Kanda",
+      "sarga": "74",
+      "ref": "3.74.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_062",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "27",
+      "ref": "2.27.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_063",
+      "kanda": "Sundara Kanda",
+      "sarga": "11",
+      "ref": "5.11.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_064",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "ref": "Uncovered Gap",
+      "status": "UNAVAILABLE",
+      "issues": [
+        "Gap category without canonical Valmiki verse."
+      ]
+    },
+    {
+      "incidentId": "INC_065",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "34",
+      "ref": "4.34.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_066",
+      "kanda": "Yuddha Kanda",
+      "sarga": "112",
+      "ref": "6.112.26",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_067",
+      "kanda": "Yuddha Kanda",
+      "sarga": "17",
+      "ref": "6.17.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_068",
+      "kanda": "Kishkindha Kanda",
+      "sarga": "66",
+      "ref": "4.66.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_070",
+      "kanda": "Sundara Kanda",
+      "sarga": "13",
+      "ref": "5.13.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_071",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "ref": "Uncovered Gap",
+      "status": "UNAVAILABLE",
+      "issues": [
+        "Gap category without canonical Valmiki verse."
+      ]
+    },
+    {
+      "incidentId": "INC_072",
+      "kanda": "Sundara Kanda",
+      "sarga": "55",
+      "ref": "5.55.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "INC_073",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "ref": "Uncovered Gap",
+      "status": "UNAVAILABLE",
+      "issues": [
+        "Gap category without canonical Valmiki verse."
+      ]
+    },
+    {
+      "incidentId": "INC_074",
+      "kanda": "Uncovered Gap",
+      "sarga": "N/A",
+      "ref": "Uncovered Gap",
+      "status": "UNAVAILABLE",
+      "issues": [
+        "Gap category without canonical Valmiki verse."
+      ]
+    },
+    {
+      "incidentId": "INC_075",
+      "kanda": "Sundara Kanda",
+      "sarga": "1",
+      "ref": "5.1.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_001",
+      "kanda": "Bala Kanda",
+      "sarga": "1",
+      "ref": "1.1.1",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_002",
+      "kanda": "Bala Kanda",
+      "sarga": "2",
+      "ref": "1.2.15",
+      "status": "FAILED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": false,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": [
+        "Sanskrit text mismatch at Bala Kanda 2.15."
+      ]
+    },
+    {
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "sarga": "42",
+      "ref": "1.42.13",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_BALA_049",
+      "kanda": "Bala Kanda",
+      "sarga": "49",
+      "ref": "1.49.17",
+      "status": "PARTIAL",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": false,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": [
+        "Translation mentions 'Ahalya' which is absent from Sanskrit verse 1.49.17."
+      ]
+    },
+    {
+      "incidentId": "EVT_BALA_076",
+      "kanda": "Bala Kanda",
+      "sarga": "76",
+      "ref": "1.76.6",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_AYODHYA_109",
+      "kanda": "Ayodhya Kanda",
+      "sarga": "109",
+      "ref": "2.109.13",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_ARANYA_051",
+      "kanda": "Aranya Kanda",
+      "sarga": "50-51",
+      "ref": "3.50.21",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_YUDDHA_074",
+      "kanda": "Yuddha Kanda",
+      "sarga": "74",
+      "ref": "6.74.32",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_016",
+      "kanda": "Uttara Kanda",
+      "sarga": "16",
+      "ref": "7.16.26",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_049",
+      "kanda": "Uttara Kanda",
+      "sarga": "49",
+      "ref": "7.49.10",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    },
+    {
+      "incidentId": "EVT_UTTARA_111",
+      "kanda": "Uttara Kanda",
+      "sarga": "111",
+      "ref": "7.111.11",
+      "status": "VERIFIED",
+      "kandaValid": true,
+      "sargaValid": true,
+      "shlokaValid": true,
+      "sanskritMatchedSource": true,
+      "translationEntityConsistent": true,
+      "englishTranslationAvailable": true,
+      "teluguTranslationAvailable": true,
+      "issues": []
+    }
+  ]
+}

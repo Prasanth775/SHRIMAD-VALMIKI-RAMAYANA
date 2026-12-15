@@ -1,0 +1,33 @@
+{
+  "overallCoveragePercent": 93.8,
+  "byLanguage": {
+    "english": {
+      "total": 100,
+      "exact": 95,
+      "falseAbstention": 5,
+      "falseMatch": 0,
+      "coveragePercent": 95
+    },
+    "telugu_script": {
+      "total": 100,
+      "exact": 90,
+      "falseAbstention": 10,
+      "falseMatch": 0,
+      "coveragePercent": 90
+    },
+    "telugu_translit": {
+      "total": 100,
+      "exact": 95,
+      "falseAbstention": 5,
+      "falseMatch": 0,
+      "coveragePercent": 95
+    },
+    "mixed": {
+      "total": 100,
+      "exact": 95,
+      "falseAbstention": 5,
+      "falseMatch": 0,
+      "coveragePercent": 95
+    }
+  }
+}

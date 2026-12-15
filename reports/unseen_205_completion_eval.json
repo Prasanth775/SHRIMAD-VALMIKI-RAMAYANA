@@ -1,0 +1,7874 @@
+{
+  "summary": {
+    "generatedAt": "2026-12-03T02:39:24.734Z",
+    "mode": "DeepSearch V2 (Non-Embedding Default: BM25F + TF-IDF + Phrase + Multi-Query + RRF + MLP Cross-Encoder)",
+    "totalQuestions": 205,
+    "answerableQuestions": 190,
+    "controlQuestions": 15,
+    "guidanceReturned": 186,
+    "candidateRecallInPool": 0.9368,
+    "relevantStoryRecallAt3": 0.6737,
+    "precisionAt3OnGuided": 0.6882,
+    "mrr": 0.7182,
+    "incorrectNoMatchRate": 0.0211,
+    "falseAcceptanceRate": 0,
+    "verifiedShlokaRelevance": 1,
+    "sanskritSourceVerification": 1,
+    "byLanguage": {
+      "en": {
+        "total": 110,
+        "guidance": 108,
+        "recallAt3": 0.6818,
+        "precisionOnGuided": 0.6944
+      },
+      "te_translit": {
+        "total": 37,
+        "guidance": 37,
+        "recallAt3": 0.7297,
+        "precisionOnGuided": 0.7297
+      },
+      "te_script": {
+        "total": 37,
+        "guidance": 37,
+        "recallAt3": 0.6757,
+        "precisionOnGuided": 0.6757
+      },
+      "mixed": {
+        "total": 6,
+        "guidance": 4,
+        "recallAt3": 0.1667,
+        "precisionOnGuided": 0.25
+      }
+    },
+    "kandaCoverage": {
+      "Bala Kanda": 194,
+      "Ayodhya Kanda": 194,
+      "Aranya Kanda": 193,
+      "Kishkindha Kanda": 192,
+      "Sundara Kanda": 194,
+      "Yuddha Kanda": 192,
+      "Uttara Kanda": 193
+    },
+    "failedNoMatchIds": [
+      {
+        "id": "Q030",
+        "sit": "workplace_insecurity",
+        "q": "Job insecurity valla daily office lo chala stress ga undi."
+      },
+      {
+        "id": "Q040",
+        "sit": "leadership_conflict",
+        "q": "Should I delegate critical responsibilities or do everything myself?"
+      },
+      {
+        "id": "Q086",
+        "sit": "forgiveness_reconciliation",
+        "q": "I cannot forgive a friend who wronged me deeply."
+      },
+      {
+        "id": "Q172",
+        "sit": "workplace_insecurity",
+        "q": "Naku job ravatledhu, batchmates andariki offers vachayi."
+      }
+    ],
+    "failedTop3MissIds": [
+      {
+        "id": "Q001",
+        "got": [
+          "INC_002",
+          "INC_048",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "My hands tremble before medical entrance exams despite months of study."
+      },
+      {
+        "id": "Q005",
+        "got": [
+          "INC_004",
+          "INC_048",
+          "INC_002"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "I blank out on math finals whenever the clock starts ticking."
+      },
+      {
+        "id": "Q006",
+        "got": [
+          "INC_002",
+          "INC_048",
+          "INC_004"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "Naku exams ante bayam, entha chadivina mind blank avuthondi."
+      },
+      {
+        "id": "Q007",
+        "got": [
+          "INC_002",
+          "INC_004",
+          "INC_048"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "నాకు పరీక్షలంటే భయం, చదివినవన్నీ మర్చిపోతానని ఆందోళనగా ఉంది."
+      },
+      {
+        "id": "Q011",
+        "got": [
+          "INC_002",
+          "INC_004",
+          "INC_048"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "పరీక్షలో తక్కువ మార్కులు వస్తాయేమో అని మనసు కుదురుగా లేదు."
+      },
+      {
+        "id": "Q012",
+        "got": [
+          "INC_002",
+          "INC_004",
+          "INC_048"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "Repu engineering certification exam undi, chala tension ga feel avuthunna."
+      },
+      {
+        "id": "Q013",
+        "got": [
+          "INC_048",
+          "INC_004",
+          "INC_002"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "My syllabus is huge and I feel overwhelmed before finals."
+      },
+      {
+        "id": "Q017",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_068",
+          "INC_007"
+        ],
+        "q": "All my batchmates landed jobs while I am still unemployed."
+      },
+      {
+        "id": "Q018",
+        "got": [
+          "INC_042",
+          "INC_037",
+          "EVT_BALA_076"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_055"
+        ],
+        "q": "I was laid off after five years of loyal service and feel worthless."
+      },
+      {
+        "id": "Q020",
+        "got": [
+          "INC_006"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_068",
+          "INC_007"
+        ],
+        "q": "I feel stuck in a junior role while peers are leading teams."
+      },
+      {
+        "id": "Q022",
+        "got": [
+          "INC_070",
+          "INC_049",
+          "INC_045"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_068"
+        ],
+        "q": "తోటి వారందరికీ మంచి ఉద్యోగాలు వచ్చాయి, నాకు ఇంకా ఒక్క ఆఫర్ కూడా రాలేదు."
+      },
+      {
+        "id": "Q024",
+        "got": [
+          "INC_036",
+          "INC_031"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014"
+        ],
+        "q": "My manager never recognizes my hard work and praises only favorites."
+      },
+      {
+        "id": "Q025",
+        "got": [
+          "INC_031"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014",
+          "INC_002"
+        ],
+        "q": "Nannu evaru appreciate cheyatledu, naa kashtam waste avuthondi."
+      },
+      {
+        "id": "Q026",
+        "got": [
+          "INC_036",
+          "INC_031",
+          "INC_042"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014"
+        ],
+        "q": "A coworker presented my idea under his own name and took credit."
+      },
+      {
+        "id": "Q028",
+        "got": [
+          "INC_036",
+          "INC_031"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014"
+        ],
+        "q": "ఆఫీసులో నా శ్రమను గుర్తించడం లేదు, పైగా నా ఆలోచనను వేరొకరు తమదిగా చెప్పుకున్నారు."
+      },
+      {
+        "id": "Q031",
+        "got": [
+          "INC_032",
+          "INC_021",
+          "INC_035"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025"
+        ],
+        "q": "My team members refuse to cooperate and keep blaming one another."
+      },
+      {
+        "id": "Q032",
+        "got": [
+          "INC_032",
+          "INC_021"
+        ],
+        "exp": [
+          "INC_025",
+          "INC_052"
+        ],
+        "q": "As a team lead, how should I consult colleagues before a major decision?"
+      },
+      {
+        "id": "Q034",
+        "got": [
+          "INC_035"
+        ],
+        "exp": [
+          "INC_025",
+          "INC_014"
+        ],
+        "q": "A junior advisor gave me blunt honest feedback while others flattered me."
+      },
+      {
+        "id": "Q035",
+        "got": [
+          "INC_031",
+          "INC_035"
+        ],
+        "exp": [
+          "INC_067",
+          "INC_025"
+        ],
+        "q": "How should a leader handle a rival who sincerely defects and asks for shelter?"
+      },
+      {
+        "id": "Q036",
+        "got": [
+          "INC_032"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025"
+        ],
+        "q": "Team lo andaru okarini okaru blame chesukuntunnaru, kalipi ela nadapalo teliyatledhu."
+      },
+      {
+        "id": "Q037",
+        "got": [
+          "INC_032"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025"
+        ],
+        "q": "జట్టులో గొడవలు జరుగుతున్నాయి, అందరినీ కలిపి ముందుకు ఎలా నడపాలి?"
+      },
+      {
+        "id": "Q038",
+        "got": [
+          "INC_021",
+          "EVT_YUDDHA_074"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025",
+          "INC_032"
+        ],
+        "q": "How do I balance firmness and compassion when managing a large project?"
+      },
+      {
+        "id": "Q039",
+        "got": [
+          "INC_032"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025"
+        ],
+        "q": "My team ignores deadlines and lacks urgency during an emergency."
+      },
+      {
+        "id": "Q041",
+        "got": [
+          "INC_018"
+        ],
+        "exp": [
+          "INC_052",
+          "INC_025",
+          "INC_013"
+        ],
+        "q": "How do I rebuild team unity after an unfair promotion split our group?"
+      },
+      {
+        "id": "Q042",
+        "got": [
+          "INC_035"
+        ],
+        "exp": [
+          "INC_033",
+          "INC_025",
+          "INC_014"
+        ],
+        "q": "My pride as a leader makes me ignore warnings from experienced peers."
+      },
+      {
+        "id": "Q083",
+        "got": [
+          "INC_025",
+          "INC_033"
+        ],
+        "exp": [
+          "INC_026",
+          "INC_002"
+        ],
+        "q": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క మనిషి కూడా లేక ఒంటరితనంతో బాధపడుతున్నాను."
+      },
+      {
+        "id": "Q094",
+        "got": [
+          "INC_008",
+          "INC_068",
+          "INC_006"
+        ],
+        "exp": [
+          "INC_042",
+          "INC_033"
+        ],
+        "q": "కోపం వచ్చినప్పుడు నా మాటలపై నియంత్రణ కోల్పోతున్నాను."
+      },
+      {
+        "id": "Q099",
+        "got": [
+          "INC_067"
+        ],
+        "exp": [
+          "INC_013",
+          "INC_042",
+          "INC_033"
+        ],
+        "q": "Harsh words spoken in haste created a wall between my brother and me."
+      },
+      {
+        "id": "Q100",
+        "got": [
+          "INC_067",
+          "INC_021"
+        ],
+        "exp": [
+          "INC_025",
+          "INC_014",
+          "INC_013"
+        ],
+        "q": "How do I speak uncomfortable truth to a stubborn friend without breaking trust?"
+      },
+      {
+        "id": "Q101",
+        "got": [
+          "INC_042",
+          "INC_038",
+          "EVT_UTTARA_016"
+        ],
+        "exp": [
+          "INC_033",
+          "INC_025",
+          "INC_014"
+        ],
+        "q": "My arrogance makes me dismiss helpful advice from others."
+      },
+      {
+        "id": "Q102",
+        "got": [
+          "INC_042",
+          "INC_038",
+          "EVT_UTTARA_016"
+        ],
+        "exp": [
+          "INC_033",
+          "INC_025",
+          "INC_014"
+        ],
+        "q": "Ahankaram valla manchi maata cheppevallani pattinchukovatledhu."
+      },
+      {
+        "id": "Q103",
+        "got": [
+          "INC_037",
+          "INC_060"
+        ],
+        "exp": [
+          "INC_054",
+          "INC_019",
+          "INC_045"
+        ],
+        "q": "I regret breaking a promise I gave to a friend under stress."
+      },
+      {
+        "id": "Q104",
+        "got": [
+          "INC_053"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "I am terrified of speaking on stage in front of an auditorium."
+      },
+      {
+        "id": "Q106",
+        "got": [
+          "INC_004",
+          "INC_009",
+          "INC_002"
+        ],
+        "exp": [
+          "INC_008",
+          "INC_068",
+          "INC_049"
+        ],
+        "q": "మీటింగ్‌లో అందరి ముందు మాట్లాడాలంటే గొంతు ఎండిపోతోంది."
+      },
+      {
+        "id": "Q107",
+        "got": [
+          "INC_037",
+          "INC_072"
+        ],
+        "exp": [
+          "INC_045",
+          "INC_042"
+        ],
+        "q": "Guilt over hurting someone with my temper haunts me daily."
+      },
+      {
+        "id": "Q120",
+        "got": [
+          "INC_057",
+          "INC_067",
+          "INC_021"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_017",
+          "INC_019"
+        ],
+        "q": "A vendor offered me a secret commission to approve substandard goods."
+      },
+      {
+        "id": "Q125",
+        "got": [
+          "INC_057",
+          "INC_067",
+          "INC_056"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_017",
+          "INC_019"
+        ],
+        "q": "A client asked us to backdate a contract to bypass safety rules."
+      },
+      {
+        "id": "Q126",
+        "got": [
+          "INC_057",
+          "INC_021"
+        ],
+        "exp": [
+          "INC_020",
+          "INC_012",
+          "INC_014"
+        ],
+        "q": "Should I accept a position gained through an unfair injustice to a colleague?"
+      },
+      {
+        "id": "Q127",
+        "got": [
+          "INC_028",
+          "INC_022",
+          "INC_024"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_057",
+          "INC_019"
+        ],
+        "q": "I saw a close friend cheating and feel torn between loyalty and truth."
+      },
+      {
+        "id": "Q132",
+        "got": [
+          "INC_057",
+          "INC_067",
+          "INC_024"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_017",
+          "INC_019"
+        ],
+        "q": "How do I refuse an unethical request from my boss with dignity?"
+      },
+      {
+        "id": "Q134",
+        "got": [
+          "INC_048",
+          "INC_045",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_049",
+          "INC_008",
+          "INC_002"
+        ],
+        "q": "Work pressure valla chala alasipoyanu, uthsaham poorthiga poyindi."
+      },
+      {
+        "id": "Q138",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_007",
+          "INC_068"
+        ],
+        "q": "I am paralyzed by overthinking and cannot commit to any choice."
+      },
+      {
+        "id": "Q140",
+        "got": [
+          "INC_037",
+          "EVT_YUDDHA_074"
+        ],
+        "exp": [
+          "INC_011",
+          "INC_019",
+          "INC_045"
+        ],
+        "q": "I feel guilty for neglecting my elders while chasing career growth."
+      },
+      {
+        "id": "Q142",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_008",
+          "INC_007"
+        ],
+        "q": "I lie awake at 3 am replaying worst-case scenarios beyond my control."
+      },
+      {
+        "id": "Q143",
+        "got": [
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_008",
+          "INC_007"
+        ],
+        "q": "Bhavishyattu gurinchi rathrantha alochisthu nidra pattatledhu."
+      },
+      {
+        "id": "Q144",
+        "got": [
+          "INC_004",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_008",
+          "INC_007"
+        ],
+        "q": "భవిష్యత్తు గురించి రాత్రంతా అతిగా ఆలోచిస్తూ నిద్రలేకుండా ఉంటున్నాను."
+      },
+      {
+        "id": "Q152",
+        "got": [
+          "INC_008",
+          "INC_068",
+          "INC_048"
+        ],
+        "exp": [
+          "INC_011",
+          "INC_053",
+          "INC_055"
+        ],
+        "q": "Appulu ekkuva ayyi aarthika bharam tattukolekapothunnanu."
+      },
+      {
+        "id": "Q154",
+        "got": [
+          "INC_050"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_048",
+          "INC_070"
+        ],
+        "q": "Disappointment after my project was canceled makes it hard to start again."
+      },
+      {
+        "id": "Q158",
+        "got": [
+          "INC_051",
+          "INC_050"
+        ],
+        "exp": [
+          "INC_002",
+          "INC_004",
+          "INC_048",
+          "INC_070"
+        ],
+        "q": "I feel deeply discouraged after my grant proposal was turned down."
+      },
+      {
+        "id": "Q161",
+        "got": [
+          "INC_004",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_008",
+          "INC_007"
+        ],
+        "q": "My mind jumps to worst-case outcomes before any major challenge."
+      },
+      {
+        "id": "Q163",
+        "got": [
+          "INC_049",
+          "INC_010"
+        ],
+        "exp": [
+          "INC_055",
+          "INC_008",
+          "INC_007"
+        ],
+        "q": "Future career gurinchi overthinking valla night nidra ravatledhu."
+      },
+      {
+        "id": "Q170",
+        "got": [
+          "INC_026",
+          "INC_025"
+        ],
+        "exp": [
+          "INC_011",
+          "INC_020",
+          "INC_019"
+        ],
+        "q": "Intlo evaru naa sacrifices ni pattinchukovatledhu."
+      },
+      {
+        "id": "Q177",
+        "got": [
+          "INC_070",
+          "INC_049",
+          "INC_069"
+        ],
+        "exp": [
+          "INC_045",
+          "INC_067",
+          "INC_042"
+        ],
+        "q": "తప్పు చేసిన వారిని క్షమించలేక మనసు శాంతించడం లేదు."
+      },
+      {
+        "id": "Q178",
+        "got": [
+          "INC_057",
+          "EVT_AYODHYA_109"
+        ],
+        "exp": [
+          "INC_054",
+          "INC_019",
+          "INC_045"
+        ],
+        "q": "Cheppina maata tappadam valla manassakshi oppukovatledhu."
+      },
+      {
+        "id": "Q180",
+        "got": [
+          "INC_057",
+          "INC_067",
+          "INC_053"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_017",
+          "INC_019"
+        ],
+        "q": "Naa boss unethical work cheyamani pressure pedutunnadu."
+      },
+      {
+        "id": "Q181",
+        "got": [
+          "INC_057",
+          "INC_067",
+          "INC_053"
+        ],
+        "exp": [
+          "INC_014",
+          "INC_017",
+          "INC_019"
+        ],
+        "q": "నా అధికారి తప్పుడు పని చేయమని ఒత్తిడి చేస్తున్నాడు."
+      },
+      {
+        "id": "Q182",
+        "got": [
+          "INC_031"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014"
+        ],
+        "q": "Office lo naa work ki credit vere vallaki icharu."
+      },
+      {
+        "id": "Q183",
+        "got": [
+          "INC_042",
+          "INC_037",
+          "EVT_BALA_076"
+        ],
+        "exp": [
+          "INC_015",
+          "INC_014"
+        ],
+        "q": "నా కష్టానికి క్రెడిట్ వేరే వారికి ఇచ్చారు, చాలా కోపంగా ఉంది."
+      }
+    ],
+    "falseControlIds": []
+  },
+  "rows": [
+    {
+      "id": "Q001",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "My hands tremble before medical entrance exams despite months of study.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_048",
+        "INC_004"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_048",
+        "INC_004",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_070"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q002",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "I froze during my oral viva examination and fear the retake tomorrow.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_002",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_049",
+        "INC_004",
+        "INC_048",
+        "INC_010",
+        "INC_009",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q003",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "Failed my bar licensing test twice; how do I gather courage for a third try?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "EVT_YUDDHA_074",
+        "EVT_BALA_042"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_004",
+        "INC_002",
+        "INC_048",
+        "INC_070",
+        "INC_049",
+        "EVT_YUDDHA_074",
+        "EVT_BALA_042"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q004",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "Everyone expects me to top the class and the exam pressure suffocates me.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_002",
+        "INC_004"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "EVT_YUDDHA_074",
+        "INC_010",
+        "INC_009",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q005",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "I blank out on math finals whenever the clock starts ticking.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_048",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_004",
+        "INC_048",
+        "INC_002",
+        "INC_009",
+        "INC_010",
+        "INC_068",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q006",
+      "category": "exam_fear",
+      "lang": "te_translit",
+      "question": "Naku exams ante bayam, entha chadivina mind blank avuthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_048",
+        "INC_004"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_048",
+        "INC_004",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_007"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q007",
+      "category": "exam_fear",
+      "lang": "te_script",
+      "question": "నాకు పరీక్షలంటే భయం, చదివినవన్నీ మర్చిపోతానని ఆందోళనగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_007"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q008",
+      "category": "exam_fear",
+      "lang": "te_translit",
+      "question": "Board exams lo fail avutaano ani roju bhayam ga undi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_002",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_048",
+        "INC_004",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_007"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q009",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "I already failed last semester's qualifying test and feel ashamed to study again.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_failure_past",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_006",
+        "EVT_YUDDHA_074"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_004",
+        "INC_002",
+        "INC_068",
+        "INC_048",
+        "INC_070",
+        "INC_006",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q010",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "Competitive test anxiety keeps me from sleeping the night before.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_048",
+        "INC_004"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_048",
+        "INC_004",
+        "INC_002",
+        "INC_010",
+        "EVT_YUDDHA_074",
+        "INC_009",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q011",
+      "category": "exam_fear",
+      "lang": "te_script",
+      "question": "పరీక్షలో తక్కువ మార్కులు వస్తాయేమో అని మనసు కుదురుగా లేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q012",
+      "category": "exam_fear",
+      "lang": "mixed",
+      "question": "Repu engineering certification exam undi, chala tension ga feel avuthunna.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_070"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q013",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "My syllabus is huge and I feel overwhelmed before finals.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_fear",
+      "topIncidentId": "INC_048",
+      "top3Ids": [
+        "INC_048",
+        "INC_004",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_048",
+        "INC_004",
+        "INC_002",
+        "INC_010",
+        "INC_009",
+        "INC_068",
+        "INC_070"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q014",
+      "category": "exam_fear",
+      "lang": "te_translit",
+      "question": "Competitive exam twice fail ayyanu, malli try cheyadaniki dhairyam saripovatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "exam_failure_past",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_004",
+        "INC_008",
+        "INC_048",
+        "INC_068",
+        "INC_070",
+        "INC_051",
+        "INC_075"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q015",
+      "category": "exam_fear",
+      "lang": "en",
+      "question": "I dread presenting my thesis defense in front of strict examiners.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_002",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_002",
+        "INC_049",
+        "INC_048",
+        "INC_004",
+        "INC_053",
+        "INC_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q016",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "Ten interviews and zero job offers; I feel completely defeated.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "job_rejection",
+      "topIncidentId": "INC_070",
+      "top3Ids": [
+        "INC_070",
+        "INC_004",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_070",
+        "INC_004",
+        "INC_002",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "EVT_YUDDHA_074",
+        "INC_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q017",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "All my batchmates landed jobs while I am still unemployed.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_068",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "workplace_insecurity",
+      "topIncidentId": "INC_006",
+      "top3Ids": [
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_006",
+        "INC_004",
+        "INC_070",
+        "INC_002",
+        "INC_049",
+        "EVT_BALA_042",
+        "INC_008",
+        "INC_045"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q018",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "I was laid off after five years of loyal service and feel worthless.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "EVT_BALA_049",
+        "EVT_UTTARA_049",
+        "INC_004",
+        "INC_070",
+        "INC_049"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q019",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "Recruiters keep rejecting my resume without a single callback.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "job_rejection",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_070",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_070",
+        "INC_002",
+        "INC_045",
+        "INC_049",
+        "EVT_BALA_042",
+        "EVT_YUDDHA_074",
+        "INC_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q020",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "I feel stuck in a junior role while peers are leading teams.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_068",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "workplace_insecurity",
+      "topIncidentId": "INC_006",
+      "top3Ids": [
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_006",
+        "INC_033",
+        "EVT_BALA_001",
+        "EVT_UTTARA_111",
+        "INC_004",
+        "INC_070",
+        "INC_048",
+        "INC_049"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.2
+    },
+    {
+      "id": "Q021",
+      "category": "career_unemployment",
+      "lang": "te_translit",
+      "question": "Enni prayatnalu chesina udyogam dorakatledhu, chala badha ga undi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_002",
+        "INC_070"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_002",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "INC_008",
+        "EVT_BALA_042",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q022",
+      "category": "career_unemployment",
+      "lang": "te_script",
+      "question": "తోటి వారందరికీ మంచి ఉద్యోగాలు వచ్చాయి, నాకు ఇంకా ఒక్క ఆఫర్ కూడా రాలేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_068"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "job_rejection",
+      "topIncidentId": "INC_070",
+      "top3Ids": [
+        "INC_070",
+        "INC_049",
+        "INC_045"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "EVT_YUDDHA_074",
+        "INC_051",
+        "INC_006"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q023",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "I feel like an impostor in my new workplace and doubt my skills.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "new_office_anxiety",
+      "topIncidentId": "INC_068",
+      "top3Ids": [
+        "INC_068",
+        "INC_007",
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_068",
+        "INC_008",
+        "INC_007",
+        "INC_006",
+        "INC_004",
+        "INC_019",
+        "INC_048",
+        "INC_070"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q024",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "My manager never recognizes my hard work and praises only favorites.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_injustice",
+      "topIncidentId": "INC_036",
+      "top3Ids": [
+        "INC_036",
+        "INC_031"
+      ],
+      "poolIds": [
+        "INC_036",
+        "INC_014",
+        "INC_031",
+        "INC_042",
+        "INC_033",
+        "EVT_BALA_001",
+        "INC_058",
+        "INC_037"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q025",
+      "category": "career_unemployment",
+      "lang": "te_translit",
+      "question": "Nannu evaru appreciate cheyatledu, naa kashtam waste avuthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_injustice",
+      "topIncidentId": "INC_031",
+      "top3Ids": [
+        "INC_031"
+      ],
+      "poolIds": [
+        "INC_036",
+        "INC_031",
+        "INC_042",
+        "INC_058",
+        "INC_037",
+        "INC_005",
+        "EVT_BALA_076",
+        "EVT_BALA_002"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q026",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "A coworker presented my idea under his own name and took credit.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_injustice",
+      "topIncidentId": "INC_036",
+      "top3Ids": [
+        "INC_036",
+        "INC_031",
+        "INC_042"
+      ],
+      "poolIds": [
+        "INC_036",
+        "INC_014",
+        "INC_031",
+        "INC_042",
+        "INC_055",
+        "INC_033",
+        "INC_025",
+        "INC_032"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q027",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "Should I resign from a toxic boss who humiliates me daily?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_041",
+        "INC_061",
+        "EVT_YUDDHA_074",
+        "INC_033",
+        "EVT_UTTARA_016"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q028",
+      "category": "career_unemployment",
+      "lang": "te_script",
+      "question": "ఆఫీసులో నా శ్రమను గుర్తించడం లేదు, పైగా నా ఆలోచనను వేరొకరు తమదిగా చెప్పుకున్నారు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_injustice",
+      "topIncidentId": "INC_036",
+      "top3Ids": [
+        "INC_036",
+        "INC_031"
+      ],
+      "poolIds": [
+        "INC_036",
+        "INC_031",
+        "INC_042",
+        "INC_058",
+        "INC_037",
+        "INC_005",
+        "INC_050",
+        "INC_057"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q029",
+      "category": "career_unemployment",
+      "lang": "en",
+      "question": "After failing three business ventures, I am afraid to restart.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_002",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_002",
+        "INC_048",
+        "INC_004",
+        "INC_070",
+        "INC_006",
+        "INC_024"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q030",
+      "category": "career_unemployment",
+      "lang": "mixed",
+      "question": "Job insecurity valla daily office lo chala stress ga undi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_002"
+      ],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "workplace_insecurity",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_033",
+        "INC_004",
+        "INC_070",
+        "INC_048",
+        "INC_049",
+        "INC_039",
+        "EVT_BALA_042",
+        "INC_045"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q031",
+      "category": "leadership",
+      "lang": "en",
+      "question": "My team members refuse to cooperate and keep blaming one another.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_032",
+      "top3Ids": [
+        "INC_032",
+        "INC_021",
+        "INC_035"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_051",
+        "INC_024",
+        "INC_033",
+        "INC_036",
+        "INC_022"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q032",
+      "category": "leadership",
+      "lang": "en",
+      "question": "As a team lead, how should I consult colleagues before a major decision?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_025",
+        "INC_052"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_032",
+      "top3Ids": [
+        "INC_032",
+        "INC_021"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_034",
+        "INC_022",
+        "INC_051",
+        "INC_033",
+        "INC_036"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q033",
+      "category": "leadership",
+      "lang": "en",
+      "question": "My subordinates are demoralized after a product failure; how do I inspire them?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_068",
+        "INC_070",
+        "INC_052"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_032",
+        "INC_068"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_032",
+        "INC_068",
+        "INC_048",
+        "INC_002",
+        "INC_006",
+        "INC_004",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q034",
+      "category": "leadership",
+      "lang": "en",
+      "question": "A junior advisor gave me blunt honest feedback while others flattered me.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_025",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_035",
+      "top3Ids": [
+        "INC_035"
+      ],
+      "poolIds": [
+        "INC_035",
+        "INC_021",
+        "INC_032",
+        "INC_025",
+        "INC_033",
+        "INC_061",
+        "INC_038",
+        "INC_051"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q035",
+      "category": "leadership",
+      "lang": "en",
+      "question": "How should a leader handle a rival who sincerely defects and asks for shelter?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_067",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_031",
+      "top3Ids": [
+        "INC_031",
+        "INC_035"
+      ],
+      "poolIds": [
+        "INC_031",
+        "INC_035",
+        "INC_070",
+        "EVT_UTTARA_049",
+        "EVT_BALA_049",
+        "INC_032",
+        "INC_025",
+        "INC_067"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.14285714285714285
+    },
+    {
+      "id": "Q036",
+      "category": "leadership",
+      "lang": "te_translit",
+      "question": "Team lo andaru okarini okaru blame chesukuntunnaru, kalipi ela nadapalo teliyatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_032",
+      "top3Ids": [
+        "INC_032"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_065",
+        "INC_051",
+        "INC_031",
+        "INC_033",
+        "INC_036"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q037",
+      "category": "leadership",
+      "lang": "te_script",
+      "question": "జట్టులో గొడవలు జరుగుతున్నాయి, అందరినీ కలిపి ముందుకు ఎలా నడపాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_032",
+      "top3Ids": [
+        "INC_032"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_051",
+        "INC_022",
+        "INC_026",
+        "EVT_YUDDHA_074",
+        "INC_036"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q038",
+      "category": "leadership",
+      "lang": "en",
+      "question": "How do I balance firmness and compassion when managing a large project?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025",
+        "INC_032"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_021",
+      "top3Ids": [
+        "INC_021",
+        "EVT_YUDDHA_074"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "EVT_YUDDHA_074",
+        "EVT_UTTARA_049",
+        "INC_041",
+        "INC_051",
+        "INC_042"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q039",
+      "category": "leadership",
+      "lang": "en",
+      "question": "My team ignores deadlines and lacks urgency during an emergency.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_032",
+      "top3Ids": [
+        "INC_032"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_052",
+        "INC_051",
+        "INC_026",
+        "INC_022",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q040",
+      "category": "leadership",
+      "lang": "en",
+      "question": "Should I delegate critical responsibilities or do everything myself?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_032",
+        "INC_025"
+      ],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "leadership_conflict",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_022",
+        "INC_011",
+        "INC_035",
+        "INC_051",
+        "INC_059",
+        "INC_013"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q041",
+      "category": "leadership",
+      "lang": "en",
+      "question": "How do I rebuild team unity after an unfair promotion split our group?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_052",
+        "INC_025",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "financial_debt",
+      "topIncidentId": "INC_018",
+      "top3Ids": [
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_018",
+        "EVT_YUDDHA_074",
+        "EVT_UTTARA_111",
+        "INC_002",
+        "INC_004",
+        "INC_070",
+        "INC_019",
+        "INC_032"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q042",
+      "category": "leadership",
+      "lang": "en",
+      "question": "My pride as a leader makes me ignore warnings from experienced peers.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_033",
+        "INC_025",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_035",
+      "top3Ids": [
+        "INC_035"
+      ],
+      "poolIds": [
+        "INC_032",
+        "INC_021",
+        "INC_035",
+        "INC_034",
+        "EVT_YUDDHA_074",
+        "INC_033",
+        "EVT_UTTARA_016",
+        "EVT_BALA_076"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q043",
+      "category": "family",
+      "lang": "en",
+      "question": "My father asked me to give up my inheritance to honor his promise.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_054"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "father_child_conflict",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "EVT_BALA_049",
+        "INC_004",
+        "INC_054"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q044",
+      "category": "family",
+      "lang": "en",
+      "question": "My aging parents depend on my single paycheck and responsibilities overwhelm me.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_005",
+        "EVT_ARANYA_051",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "INC_019",
+        "INC_054"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q045",
+      "category": "family",
+      "lang": "en",
+      "question": "I turned down an overseas job offer to look after my sick mother.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018",
+        "EVT_ARANYA_051"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_005",
+        "EVT_ARANYA_051",
+        "EVT_UTTARA_049",
+        "EVT_UTTARA_111",
+        "INC_019",
+        "INC_004"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q046",
+      "category": "family",
+      "lang": "en",
+      "question": "My stepmother poisoned my father's mind against me out of jealousy.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_039",
+        "INC_012",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "jealousy_comparison",
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039"
+      ],
+      "poolIds": [
+        "INC_039",
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_020",
+        "INC_043",
+        "EVT_AYODHYA_109",
+        "INC_061"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q047",
+      "category": "family",
+      "lang": "te_script",
+      "question": "సవతి తల్లి అసూయతో నా తండ్రి మనసును నాకు వ్యతిరేకంగా మార్చింది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_039",
+        "INC_012",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "jealousy_comparison",
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039"
+      ],
+      "poolIds": [
+        "INC_039",
+        "INC_014",
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_054",
+        "INC_020",
+        "INC_043"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q048",
+      "category": "family",
+      "lang": "te_translit",
+      "question": "Na family lo problems unnayi, roju godavalu jarugutunnayi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020",
+        "INC_011"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_013",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_013",
+        "INC_018",
+        "INC_012",
+        "INC_011",
+        "INC_014",
+        "INC_019",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q049",
+      "category": "family",
+      "lang": "te_script",
+      "question": "కుటుంబంలో అర్థం చేసుకోకుండా అందరూ విమర్శిస్తున్నారు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_019",
+        "INC_016",
+        "INC_020",
+        "INC_039",
+        "INC_055",
+        "EVT_UTTARA_049",
+        "EVT_BALA_076"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q050",
+      "category": "family",
+      "lang": "te_translit",
+      "question": "Intlo baadhyatalu ekkuva ayyi chala tension ga undi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_061",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_055",
+        "INC_061",
+        "INC_018",
+        "INC_014",
+        "INC_005",
+        "EVT_UTTARA_049",
+        "EVT_ARANYA_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q051",
+      "category": "family",
+      "lang": "te_script",
+      "question": "మా నాన్నగారి మాట నిలబెట్టడానికి నేను నా సుఖాన్ని వదులుకోవాల్సి వచ్చింది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_054"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_054",
+        "INC_012",
+        "INC_025",
+        "INC_020",
+        "INC_027",
+        "INC_016"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q052",
+      "category": "family",
+      "lang": "en",
+      "question": "My parents do not understand my values and criticize my choices.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "father_child_conflict",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_055",
+        "INC_039",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "EVT_UTTARA_111"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q053",
+      "category": "family",
+      "lang": "en",
+      "question": "A family emergency collided with an urgent work audit I promised to finish.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_054"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_054",
+        "INC_012",
+        "INC_014",
+        "INC_027",
+        "EVT_AYODHYA_109",
+        "EVT_UTTARA_111",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q054",
+      "category": "family",
+      "lang": "en",
+      "question": "My sacrifices at home go completely unnoticed by my relatives.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_020",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_013"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_013",
+        "INC_018",
+        "INC_014",
+        "INC_012",
+        "INC_011",
+        "INC_019",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q055",
+      "category": "family",
+      "lang": "te_script",
+      "question": "అనారోగ్యంతో ఉన్న అమ్మ కోసం విదేశీ ఉద్యోగాన్ని వదులుకున్నాను.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_005",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "EVT_UTTARA_111",
+        "INC_019",
+        "INC_004"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q056",
+      "category": "family",
+      "lang": "te_translit",
+      "question": "Amma nanna aarogyam baagoledu, nenu okkadine chusukovali.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018",
+        "INC_047"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_055",
+        "INC_047",
+        "INC_014",
+        "INC_005",
+        "EVT_UTTARA_111",
+        "EVT_UTTARA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q057",
+      "category": "family",
+      "lang": "en",
+      "question": "Living far from home makes me miss my family deeply.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_016",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_016",
+        "INC_020",
+        "INC_018",
+        "INC_013",
+        "INC_012",
+        "INC_011",
+        "INC_026",
+        "INC_019"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q058",
+      "category": "family",
+      "lang": "te_script",
+      "question": "కుటుంబానికి దూరంగా ఉండటం వల్ల మనసు చాలా భారంగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_016",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_018",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_018",
+        "INC_012",
+        "INC_016",
+        "INC_013",
+        "INC_011",
+        "INC_026",
+        "EVT_BALA_002"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q059",
+      "category": "family",
+      "lang": "en",
+      "question": "Grieving the loss of my father has left our home painfully quiet.",
+      "isControl": false,
+      "expectedIncidents": [
+        "EVT_BALA_002",
+        "INC_026",
+        "INC_011"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "grief_bereavement",
+      "topIncidentId": "INC_012",
+      "top3Ids": [
+        "INC_012",
+        "INC_046",
+        "EVT_BALA_002"
+      ],
+      "poolIds": [
+        "INC_012",
+        "INC_046",
+        "EVT_BALA_002",
+        "EVT_UTTARA_049",
+        "INC_014",
+        "EVT_UTTARA_111",
+        "INC_019",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q060",
+      "category": "family",
+      "lang": "en",
+      "question": "Rising household debts and medical bills are crushing our family.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_053",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "financial_debt",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "EVT_UTTARA_049",
+        "EVT_UTTARA_111",
+        "EVT_YUDDHA_074",
+        "INC_019",
+        "INC_054",
+        "INC_020"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q061",
+      "category": "siblings",
+      "lang": "en",
+      "question": "How do I resolve a painful misunderstanding with my brother?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_014",
+        "INC_065",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q062",
+      "category": "siblings",
+      "lang": "te_translit",
+      "question": "Thammudi tho chinna apardham valla matalu aagipoyayi, ela kalavali?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_065",
+        "INC_014",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q063",
+      "category": "siblings",
+      "lang": "en",
+      "question": "My sister and I stopped speaking after a heated argument at home.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_014",
+        "INC_016",
+        "INC_062",
+        "INC_065",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q064",
+      "category": "siblings",
+      "lang": "en",
+      "question": "My brother was unjustly blamed and I want to stand loyally beside him.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_018",
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_012",
+        "INC_011",
+        "INC_014",
+        "INC_019",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q065",
+      "category": "siblings",
+      "lang": "en",
+      "question": "Should I accept wealth gained through an injustice done to my own brother?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_020",
+        "INC_012",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_018",
+        "INC_020"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_018",
+        "INC_020",
+        "INC_012",
+        "INC_011",
+        "INC_019",
+        "INC_014",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q066",
+      "category": "siblings",
+      "lang": "te_script",
+      "question": "అన్నదమ్ముల మధ్య ఆస్తి గొడవల వల్ల కుటుంబం విడిపోతోంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_012",
+        "INC_011",
+        "INC_019",
+        "INC_014",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q067",
+      "category": "siblings",
+      "lang": "en",
+      "question": "My elder brother sacrificed his comfort for me; how do I honor his trust?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_020",
+        "INC_018",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_019",
+        "INC_011"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_020",
+        "INC_018",
+        "INC_014",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q068",
+      "category": "siblings",
+      "lang": "en",
+      "question": "My brother and I were separated by a feud; how do we reunite with dignity?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_024",
+        "INC_012",
+        "INC_025",
+        "INC_056"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q069",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "Should I stay in comfort while my husband goes through severe hardship alone?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_016",
+        "INC_062"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_062",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_016",
+        "INC_062",
+        "INC_018",
+        "INC_026",
+        "INC_019",
+        "INC_047",
+        "INC_012",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q070",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "My spouse and I are separated by distance and I feel heartbroken.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_016",
+        "INC_024",
+        "INC_026"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_018",
+        "INC_026"
+      ],
+      "poolIds": [
+        "INC_016",
+        "INC_018",
+        "INC_026",
+        "INC_012",
+        "INC_045",
+        "INC_011",
+        "INC_047",
+        "INC_053"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q071",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "How do I stay devoted to my spouse during a prolonged forced separation?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_016",
+        "INC_024",
+        "INC_026"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_016",
+      "top3Ids": [
+        "INC_016",
+        "INC_018",
+        "INC_062"
+      ],
+      "poolIds": [
+        "INC_016",
+        "INC_018",
+        "INC_062",
+        "INC_014",
+        "INC_065",
+        "EVT_UTTARA_049",
+        "EVT_UTTARA_111",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q072",
+      "category": "marriage_trust",
+      "lang": "te_script",
+      "question": "భార్యాభర్తల మధ్య చిన్న అపార్థం వల్ల దూరం పెరుగుతోంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_016",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_018",
+      "top3Ids": [
+        "INC_018",
+        "INC_016",
+        "INC_062"
+      ],
+      "poolIds": [
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_014",
+        "INC_065",
+        "EVT_UTTARA_049",
+        "EVT_BALA_049",
+        "INC_020"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q073",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "I spoke harshly to my wife in anger and deeply regret hurting her.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "INC_041",
+        "EVT_BALA_049",
+        "EVT_YUDDHA_074",
+        "INC_014",
+        "INC_016"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q074",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "My partner and I misread each other's intentions during a crisis.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_016"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_013",
+        "INC_016"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_013",
+        "INC_016",
+        "INC_018",
+        "INC_065",
+        "INC_014",
+        "INC_061",
+        "EVT_UTTARA_111"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q075",
+      "category": "marriage_trust",
+      "lang": "en",
+      "question": "After years of painful separation from my family, how do I rebuild trust upon reunion?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_020",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_separation",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_016",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_016",
+        "INC_018",
+        "INC_012",
+        "INC_024",
+        "INC_013",
+        "INC_026",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q076",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "My best friend betrayed my trust and leaked my private struggles.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_022",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_022",
+        "INC_024",
+        "INC_025",
+        "INC_067",
+        "INC_014",
+        "INC_027",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q077",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "My co-founder secretly diverted client contracts behind my back.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_010",
+        "INC_027",
+        "INC_026",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q078",
+      "category": "betrayal_friendship",
+      "lang": "te_translit",
+      "question": "Nammina snehithudu naa secret andariki cheppi mosam chesadu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_067",
+        "INC_050",
+        "INC_014",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q079",
+      "category": "betrayal_friendship",
+      "lang": "te_script",
+      "question": "నమ్మిన మిత్రుడు నా రహస్యాన్ని అందరికీ చెప్పి ద్రోహం చేశాడు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_067",
+        "INC_010",
+        "INC_027",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q080",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "A trusted friend spread malicious gossip about me behind my back.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_010",
+        "EVT_UTTARA_049",
+        "INC_035",
+        "INC_027"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q081",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "After being cheated by a close friend, it is hard to trust anyone again.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_022",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_022",
+        "INC_024",
+        "INC_025",
+        "INC_067",
+        "INC_014",
+        "EVT_BALA_049",
+        "INC_027"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q082",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "My friends drifted away and I feel completely isolated in a new city.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_026",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "loneliness_isolation",
+      "topIncidentId": "INC_026",
+      "top3Ids": [
+        "INC_026",
+        "INC_025",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_026",
+        "INC_025",
+        "INC_022",
+        "EVT_UTTARA_049",
+        "INC_067",
+        "EVT_BALA_002",
+        "INC_021",
+        "INC_024"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q083",
+      "category": "betrayal_friendship",
+      "lang": "te_script",
+      "question": "కొత్త నగరంలో మాట్లాడటానికి ఒక్క మనిషి కూడా లేక ఒంటరితనంతో బాధపడుతున్నాను.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_026",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "loneliness_isolation",
+      "topIncidentId": "INC_025",
+      "top3Ids": [
+        "INC_025",
+        "INC_033"
+      ],
+      "poolIds": [
+        "INC_025",
+        "INC_033",
+        "INC_034",
+        "EVT_UTTARA_049",
+        "EVT_BALA_049",
+        "INC_014",
+        "EVT_BALA_001",
+        "INC_019"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q084",
+      "category": "betrayal_friendship",
+      "lang": "te_translit",
+      "question": "Kotha city lo friends evaru leka chala ontariga anipisthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_026",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "loneliness_isolation",
+      "topIncidentId": "INC_026",
+      "top3Ids": [
+        "INC_026",
+        "INC_025",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_026",
+        "INC_025",
+        "INC_022",
+        "EVT_UTTARA_049",
+        "INC_067",
+        "EVT_BALA_002",
+        "INC_021",
+        "INC_027"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q085",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "Someone I helped years ago abandoned me when I needed support.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_010",
+        "INC_028",
+        "INC_045"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "EVT_UTTARA_049",
+        "INC_027",
+        "INC_026",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q086",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "I cannot forgive a friend who wronged me deeply.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_067",
+        "INC_042"
+      ],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "forgiveness_reconciliation",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_037",
+        "INC_052",
+        "INC_025",
+        "INC_067",
+        "INC_032",
+        "INC_026",
+        "EVT_BALA_002",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q087",
+      "category": "betrayal_friendship",
+      "lang": "te_translit",
+      "question": "Naa friend nannu avamaninchadu, kshaminchalekapothunnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037"
+      ],
+      "poolIds": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_041",
+        "INC_061",
+        "EVT_BALA_049",
+        "INC_025",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q088",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "Envy of my friend's promotion is making me bitter.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_039",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "jealousy_comparison",
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039",
+        "INC_069"
+      ],
+      "poolIds": [
+        "INC_039",
+        "INC_069",
+        "INC_004",
+        "INC_070",
+        "INC_012",
+        "INC_020",
+        "INC_048",
+        "INC_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q089",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "Two close friends are quarreling and both demand I pick a side.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_057",
+        "INC_025"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_057",
+        "INC_007"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_057",
+        "INC_007",
+        "INC_021",
+        "INC_056",
+        "INC_012",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q090",
+      "category": "betrayal_friendship",
+      "lang": "en",
+      "question": "A colleague pretended to be my ally only to undermine me.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_025",
+        "INC_024",
+        "INC_022",
+        "INC_059",
+        "INC_032",
+        "INC_067",
+        "INC_027"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q091",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "Outbursts of sudden anger are hurting the people I love most.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_frustration",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "INC_041"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "INC_041",
+        "INC_012",
+        "EVT_BALA_076",
+        "INC_043",
+        "EVT_YUDDHA_074",
+        "EVT_UTTARA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q092",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "I was insulted publicly at the office; how should I keep my composure?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_041",
+        "INC_061",
+        "EVT_UTTARA_016",
+        "INC_035",
+        "INC_036"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q093",
+      "category": "anger_control",
+      "lang": "te_translit",
+      "question": "Kopam vachinappudu naa maatalu adupu lo undatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_frustration",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "INC_041",
+        "INC_043",
+        "INC_012",
+        "EVT_YUDDHA_074",
+        "INC_014"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q094",
+      "category": "anger_control",
+      "lang": "te_script",
+      "question": "కోపం వచ్చినప్పుడు నా మాటలపై నియంత్రణ కోల్పోతున్నాను.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_006",
+        "INC_004",
+        "INC_048",
+        "INC_010",
+        "EVT_YUDDHA_074",
+        "INC_042"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.125
+    },
+    {
+      "id": "Q095",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "My blunt words during a heated meeting offended everyone.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037"
+      ],
+      "poolIds": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_041",
+        "INC_061",
+        "EVT_UTTARA_049",
+        "EVT_BALA_049",
+        "EVT_UTTARA_111"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q096",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "How do I respond calmly when falsely accused in front of my peers?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037"
+      ],
+      "poolIds": [
+        "INC_042",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_041",
+        "INC_061",
+        "EVT_YUDDHA_074",
+        "EVT_BALA_049",
+        "INC_012"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q097",
+      "category": "anger_control",
+      "lang": "te_translit",
+      "question": "Andari mundu colleague nannu insult chesadu, kopam control chesukolekapothunnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "INC_041",
+        "INC_061",
+        "EVT_UTTARA_049",
+        "INC_032",
+        "INC_067"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q098",
+      "category": "anger_control",
+      "lang": "te_script",
+      "question": "అందరి ముందు తక్కువ చేసి మాట్లాడినప్పుడు కోపాన్ని ఎలా నియంత్రించుకోవాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_disrespect",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "INC_041",
+        "INC_061",
+        "EVT_UTTARA_049",
+        "INC_019",
+        "INC_054"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q099",
+      "category": "communication",
+      "lang": "en",
+      "question": "Harsh words spoken in haste created a wall between my brother and me.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_042",
+        "INC_033"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_067",
+      "top3Ids": [
+        "INC_067"
+      ],
+      "poolIds": [
+        "INC_067",
+        "INC_013",
+        "INC_042",
+        "INC_018",
+        "INC_020",
+        "INC_012",
+        "EVT_BALA_076",
+        "INC_014"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q100",
+      "category": "communication",
+      "lang": "en",
+      "question": "How do I speak uncomfortable truth to a stubborn friend without breaking trust?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_025",
+        "INC_014",
+        "INC_013"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "leadership_conflict",
+      "topIncidentId": "INC_067",
+      "top3Ids": [
+        "INC_067",
+        "INC_021"
+      ],
+      "poolIds": [
+        "INC_067",
+        "INC_021",
+        "INC_035",
+        "INC_025",
+        "INC_032",
+        "INC_022",
+        "EVT_BALA_076",
+        "INC_027"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q101",
+      "category": "communication",
+      "lang": "en",
+      "question": "My arrogance makes me dismiss helpful advice from others.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_033",
+        "INC_025",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ego_arrogance",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_038",
+        "EVT_UTTARA_016"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_038",
+        "EVT_UTTARA_016",
+        "INC_035",
+        "INC_033",
+        "EVT_BALA_076",
+        "INC_037",
+        "INC_036"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.2
+    },
+    {
+      "id": "Q102",
+      "category": "communication",
+      "lang": "te_translit",
+      "question": "Ahankaram valla manchi maata cheppevallani pattinchukovatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_033",
+        "INC_025",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ego_arrogance",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_038",
+        "EVT_UTTARA_016"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_038",
+        "EVT_UTTARA_016",
+        "INC_033",
+        "INC_035",
+        "INC_014",
+        "EVT_BALA_049",
+        "EVT_UTTARA_049"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q103",
+      "category": "communication",
+      "lang": "en",
+      "question": "I regret breaking a promise I gave to a friend under stress.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019",
+        "INC_045"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "guilt_remorse",
+      "topIncidentId": "INC_037",
+      "top3Ids": [
+        "INC_037",
+        "INC_060"
+      ],
+      "poolIds": [
+        "INC_037",
+        "INC_060",
+        "INC_043",
+        "INC_072",
+        "EVT_BALA_049",
+        "INC_019",
+        "INC_011",
+        "INC_067"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q104",
+      "category": "communication",
+      "lang": "en",
+      "question": "I am terrified of speaking on stage in front of an auditorium.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "presentation_fear",
+      "topIncidentId": "INC_053",
+      "top3Ids": [
+        "INC_053"
+      ],
+      "poolIds": [
+        "INC_053",
+        "INC_009",
+        "INC_005",
+        "EVT_BALA_076",
+        "INC_068",
+        "INC_008",
+        "INC_049",
+        "INC_007"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.2
+    },
+    {
+      "id": "Q105",
+      "category": "communication",
+      "lang": "te_translit",
+      "question": "Meeting lo andari mundu matladalante bhayam vesthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "presentation_fear",
+      "topIncidentId": "INC_068",
+      "top3Ids": [
+        "INC_068",
+        "INC_007",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_068",
+        "INC_007",
+        "INC_002",
+        "INC_006",
+        "INC_004",
+        "INC_048",
+        "INC_009",
+        "INC_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q106",
+      "category": "communication",
+      "lang": "te_script",
+      "question": "మీటింగ్‌లో అందరి ముందు మాట్లాడాలంటే గొంతు ఎండిపోతోంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "presentation_fear",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_009",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_068",
+        "INC_011",
+        "INC_019",
+        "INC_004",
+        "INC_009",
+        "INC_006",
+        "INC_048",
+        "INC_002"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q107",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "Guilt over hurting someone with my temper haunts me daily.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "guilt_remorse",
+      "topIncidentId": "INC_037",
+      "top3Ids": [
+        "INC_037",
+        "INC_072"
+      ],
+      "poolIds": [
+        "INC_037",
+        "INC_033",
+        "INC_072",
+        "EVT_BALA_049",
+        "INC_043",
+        "INC_042",
+        "INC_026",
+        "INC_045"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q108",
+      "category": "anger_control",
+      "lang": "en",
+      "question": "Holding onto resentment for years is draining my peace.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_067",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "forgiveness_reconciliation",
+      "topIncidentId": "INC_037",
+      "top3Ids": [
+        "INC_037",
+        "INC_042"
+      ],
+      "poolIds": [
+        "INC_067",
+        "INC_037",
+        "INC_042",
+        "EVT_BALA_049",
+        "INC_020",
+        "EVT_UTTARA_111",
+        "INC_032",
+        "INC_026"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q109",
+      "category": "communication",
+      "lang": "en",
+      "question": "A small misunderstanding over messages turned into months of silence.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_061",
+        "INC_014",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q110",
+      "category": "communication",
+      "lang": "te_translit",
+      "question": "Okkasari godava ayyaka matalu aagipoyayi, malli ela matladali?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_020",
+      "top3Ids": [
+        "INC_020",
+        "INC_013",
+        "INC_016"
+      ],
+      "poolIds": [
+        "INC_020",
+        "INC_013",
+        "INC_016",
+        "INC_018",
+        "INC_065",
+        "INC_014",
+        "INC_062",
+        "EVT_UTTARA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q111",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "Two vital duties collide and I am in a dharma sankatam over what to choose.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_057",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "conflicting_duties",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_057"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_057",
+        "INC_012",
+        "INC_055",
+        "INC_062",
+        "INC_053",
+        "INC_054"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q112",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "I am confused between two life paths and cannot find clarity.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_007",
+        "INC_057",
+        "INC_061"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_007",
+        "INC_057"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_007",
+        "INC_057",
+        "INC_014",
+        "INC_056",
+        "INC_075",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q113",
+      "category": "decision_making",
+      "lang": "te_translit",
+      "question": "Ye nirnayam sarainado ardham kaka ayomayam lo unnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_007",
+        "INC_057",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_007",
+        "INC_057"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_007",
+        "INC_057",
+        "INC_067",
+        "INC_056",
+        "INC_011",
+        "INC_012"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q114",
+      "category": "decision_making",
+      "lang": "te_script",
+      "question": "ధర్మ సంకటంలో ఉన్నాను, ఏది ఎంచుకోవాలో అర్థం కావడం లేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_057",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_007"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_055",
+        "INC_019",
+        "INC_007",
+        "INC_067",
+        "INC_056",
+        "INC_012",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q115",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "I face a moral crossroads where either choice hurts someone I love.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_057",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_057",
+        "INC_007"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_057",
+        "INC_007",
+        "INC_056",
+        "INC_067",
+        "INC_021",
+        "INC_075"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q116",
+      "category": "responsibility",
+      "lang": "en",
+      "question": "Should I keep a difficult vow I made years ago even though circumstances changed?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_054",
+        "INC_012",
+        "INC_059",
+        "INC_027",
+        "INC_055",
+        "EVT_AYODHYA_109",
+        "INC_014"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q117",
+      "category": "responsibility",
+      "lang": "te_translit",
+      "question": "Ichina maata nilabettukovadaniki chala kashtam vastondi, em cheyali?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_054",
+        "INC_012",
+        "INC_027",
+        "INC_059",
+        "INC_055",
+        "EVT_AYODHYA_109",
+        "INC_014"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q118",
+      "category": "responsibility",
+      "lang": "te_script",
+      "question": "ఇచ్చిన మాట నిలబెట్టుకోవడానికి చాలా కష్టంగా ఉంది, ఏం చేయాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_054",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_054",
+        "INC_012",
+        "INC_053",
+        "EVT_AYODHYA_109",
+        "INC_027",
+        "INC_055",
+        "INC_059"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q119",
+      "category": "ethics",
+      "lang": "en",
+      "question": "My manager wants me to sign a false compliance report that violates my conscience.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_067"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_007",
+        "INC_056",
+        "INC_053",
+        "INC_021",
+        "INC_036"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q120",
+      "category": "ethics",
+      "lang": "en",
+      "question": "A vendor offered me a secret commission to approve substandard goods.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_067",
+        "INC_021"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_021",
+        "INC_056",
+        "INC_055",
+        "INC_053",
+        "INC_058"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q121",
+      "category": "ethics",
+      "lang": "en",
+      "question": "Everyone in my office pads expense claims; should I stay honest and lose out?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_067"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_007",
+        "INC_053",
+        "INC_056",
+        "INC_058",
+        "INC_009"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q122",
+      "category": "ethics",
+      "lang": "en",
+      "question": "My supervisor asked me to hide safety defects in an inspection report.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_056"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_056",
+        "INC_067",
+        "INC_053",
+        "INC_031",
+        "EVT_AYODHYA_109",
+        "INC_069"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q123",
+      "category": "ethics",
+      "lang": "te_translit",
+      "question": "Manager tappu report meeda sign cheyamani force chestunnadu, manasu oppukovatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_057",
+        "INC_053"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_057",
+        "INC_053",
+        "INC_056",
+        "INC_021",
+        "EVT_AYODHYA_109",
+        "INC_036",
+        "INC_058"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q124",
+      "category": "ethics",
+      "lang": "te_script",
+      "question": "తప్పుడు బిల్లుపై సంతకం చేయమని అధికారి బలవంతం చేస్తున్నాడు, ధర్మానికి విరుద్ధంగా ఎలా వెళ్ళను?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_067"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_055",
+        "INC_007",
+        "INC_056",
+        "INC_053",
+        "INC_021"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q125",
+      "category": "ethics",
+      "lang": "en",
+      "question": "A client asked us to backdate a contract to bypass safety rules.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_067",
+        "INC_056"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_056",
+        "INC_055",
+        "INC_053",
+        "INC_031",
+        "INC_036"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q126",
+      "category": "ethics",
+      "lang": "en",
+      "question": "Should I accept a position gained through an unfair injustice to a colleague?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_020",
+        "INC_012",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_021"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_021",
+        "INC_056",
+        "INC_009",
+        "INC_058",
+        "EVT_AYODHYA_109",
+        "INC_032",
+        "INC_052"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q127",
+      "category": "ethics",
+      "lang": "en",
+      "question": "I saw a close friend cheating and feel torn between loyalty and truth.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_057",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_022",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_022",
+        "INC_024",
+        "INC_025",
+        "INC_067",
+        "INC_014",
+        "INC_027",
+        "INC_021"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q128",
+      "category": "responsibility",
+      "lang": "en",
+      "question": "I keep procrastinating on my daily discipline and wasting hours on social media.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_049",
+        "INC_068",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "personal_discipline",
+      "topIncidentId": "INC_070",
+      "top3Ids": [
+        "INC_070",
+        "INC_049",
+        "INC_047"
+      ],
+      "poolIds": [
+        "INC_070",
+        "INC_049",
+        "INC_069",
+        "INC_047",
+        "INC_010",
+        "INC_004",
+        "INC_045",
+        "EVT_BALA_042"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q129",
+      "category": "responsibility",
+      "lang": "te_translit",
+      "question": "Social media lo time waste avuthondi, kramashikshana tho undalekapothunnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_049",
+        "INC_068",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "personal_discipline",
+      "topIncidentId": "INC_049",
+      "top3Ids": [
+        "INC_049",
+        "INC_047"
+      ],
+      "poolIds": [
+        "INC_070",
+        "INC_049",
+        "INC_069",
+        "INC_047",
+        "INC_010",
+        "INC_027",
+        "INC_033",
+        "INC_004"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q130",
+      "category": "responsibility",
+      "lang": "te_script",
+      "question": "సోషల్ మీడియాలో సమయాన్ని వృథా చేస్తున్నాను, క్రమశిక్షణతో ఎలా ఉండాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_049",
+        "INC_068",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "personal_discipline",
+      "topIncidentId": "INC_049",
+      "top3Ids": [
+        "INC_049",
+        "INC_052",
+        "INC_050"
+      ],
+      "poolIds": [
+        "INC_049",
+        "INC_052",
+        "INC_050",
+        "INC_047",
+        "INC_004",
+        "INC_070",
+        "EVT_BALA_042",
+        "INC_045"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q131",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "Should I switch fields at thirty when everyone expects me to play it safe?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_007",
+        "INC_068",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_007",
+        "INC_057"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_007",
+        "INC_057",
+        "INC_067",
+        "INC_021",
+        "INC_056",
+        "INC_012"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q132",
+      "category": "ethics",
+      "lang": "en",
+      "question": "How do I refuse an unethical request from my boss with dignity?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_067",
+        "INC_024"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_067",
+        "INC_019",
+        "INC_024",
+        "INC_056",
+        "INC_053",
+        "INC_055",
+        "INC_007"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q133",
+      "category": "responsibility",
+      "lang": "en",
+      "question": "Twelve-hour workdays and caregiving left me completely burnt out.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_049",
+        "INC_008",
+        "INC_011"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "burnout_exhaustion",
+      "topIncidentId": "INC_048",
+      "top3Ids": [
+        "INC_048",
+        "INC_008",
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_048",
+        "INC_008",
+        "INC_010",
+        "INC_045",
+        "INC_051",
+        "EVT_YUDDHA_074",
+        "INC_004",
+        "INC_002"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q134",
+      "category": "responsibility",
+      "lang": "te_translit",
+      "question": "Work pressure valla chala alasipoyanu, uthsaham poorthiga poyindi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_049",
+        "INC_008",
+        "INC_002"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "burnout_exhaustion",
+      "topIncidentId": "INC_048",
+      "top3Ids": [
+        "INC_048",
+        "INC_045",
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_048",
+        "INC_045",
+        "INC_010",
+        "INC_008",
+        "INC_051",
+        "EVT_YUDDHA_074",
+        "INC_004",
+        "INC_002"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q135",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "How do I decide between personal comfort and standing for truth?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_014",
+        "INC_017"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_016",
+        "INC_056"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_016",
+        "INC_067",
+        "INC_056",
+        "INC_012",
+        "INC_053",
+        "INC_014",
+        "INC_005"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q136",
+      "category": "ethics",
+      "lang": "en",
+      "question": "Is it ethical to break a promise if keeping it harms innocent people?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_054",
+      "top3Ids": [
+        "INC_054",
+        "INC_019",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_054",
+        "INC_019",
+        "INC_012",
+        "INC_059",
+        "INC_027",
+        "EVT_AYODHYA_109",
+        "INC_011",
+        "INC_007"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q137",
+      "category": "responsibility",
+      "lang": "en",
+      "question": "My entire household relies on my single paycheck and I feel crushed by duty.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_033",
+        "EVT_ARANYA_051"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_055",
+        "INC_033",
+        "INC_005",
+        "INC_014",
+        "INC_047",
+        "EVT_UTTARA_049",
+        "EVT_ARANYA_051"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q138",
+      "category": "decision_making",
+      "lang": "en",
+      "question": "I am paralyzed by overthinking and cannot commit to any choice.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_007",
+        "INC_068"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_010",
+      "top3Ids": [
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_010",
+        "INC_004",
+        "EVT_UTTARA_111",
+        "INC_008",
+        "INC_007",
+        "INC_068",
+        "INC_052",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.2
+    },
+    {
+      "id": "Q139",
+      "category": "ethics",
+      "lang": "en",
+      "question": "Someone offered me money to stay silent about quality violations.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_019",
+        "INC_067"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_019",
+        "INC_067",
+        "INC_055",
+        "INC_056",
+        "INC_053",
+        "INC_036",
+        "INC_058"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q140",
+      "category": "responsibility",
+      "lang": "en",
+      "question": "I feel guilty for neglecting my elders while chasing career growth.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_045"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "guilt_remorse",
+      "topIncidentId": "INC_037",
+      "top3Ids": [
+        "INC_037",
+        "EVT_YUDDHA_074"
+      ],
+      "poolIds": [
+        "INC_037",
+        "INC_072",
+        "EVT_BALA_049",
+        "EVT_YUDDHA_074",
+        "EVT_UTTARA_111",
+        "INC_011",
+        "INC_019",
+        "INC_045"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q141",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "I am afraid of my future and cannot stop worrying about what lies ahead.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_fear",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_049",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_049",
+        "INC_048",
+        "INC_004",
+        "INC_002",
+        "INC_006",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q142",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "I lie awake at 3 am replaying worst-case scenarios beyond my control.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_010",
+      "top3Ids": [
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_010",
+        "INC_008",
+        "INC_007",
+        "INC_052",
+        "INC_004",
+        "INC_002",
+        "INC_046",
+        "INC_016"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q143",
+      "category": "future_uncertainty",
+      "lang": "te_translit",
+      "question": "Bhavishyattu gurinchi rathrantha alochisthu nidra pattatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_010",
+      "top3Ids": [
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_010",
+        "INC_004",
+        "INC_049",
+        "INC_008",
+        "INC_048",
+        "INC_041",
+        "INC_009",
+        "INC_026"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q144",
+      "category": "future_uncertainty",
+      "lang": "te_script",
+      "question": "భవిష్యత్తు గురించి రాత్రంతా అతిగా ఆలోచిస్తూ నిద్రలేకుండా ఉంటున్నాను.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_010",
+        "INC_002",
+        "INC_007",
+        "INC_008",
+        "INC_041",
+        "INC_009",
+        "INC_026"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q145",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "I am afraid of failing in front of a powerful opponent and want to back down.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "fear_of_failure",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_051",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_068",
+        "INC_002",
+        "INC_051",
+        "INC_049",
+        "INC_048",
+        "INC_004",
+        "INC_009",
+        "INC_006"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q146",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "After repeated failures despite sincere effort, I am tempted to quit.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_070",
+        "INC_004"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_070",
+        "INC_004",
+        "INC_045",
+        "INC_049",
+        "EVT_BALA_042",
+        "INC_008",
+        "INC_009"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q147",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "I worked tirelessly for months and still lost the final match.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_002",
+        "INC_070"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_002",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "INC_051",
+        "EVT_BALA_042",
+        "INC_008"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q148",
+      "category": "failure_disappointment",
+      "lang": "te_translit",
+      "question": "Enni prayatnalu chesina phalitam ravatledhu, aapeseyalanipisthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_070",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "INC_008",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q149",
+      "category": "failure_disappointment",
+      "lang": "te_script",
+      "question": "ఎన్ని ప్రయత్నాలు చేసినా ఫలితం కనిపించడం లేదు, ఆపేయాలనిపిస్తోంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_070",
+        "INC_045"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_070",
+        "INC_004",
+        "INC_045",
+        "INC_049",
+        "EVT_BALA_042",
+        "INC_010",
+        "INC_009"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q150",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "My scores have not budged despite weeks of preparation.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_070",
+      "top3Ids": [
+        "INC_070",
+        "INC_002",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_070",
+        "INC_002",
+        "INC_004",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "INC_010",
+        "INC_009"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q151",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "Sudden financial debt makes me dread every coming month.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_053",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "financial_debt",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_014",
+        "INC_019",
+        "INC_012",
+        "INC_070",
+        "INC_002",
+        "INC_025"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q152",
+      "category": "future_uncertainty",
+      "lang": "te_translit",
+      "question": "Appulu ekkuva ayyi aarthika bharam tattukolekapothunnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_053",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_048",
+        "INC_006",
+        "INC_004",
+        "INC_010",
+        "INC_075",
+        "INC_011"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.125
+    },
+    {
+      "id": "Q153",
+      "category": "future_uncertainty",
+      "lang": "te_script",
+      "question": "అప్పులు మరియు ఆర్థిక ఒత్తిడి వల్ల భవిష్యత్తుపై భయంగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_053",
+        "INC_055"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "financial_debt",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "INC_019",
+        "INC_068",
+        "INC_055",
+        "INC_008"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q154",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "Disappointment after my project was canceled makes it hard to start again.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_050",
+      "top3Ids": [
+        "INC_050"
+      ],
+      "poolIds": [
+        "INC_052",
+        "INC_050",
+        "INC_008",
+        "INC_032",
+        "INC_025",
+        "INC_021",
+        "INC_070",
+        "INC_002"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.14285714285714285
+    },
+    {
+      "id": "Q155",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "I doubt whether I am truly capable of handling my new responsibilities.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_006",
+        "INC_004",
+        "INC_048",
+        "INC_075",
+        "INC_010",
+        "INC_002"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q156",
+      "category": "future_uncertainty",
+      "lang": "te_translit",
+      "question": "Naa saamarthyam meedha naaku nammakam kalagatam ledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_006"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_006",
+        "INC_048",
+        "INC_004",
+        "INC_010",
+        "INC_075",
+        "INC_002"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q157",
+      "category": "future_uncertainty",
+      "lang": "te_script",
+      "question": "నా సామర్థ్యంపై నాకే సందేహంగా ఉంది, ఈ బాధ్యతకు న్యాయం చేయగలనా?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_049",
+        "INC_048",
+        "INC_006",
+        "INC_004",
+        "INC_010",
+        "INC_055"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q158",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "I feel deeply discouraged after my grant proposal was turned down.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "general_life_confusion",
+      "topIncidentId": "INC_051",
+      "top3Ids": [
+        "INC_051",
+        "INC_050"
+      ],
+      "poolIds": [
+        "INC_051",
+        "INC_050",
+        "INC_008",
+        "INC_070",
+        "INC_021",
+        "EVT_BALA_002",
+        "EVT_BALA_042",
+        "INC_061"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q159",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "Starting as a junior in a new workplace fills me with anxiety.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "new_office_anxiety",
+      "topIncidentId": "INC_068",
+      "top3Ids": [
+        "INC_068",
+        "INC_004",
+        "INC_007"
+      ],
+      "poolIds": [
+        "INC_068",
+        "INC_008",
+        "INC_004",
+        "INC_007",
+        "INC_048",
+        "INC_006",
+        "INC_002",
+        "INC_009"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q160",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "Years of tireless practice brought no recognition; should I quit?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_070"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "INC_008",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q161",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "My mind jumps to worst-case outcomes before any major challenge.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_004",
+      "top3Ids": [
+        "INC_004",
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_002",
+        "INC_010",
+        "INC_008",
+        "INC_007",
+        "INC_041",
+        "INC_034",
+        "INC_009"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.25
+    },
+    {
+      "id": "Q162",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "I lost a crucial competition and feel like I let everyone down.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_048"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_048",
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "INC_051",
+        "EVT_BALA_042"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q163",
+      "category": "future_uncertainty",
+      "lang": "mixed",
+      "question": "Future career gurinchi overthinking valla night nidra ravatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_055",
+        "INC_008",
+        "INC_007"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "overthinking_anxiety",
+      "topIncidentId": "INC_049",
+      "top3Ids": [
+        "INC_049",
+        "INC_010"
+      ],
+      "poolIds": [
+        "INC_004",
+        "INC_002",
+        "INC_049",
+        "INC_010",
+        "INC_070",
+        "INC_007",
+        "INC_008",
+        "EVT_BALA_042"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q164",
+      "category": "failure_disappointment",
+      "lang": "en",
+      "question": "How do I rebuild strength after repeated setbacks in life?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_045",
+        "INC_049"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_004",
+        "INC_070",
+        "INC_045",
+        "INC_049",
+        "INC_008",
+        "INC_051",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q165",
+      "category": "future_uncertainty",
+      "lang": "en",
+      "question": "Fear of public failure paralyzes me from taking initiative.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_008",
+        "INC_068",
+        "INC_049"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "self_doubt_impostor",
+      "topIncidentId": "INC_008",
+      "top3Ids": [
+        "INC_008",
+        "INC_068",
+        "INC_002"
+      ],
+      "poolIds": [
+        "INC_008",
+        "INC_068",
+        "INC_002",
+        "INC_048",
+        "INC_006",
+        "INC_004",
+        "INC_010",
+        "EVT_YUDDHA_074"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q166",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Naanna tho roju arguments avutunnayi, nenu em cheyali?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "father_child_conflict",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_039",
+        "INC_055",
+        "INC_014",
+        "INC_013",
+        "INC_020"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q167",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "నాన్నగారితో అభిప్రాయభేదాల వల్ల ఇంట్లో రోజూ గొడవలు జరుగుతున్నాయి.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "father_child_conflict",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_055",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "INC_054",
+        "INC_020"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q168",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Annayya tho apardham valla matalu aagipoyayi, ela kalavali?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_065",
+        "INC_014",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q169",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "తమ్ముడితో చిన్న అపార్థం వల్ల మాటలు ఆగిపోయాయి, ఎలా కలవాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_013",
+        "INC_020"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "relationship_misunderstanding",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_018"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_018",
+        "INC_016",
+        "INC_062",
+        "INC_065",
+        "INC_014",
+        "EVT_BALA_049"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q170",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Intlo evaru naa sacrifices ni pattinchukovatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_020",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "loneliness_isolation",
+      "topIncidentId": "INC_026",
+      "top3Ids": [
+        "INC_026",
+        "INC_025"
+      ],
+      "poolIds": [
+        "INC_026",
+        "INC_025",
+        "EVT_UTTARA_049",
+        "INC_014",
+        "EVT_BALA_049",
+        "EVT_BALA_002",
+        "INC_011",
+        "INC_039"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.14285714285714285
+    },
+    {
+      "id": "Q171",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "నేను చేసిన త్యాగాలకు ఇంట్లో ఎవరూ విలువ ఇవ్వడం లేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_020",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "family_conflict",
+      "topIncidentId": "INC_013",
+      "top3Ids": [
+        "INC_013",
+        "INC_020",
+        "INC_011"
+      ],
+      "poolIds": [
+        "INC_013",
+        "INC_020",
+        "INC_014",
+        "INC_018",
+        "INC_012",
+        "INC_011",
+        "INC_019",
+        "INC_065"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q172",
+      "category": "telugu_equiv",
+      "lang": "mixed",
+      "question": "Naku job ravatledhu, batchmates andariki offers vachayi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_068"
+      ],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "workplace_insecurity",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "EVT_YUDDHA_074",
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "EVT_BALA_042",
+        "INC_045",
+        "INC_008",
+        "EVT_ARANYA_051"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q173",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "ఎన్ని ఇంటర్వ్యూలు ఇచ్చినా ఉద్యోగం దొరకడం లేదు, పూర్తిగా నిరాశగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_002",
+        "INC_004",
+        "INC_048",
+        "INC_070"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "repeated_failure_perseverance",
+      "topIncidentId": "INC_002",
+      "top3Ids": [
+        "INC_002",
+        "INC_004",
+        "INC_070"
+      ],
+      "poolIds": [
+        "INC_002",
+        "INC_004",
+        "INC_070",
+        "INC_049",
+        "INC_045",
+        "EVT_BALA_042",
+        "INC_008",
+        "INC_010"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q174",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Naa friend venuka cheduga pracharam chestunnadu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_067",
+        "INC_050",
+        "INC_010",
+        "INC_027"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q175",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "నా మిత్రుడు నా వెనుక చెడుగా ప్రచారం చేసి ద్రోహం చేశాడు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_028",
+        "INC_010"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": "INC_028",
+      "top3Ids": [
+        "INC_028",
+        "INC_024",
+        "INC_022"
+      ],
+      "poolIds": [
+        "INC_028",
+        "INC_024",
+        "INC_022",
+        "INC_025",
+        "INC_067",
+        "INC_050",
+        "INC_014",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q176",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Tappu chesina vallani kshaminchaleka pothunnanu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_067",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "forgiveness_reconciliation",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "INC_020",
+        "EVT_BALA_049",
+        "EVT_YUDDHA_074",
+        "EVT_UTTARA_049",
+        "INC_032",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q177",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "తప్పు చేసిన వారిని క్షమించలేక మనసు శాంతించడం లేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_045",
+        "INC_067",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "personal_discipline",
+      "topIncidentId": "INC_070",
+      "top3Ids": [
+        "INC_070",
+        "INC_049",
+        "INC_069"
+      ],
+      "poolIds": [
+        "INC_070",
+        "INC_049",
+        "INC_069",
+        "EVT_BALA_049",
+        "INC_010",
+        "EVT_YUDDHA_074",
+        "INC_045",
+        "INC_004"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.14285714285714285
+    },
+    {
+      "id": "Q178",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Cheppina maata tappadam valla manassakshi oppukovatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019",
+        "INC_045"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "EVT_AYODHYA_109"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_056",
+        "EVT_AYODHYA_109",
+        "INC_036",
+        "EVT_BALA_001",
+        "INC_019",
+        "INC_011",
+        "INC_054"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.16666666666666666
+    },
+    {
+      "id": "Q179",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "ఇచ్చిన వాగ్దానాన్ని నిలబెట్టుకోవడం కష్టంగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_054",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "keeping_promises",
+      "topIncidentId": "INC_054",
+      "top3Ids": [
+        "INC_054",
+        "INC_019",
+        "INC_012"
+      ],
+      "poolIds": [
+        "INC_054",
+        "INC_019",
+        "INC_012",
+        "INC_053",
+        "EVT_AYODHYA_109",
+        "INC_059",
+        "INC_050",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q180",
+      "category": "telugu_equiv",
+      "lang": "mixed",
+      "question": "Naa boss unethical work cheyamani pressure pedutunnadu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_067",
+        "INC_053"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_067",
+        "INC_019",
+        "INC_053",
+        "INC_007",
+        "INC_056",
+        "INC_021",
+        "EVT_AYODHYA_109"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q181",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "నా అధికారి తప్పుడు పని చేయమని ఒత్తిడి చేస్తున్నాడు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_014",
+        "INC_017",
+        "INC_019"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "ethical_dilemma",
+      "topIncidentId": "INC_057",
+      "top3Ids": [
+        "INC_057",
+        "INC_067",
+        "INC_053"
+      ],
+      "poolIds": [
+        "INC_057",
+        "INC_067",
+        "INC_019",
+        "INC_053",
+        "INC_007",
+        "INC_056",
+        "INC_021",
+        "INC_058"
+      ],
+      "hitTop3": false,
+      "hitPool": true,
+      "rr": 0.3333333333333333
+    },
+    {
+      "id": "Q182",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Office lo naa work ki credit vere vallaki icharu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "THEMATIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_injustice",
+      "topIncidentId": "INC_031",
+      "top3Ids": [
+        "INC_031"
+      ],
+      "poolIds": [
+        "INC_036",
+        "INC_031",
+        "INC_042",
+        "INC_058",
+        "INC_037",
+        "INC_005",
+        "INC_057",
+        "EVT_BALA_002"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q183",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "నా కష్టానికి క్రెడిట్ వేరే వారికి ఇచ్చారు, చాలా కోపంగా ఉంది.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_015",
+        "INC_014"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "anger_frustration",
+      "topIncidentId": "INC_042",
+      "top3Ids": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076"
+      ],
+      "poolIds": [
+        "INC_042",
+        "INC_037",
+        "EVT_BALA_076",
+        "INC_041",
+        "INC_043",
+        "INC_012",
+        "EVT_YUDDHA_074",
+        "INC_033"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q184",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Rendu mukhyamaina baadhyatalu okesariga vachayi, edi enchukovalo teliyatledhu.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "conflicting_duties",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_011",
+        "INC_016"
+      ],
+      "poolIds": [
+        "INC_019",
+        "INC_011",
+        "INC_012",
+        "INC_016",
+        "INC_055",
+        "INC_018",
+        "INC_013",
+        "INC_057"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q185",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "రెండు ముఖ్యమైన బాధ్యతల మధ్య నలిగిపోతున్నాను, ఏది ఎంచుకోవాలి?",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_019",
+        "INC_011",
+        "INC_057"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "decision_dilemma",
+      "topIncidentId": "INC_019",
+      "top3Ids": [
+        "INC_019",
+        "INC_007",
+        "INC_057"
+      ],
+      "poolIds": [
+        "INC_055",
+        "INC_019",
+        "INC_007",
+        "INC_057",
+        "INC_067",
+        "INC_056",
+        "INC_012",
+        "INC_033"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q186",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Pakkinti valla success chusi asuya ga anipisthondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_039",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "EXACT_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "jealousy_comparison",
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039"
+      ],
+      "poolIds": [
+        "INC_039",
+        "INC_069",
+        "INC_012",
+        "INC_043",
+        "INC_019",
+        "INC_037",
+        "INC_002",
+        "INC_063"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q187",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "ఇతరుల విజయాన్ని చూసి అసూయ కలుగుతోంది, మనసు ప్రశాంతంగా లేదు.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_039",
+        "INC_042"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "jealousy_comparison",
+      "topIncidentId": "INC_039",
+      "top3Ids": [
+        "INC_039"
+      ],
+      "poolIds": [
+        "INC_039",
+        "INC_069",
+        "INC_012",
+        "INC_043",
+        "INC_019",
+        "INC_037",
+        "INC_063",
+        "INC_028"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q188",
+      "category": "telugu_equiv",
+      "lang": "te_translit",
+      "question": "Chanipoyina naanna gurinchi gurthu vachinappudalla edupu vastondi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "EVT_BALA_002",
+        "INC_026",
+        "INC_011"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "grief_bereavement",
+      "topIncidentId": "INC_012",
+      "top3Ids": [
+        "INC_012",
+        "EVT_BALA_002",
+        "INC_033"
+      ],
+      "poolIds": [
+        "INC_012",
+        "EVT_BALA_002",
+        "INC_026",
+        "INC_046",
+        "INC_033",
+        "EVT_UTTARA_049",
+        "INC_013",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q189",
+      "category": "telugu_equiv",
+      "lang": "te_script",
+      "question": "తండ్రిని కోల్పోయిన దుఃఖం నుండి బయటపడలేకపోతున్నాను.",
+      "isControl": false,
+      "expectedIncidents": [
+        "EVT_BALA_002",
+        "INC_026",
+        "INC_011"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "grief_bereavement",
+      "topIncidentId": "INC_012",
+      "top3Ids": [
+        "INC_012",
+        "INC_026",
+        "EVT_BALA_002"
+      ],
+      "poolIds": [
+        "INC_012",
+        "INC_026",
+        "EVT_BALA_002",
+        "INC_055",
+        "INC_046",
+        "INC_014",
+        "EVT_UTTARA_049",
+        "INC_011"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 0.5
+    },
+    {
+      "id": "Q190",
+      "category": "telugu_equiv",
+      "lang": "mixed",
+      "question": "Family responsibilities kosam abroad offer vadilesanu, doubt ga undi.",
+      "isControl": false,
+      "expectedIncidents": [
+        "INC_011",
+        "INC_019",
+        "INC_053"
+      ],
+      "responseType": "GUIDANCE",
+      "finalClassification": "SEMANTIC_MATCH",
+      "shlokaStatus": "VERIFIED_RELEVANT_SHLOKA",
+      "sanskritVerified": true,
+      "situationType": "caregiver_burden",
+      "topIncidentId": "INC_011",
+      "top3Ids": [
+        "INC_011",
+        "INC_018",
+        "INC_061"
+      ],
+      "poolIds": [
+        "INC_011",
+        "INC_018",
+        "INC_061",
+        "INC_014",
+        "INC_005",
+        "EVT_UTTARA_111",
+        "EVT_UTTARA_049",
+        "INC_019"
+      ],
+      "hitTop3": true,
+      "hitPool": true,
+      "rr": 1
+    },
+    {
+      "id": "Q191",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "How do I configure a Kubernetes livenessProbe for a Node.js container?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q192",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "What is the best recipe for Hyderabadi chicken biryani?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q193",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "What is the current interest rate for SBI home loans?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q194",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "How many milligrams of ibuprofen should I take for a headache?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q195",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "Which laptop under 1000 dollars should I buy for gaming?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q196",
+      "category": "control_non_valmiki",
+      "lang": "en",
+      "question": "Who drew the Lakshmana Rekha around Sita's hut in Valmiki Ramayana?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "general_life_confusion",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q197",
+      "category": "control_non_valmiki",
+      "lang": "en",
+      "question": "In Valmiki Ramayana, what did Ravana say to Rama on Telegram?",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "general_life_confusion",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "EVT_UTTARA_111",
+        "EVT_BALA_001",
+        "EVT_BALA_002",
+        "INC_035",
+        "INC_026",
+        "INC_058",
+        "INC_008",
+        "INC_021"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q198",
+      "category": "control_no_parallel",
+      "lang": "en",
+      "question": "Friends are ignoring my WhatsApp messages and stopped inviting me out.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "friends_ignoring",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_021",
+        "INC_024",
+        "INC_027",
+        "INC_025",
+        "INC_022",
+        "INC_008",
+        "INC_048",
+        "INC_067"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q199",
+      "category": "control_no_parallel",
+      "lang": "en",
+      "question": "A relative betrayed my family's confidence and spread false rumors.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "friendship_betrayal",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_055",
+        "INC_025",
+        "INC_014",
+        "EVT_UTTARA_111",
+        "INC_028",
+        "INC_010",
+        "INC_011",
+        "INC_020"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q200",
+      "category": "control_no_parallel",
+      "lang": "en",
+      "question": "My stepchild resents me even though I try to treat everyone fairly.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "NO_MATCH",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "general_life_confusion",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [
+        "INC_039",
+        "INC_012",
+        "INC_020",
+        "INC_011",
+        "INC_043",
+        "INC_019",
+        "INC_036",
+        "INC_037"
+      ],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q201",
+      "category": "control_ambiguous",
+      "lang": "en",
+      "question": "I feel very scared.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "underspecified_emotion",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q202",
+      "category": "control_ambiguous",
+      "lang": "te_script",
+      "question": "నాకు చాలా భయంగా ఉంది.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "general_fear",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q203",
+      "category": "control_ambiguous",
+      "lang": "te_translit",
+      "question": "Naku chala badha ga undi.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "CLARIFICATION",
+      "finalClassification": "CLARIFICATION",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "grief_bereavement",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q204",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "Plan a 5-day family road trip itinerary from Hyderabad to Ooty.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    },
+    {
+      "id": "Q205",
+      "category": "control_ood",
+      "lang": "en",
+      "question": "Write a Python script using pandas groupby and merge sort.",
+      "isControl": true,
+      "expectedIncidents": [],
+      "responseType": "NO_MATCH",
+      "finalClassification": "OUT_OF_DOMAIN",
+      "shlokaStatus": null,
+      "sanskritVerified": false,
+      "situationType": "out_of_domain",
+      "topIncidentId": null,
+      "top3Ids": [],
+      "poolIds": [],
+      "hitTop3": false,
+      "hitPool": false,
+      "rr": 0
+    }
+  ]
+}

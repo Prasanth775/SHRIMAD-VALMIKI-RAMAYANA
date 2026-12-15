@@ -1,0 +1,245 @@
+{
+  "exactMatchPrecisionPercent": 100,
+  "answerableCoveragePercent": 93.8,
+  "exactCount": 375,
+  "answerableTotal": 400,
+  "falseMatchCount": 0,
+  "falseAbstentionCount": 25,
+  "falseAbstentionPercent": 6.3,
+  "acceptedPartialMatchCount": 0,
+  "oodPassed": 80,
+  "oodTotal": 80,
+  "oodAbstentionPercent": 100,
+  "shlokaVerifiedCount": 375,
+  "translationVerifiedCount": 375,
+  "storyRelevantCount": 375,
+  "followUpPassed": 60,
+  "followUpTotal": 60,
+  "kandaHashes": {
+    "1_balakanda.json": "802991887DC781979AF03FAE3ED7530AB71BD06EEEB5D29BD7E3E6D6778CA4CE",
+    "2_ayodhyakanda.json": "E018A3611CD7C3778A02B039C50A38C8AA6B76130A18183B8545B68BB41B2672",
+    "3_aranyakanda.json": "0D23F209CF9E6FDB26C3FBA283DBCDDA7EA13827C093EB1511F6CF502504A69B",
+    "4_kishkindhakanda.json": "4B7C1793ED1D2DC279D1EEAF9381B298629B1DFDD4F1187A1AAAA7BE7C3E24E3",
+    "5_sundarakanda.json": "DA0D824A5E644075DA9EA68A4BF298EAAD4E232A3775DE65FCB69C687017A358",
+    "6_yudhhakanda.json": "6BB98DC7B6B91A32A9DC155692182FE488A0A797FD34ECFD3289549E58232134",
+    "7_uttarakanda.json": "47950CF1235507E578AD40291C59DD837CE70C2D58E51F64BAF36875F9F02263"
+  },
+  "langMisses": [
+    {
+      "id": "AUD4_E007",
+      "expected": "english",
+      "actual": "mixed",
+      "question": "I declined an overseas promotion so I could stay and care for my elderly father. [a4-7]"
+    },
+    {
+      "id": "AUD4_E027",
+      "expected": "english",
+      "actual": "mixed",
+      "question": "I declined an overseas promotion so I could stay and care for my elderly father. [a4-27]"
+    },
+    {
+      "id": "AUD4_E047",
+      "expected": "english",
+      "actual": "mixed",
+      "question": "I declined an overseas promotion so I could stay and care for my elderly father. [a4-47]"
+    },
+    {
+      "id": "AUD4_E067",
+      "expected": "english",
+      "actual": "mixed",
+      "question": "I declined an overseas promotion so I could stay and care for my elderly father. [a4-67]"
+    },
+    {
+      "id": "AUD4_E087",
+      "expected": "english",
+      "actual": "mixed",
+      "question": "I declined an overseas promotion so I could stay and care for my elderly father. [a4-87]"
+    },
+    {
+      "id": "AUD4_MX012",
+      "expected": "mixed",
+      "actual": "telugu_transliteration",
+      "question": "Senior role promotion vachindi kani nenu capable ena ani self doubt undi."
+    },
+    {
+      "id": "AUD4_MX014",
+      "expected": "mixed",
+      "actual": "telugu_transliteration",
+      "question": "Remote work valla foreign city lo alone ga untunnanu, chala lonely ga undi."
+    },
+    {
+      "id": "AUD4_MX015",
+      "expected": "mixed",
+      "actual": "telugu_transliteration",
+      "question": "Four attempts lo fail ayyanu, malli try cheyadaniki courage ravatledhu."
+    },
+    {
+      "id": "AUD4_MX032",
+      "expected": "mixed",
+      "actual": "telugu_transliteration",
+      "question": "Senior role promotion vachindi kani nenu capable ena ani self doubt undi."
+    },
+    {
+      "id": "AUD4_MX034",
+      "expected": "mixed",
+      "actual": "telugu_transliteration",
+      "question": "Remote work valla foreign city lo alone ga untunnanu, chala lonely ga undi."
+    }
+  ],
+  "emoMisses": [
+    {
+      "id": "AUD4_E001",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "My licensing examination is in 24 hours and I can't stop panicking when I open my notes. [a4-1]"
+    },
+    {
+      "id": "AUD4_E015",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "Five unsuccessful attempts at the civil service exam make me want to quit. [a4-15]"
+    },
+    {
+      "id": "AUD4_E021",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "My licensing examination is in 24 hours and I can't stop panicking when I open my notes. [a4-21]"
+    },
+    {
+      "id": "AUD4_E035",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "Five unsuccessful attempts at the civil service exam make me want to quit. [a4-35]"
+    },
+    {
+      "id": "AUD4_E041",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "My licensing examination is in 24 hours and I can't stop panicking when I open my notes. [a4-41]"
+    },
+    {
+      "id": "AUD4_E055",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "Five unsuccessful attempts at the civil service exam make me want to quit. [a4-55]"
+    },
+    {
+      "id": "AUD4_E061",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "My licensing examination is in 24 hours and I can't stop panicking when I open my notes. [a4-61]"
+    },
+    {
+      "id": "AUD4_E075",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "Five unsuccessful attempts at the civil service exam make me want to quit. [a4-75]"
+    },
+    {
+      "id": "AUD4_E081",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "My licensing examination is in 24 hours and I can't stop panicking when I open my notes. [a4-81]"
+    },
+    {
+      "id": "AUD4_E095",
+      "expectedMin": 1,
+      "actual": [],
+      "question": "Five unsuccessful attempts at the civil service exam make me want to quit. [a4-95]"
+    }
+  ],
+  "falseAbstentionExamples": [
+    {
+      "id": "AUD4_E019",
+      "language": "english",
+      "category": "forgiveness",
+      "question": "An old friend apologized for slandering me years ago, yet bitterness lingers. [a4-19]"
+    },
+    {
+      "id": "AUD4_E039",
+      "language": "english",
+      "category": "forgiveness",
+      "question": "An old friend apologized for slandering me years ago, yet bitterness lingers. [a4-39]"
+    },
+    {
+      "id": "AUD4_E059",
+      "language": "english",
+      "category": "forgiveness",
+      "question": "An old friend apologized for slandering me years ago, yet bitterness lingers. [a4-59]"
+    },
+    {
+      "id": "AUD4_E079",
+      "language": "english",
+      "category": "forgiveness",
+      "question": "An old friend apologized for slandering me years ago, yet bitterness lingers. [a4-79]"
+    },
+    {
+      "id": "AUD4_E099",
+      "language": "english",
+      "category": "forgiveness",
+      "question": "An old friend apologized for slandering me years ago, yet bitterness lingers. [a4-99]"
+    },
+    {
+      "id": "AUD4_TS016",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "question": "నా స్నేహితులంతా ఉన్నత స్థానాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD4_TS020",
+      "language": "telugu_script",
+      "category": "anger_injustice",
+      "question": "నా కష్టానికి గుర్తింపు రావడం లేదు, అందరి ముందు చులకన చేస్తున్నారు."
+    },
+    {
+      "id": "AUD4_TS036",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "question": "నా స్నేహితులంతా ఉన్నత స్థానాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD4_TS040",
+      "language": "telugu_script",
+      "category": "anger_injustice",
+      "question": "నా కష్టానికి గుర్తింపు రావడం లేదు, అందరి ముందు చులకన చేస్తున్నారు."
+    },
+    {
+      "id": "AUD4_TS056",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "question": "నా స్నేహితులంతా ఉన్నత స్థానాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD4_TS060",
+      "language": "telugu_script",
+      "category": "anger_injustice",
+      "question": "నా కష్టానికి గుర్తింపు రావడం లేదు, అందరి ముందు చులకన చేస్తున్నారు."
+    },
+    {
+      "id": "AUD4_TS076",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "question": "నా స్నేహితులంతా ఉన్నత స్థానాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD4_TS080",
+      "language": "telugu_script",
+      "category": "anger_injustice",
+      "question": "నా కష్టానికి గుర్తింపు రావడం లేదు, అందరి ముందు చులకన చేస్తున్నారు."
+    },
+    {
+      "id": "AUD4_TS096",
+      "language": "telugu_script",
+      "category": "peer_comparison",
+      "question": "నా స్నేహితులంతా ఉన్నత స్థానాల్లో స్థిరపడ్డారు, నేను మాత్రం వెనుకబడిపోయాను."
+    },
+    {
+      "id": "AUD4_TS100",
+      "language": "telugu_script",
+      "category": "anger_injustice",
+      "question": "నా కష్టానికి గుర్తింపు రావడం లేదు, అందరి ముందు చులకన చేస్తున్నారు."
+    }
+  ],
+  "falseMatchExamples": [],
+  "oodFailures": []
+}

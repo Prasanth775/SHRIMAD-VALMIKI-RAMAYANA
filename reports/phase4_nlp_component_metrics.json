@@ -1,0 +1,66 @@
+{
+  "totalQuestions": 400,
+  "languageDetectionPercent": 95,
+  "normalizationPercent": 100,
+  "intentExtractionPercent": 100,
+  "directionalNegationPassed": 4,
+  "directionalNegationTotal": 6,
+  "directionalNegationPercent": 66.7,
+  "directionalNegationDetails": [
+    {
+      "q": "I respect him.",
+      "expectedNegated": false,
+      "expectedDir": "none",
+      "actualNegated": false,
+      "actualDir": "none",
+      "passed": true
+    },
+    {
+      "q": "I do not respect him.",
+      "expectedNegated": true,
+      "expectedDir": "user_to_other",
+      "actualNegated": true,
+      "actualDir": "user_to_other",
+      "passed": true
+    },
+    {
+      "q": "He does not respect me.",
+      "expectedNegated": true,
+      "expectedDir": "other_to_user",
+      "actualNegated": true,
+      "actualDir": "other_to_user",
+      "passed": true
+    },
+    {
+      "q": "I am not receiving respect.",
+      "expectedNegated": true,
+      "expectedDir": "lack_of_receipt",
+      "actualNegated": true,
+      "actualDir": "lack_of_receipt",
+      "passed": true
+    },
+    {
+      "q": "Nenu atanini respect cheyyanu.",
+      "expectedNegated": true,
+      "expectedDir": "user_to_other",
+      "actualNegated": false,
+      "actualDir": "none",
+      "passed": false
+    },
+    {
+      "q": "Atanu nannu respect cheyyatledu.",
+      "expectedNegated": true,
+      "expectedDir": "other_to_user",
+      "actualNegated": false,
+      "actualDir": "none",
+      "passed": false
+    }
+  ],
+  "emotionRecognitionPercent": 97.5,
+  "situationExtractionPercent": 93.8,
+  "coreferencePassed": 4,
+  "coreferenceTotal": 4,
+  "followUpPassed": 60,
+  "followUpTotal": 60,
+  "followUpPercent": 100
+}

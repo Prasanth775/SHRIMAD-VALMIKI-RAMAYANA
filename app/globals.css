@@ -1,0 +1,126 @@
+/* Local system serif and Devanagari font stacks (no external font CDN requests) */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #FCFBF7;
+  --foreground: #2B0608;
+}
+
+html.dark {
+  --background: #140F0D;
+  --foreground: #F5EFE4;
+  color-scheme: dark;
+}
+
+body {
+  color: var(--foreground);
+  background-color: var(--background);
+  font-family: 'Lora', Georgia, Cambria, serif;
+}
+
+/* Devotional Dark Mode overrides for existing ivory/parchment/maroon utility classes */
+html.dark body {
+  background-color: #140F0D !important;
+  color: #F5EFE4 !important;
+}
+
+html.dark .bg-\[\#FFFDF7\],
+html.dark .bg-\[\#FFFDF7\]\/95,
+html.dark .bg-\[\#FFFDF7\]\/90,
+html.dark .bg-\[\#FFFDF7\]\/60,
+html.dark .bg-white,
+html.dark .bg-cream-50,
+html.dark .bg-cream-50\/90 {
+  background-color: #1E1613 !important;
+}
+
+html.dark .bg-\[\#FAF5E9\],
+html.dark .bg-\[\#FAF5E9\]\/95,
+html.dark .bg-\[\#FAF5E9\]\/90,
+html.dark .bg-\[\#FAF5E9\]\/85,
+html.dark .bg-\[\#FAF5E9\]\/80,
+html.dark .bg-\[\#FAF5E9\]\/75,
+html.dark .bg-\[\#FAF5E9\]\/65,
+html.dark .bg-cream-100,
+html.dark .bg-cream-200 {
+  background-color: #261B17 !important;
+}
+
+html.dark .text-maroon-950,
+html.dark .text-maroon-950\/90,
+html.dark .text-maroon-950\/85,
+html.dark .text-maroon-900,
+html.dark .text-maroon-900\/90,
+html.dark .text-maroon-900\/85,
+html.dark .text-maroon-900\/80,
+html.dark .text-gray-900,
+html.dark .text-slate-900 {
+  color: #F5EFE4 !important;
+}
+
+html.dark .text-maroon-800,
+html.dark .text-maroon-800\/85,
+html.dark .text-maroon-800\/80,
+html.dark .text-maroon-800\/75,
+html.dark .text-maroon-700,
+html.dark .text-maroon-700\/70,
+html.dark .text-gray-700,
+html.dark .text-gray-600 {
+  color: #D7CBB8 !important;
+}
+
+html.dark .text-\[\#8C6A18\] {
+  color: #E5C55D !important;
+}
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  background-color: #1A1310 !important;
+  color: #F5EFE4 !important;
+  border-color: rgba(212, 175, 55, 0.35) !important;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-sanskrit {
+  font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Sanskrit', serif;
+}
+
+/* Regal Gold Gradient text */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #B38F28 0%, #D4AF37 50%, #8C6A18 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Regal Maroon Gradient text */
+.text-maroon-gradient {
+  background: linear-gradient(135deg, #7A1C20 0%, #541215 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Ornate decorative borders */
+.border-gold-glow {
+  border-color: #D4AF37;
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.divine-scroll-bar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.divine-scroll-bar::-webkit-scrollbar-track {
+  background: #F7F3E9;
+}
+
+.divine-scroll-bar::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}

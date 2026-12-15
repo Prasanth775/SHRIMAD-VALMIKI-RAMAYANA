@@ -1,0 +1,51 @@
+{
+  "phase3_7_150_summary": {
+    "totalUnseen": 150,
+    "fullPassCount": 83,
+    "fullPassPercent": 55.3,
+    "genuinePartialMatchCount": 49,
+    "genuinePartialMatchPercent": 32.7,
+    "combinedValidRelevantPercent": 88,
+    "falseMatchCount": 12,
+    "falseMatchesAmongStrongCount": 2,
+    "falseAbstentionCount": 6,
+    "falseAbstentionPercent": 4,
+    "failCount": 0,
+    "shlokaVerifiedPercent": 100,
+    "abstentionAccuracyPercent": 100,
+    "followUpAccuracyPercent": 100,
+    "byLanguage": {
+      "english": {
+        "total": 40,
+        "fullPass": 17,
+        "partial": 14
+      },
+      "telugu_script": {
+        "total": 35,
+        "fullPass": 24,
+        "partial": 9
+      },
+      "telugu_translit": {
+        "total": 40,
+        "fullPass": 23,
+        "partial": 13
+      },
+      "mixed": {
+        "total": 35,
+        "fullPass": 19,
+        "partial": 13
+      }
+    }
+  },
+  "phase3_8_200_summary": {
+    "total": 200,
+    "fullPassCount": 120,
+    "fullPassPercent": 60,
+    "partialMatchCount": 75,
+    "partialMatchPercent": 37.5,
+    "combinedRelevantPercent": 97.5,
+    "falseAbstentionCount": 5,
+    "falseAbstentionPercent": 2.5,
+    "shlokaVerifiedPercent": 100
+  }
+}

@@ -1,0 +1,815 @@
+{
+  "totalVerified": 90,
+  "records": [
+    {
+      "id": "A001",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.37.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A002",
+      "incidentId": "INC_014",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.14.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A003",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A004",
+      "incidentId": "INC_012",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A005",
+      "incidentId": "EVT_BALA_076",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.76.6",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A006",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A007",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.46.32",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A008",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A009",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A010",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A011",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.46.32",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A012",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.100.15",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A013",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.3",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A014",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A015",
+      "incidentId": "INC_008",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.107.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A016",
+      "incidentId": "INC_039",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.7.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A017",
+      "incidentId": "INC_054",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.112.26",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A018",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.37.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A019",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A020",
+      "incidentId": "EVT_UTTARA_016",
+      "kanda": "Uttara Kanda",
+      "shlokaRef": "7.16.26",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A021",
+      "incidentId": "INC_009",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.25",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A022",
+      "incidentId": "INC_048",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.107.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A023",
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.27.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A024",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A025",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A026",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A027",
+      "incidentId": "EVT_AYODHYA_109",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.109.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A028",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A029",
+      "incidentId": "INC_051",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.74.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A030",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.46.32",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A031",
+      "incidentId": "INC_012",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A032",
+      "incidentId": "INC_005",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.50.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A033",
+      "incidentId": "INC_067",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.17.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A034",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A035",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.46.32",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A036",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A037",
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.27.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A038",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.3",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A039",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A040",
+      "incidentId": "INC_022",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.5.17",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A041",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A042",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A043",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A044",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A045",
+      "incidentId": "EVT_BALA_076",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.76.6",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A046",
+      "incidentId": "EVT_BALA_002",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.2.15",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A047",
+      "incidentId": "INC_049",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A048",
+      "incidentId": "INC_005",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.50.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A049",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A050",
+      "incidentId": "INC_039",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.7.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A051",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A052",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A053",
+      "incidentId": "INC_032",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.22.45",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A054",
+      "incidentId": "INC_070",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A055",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A056",
+      "incidentId": "INC_004",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.58",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A057",
+      "incidentId": "INC_042",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.3",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A058",
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.30.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A059",
+      "incidentId": "INC_024",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.46.32",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A060",
+      "incidentId": "INC_019",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.19.22",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A061",
+      "incidentId": "INC_007",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A062",
+      "incidentId": "EVT_BALA_002",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.2.15",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A063",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A064",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A065",
+      "incidentId": "INC_002",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A066",
+      "incidentId": "INC_050",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.30.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A067",
+      "incidentId": "INC_045",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.56.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A068",
+      "incidentId": "EVT_UTTARA_016",
+      "kanda": "Uttara Kanda",
+      "shlokaRef": "7.16.26",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A069",
+      "incidentId": "INC_008",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.107.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A070",
+      "incidentId": "INC_011",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.100.15",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A071",
+      "incidentId": "INC_006",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.66.7",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A072",
+      "incidentId": "EVT_AYODHYA_109",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.109.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A073",
+      "incidentId": "INC_060",
+      "kanda": "Uttara Kanda",
+      "shlokaRef": "7.53.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A074",
+      "incidentId": "INC_025",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.5.18",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A075",
+      "incidentId": "INC_010",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.22.12",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A076",
+      "incidentId": "INC_037",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A077",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A078",
+      "incidentId": "INC_049",
+      "kanda": "Sundara Kanda",
+      "shlokaRef": "5.13.52",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A079",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "STRONG_THEMATIC_MATCH"
+    },
+    {
+      "id": "A080",
+      "incidentId": "INC_016",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.27.1",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A081",
+      "incidentId": "INC_013",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A082",
+      "incidentId": "INC_037",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.22.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A083",
+      "incidentId": "INC_058",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.112.26",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A084",
+      "incidentId": "INC_025",
+      "kanda": "Kishkindha Kanda",
+      "shlokaRef": "4.5.18",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A085",
+      "incidentId": "INC_035",
+      "kanda": "Aranya Kanda",
+      "shlokaRef": "3.37.2",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A086",
+      "incidentId": "EVT_BALA_042",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.42.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A087",
+      "incidentId": "INC_036",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.100.58",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A088",
+      "incidentId": "INC_053",
+      "kanda": "Ayodhya Kanda",
+      "shlokaRef": "2.109.13",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    },
+    {
+      "id": "A089",
+      "incidentId": "INC_057",
+      "kanda": "Bala Kanda",
+      "shlokaRef": "1.26.5",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "DIRECT_MATCH"
+    },
+    {
+      "id": "A090",
+      "incidentId": "INC_058",
+      "kanda": "Yuddha Kanda",
+      "shlokaRef": "6.112.26",
+      "foundInCorpus": true,
+      "verificationStatus": "Verified",
+      "relevanceTier": "PARTIAL_MATCH"
+    }
+  ]
+}

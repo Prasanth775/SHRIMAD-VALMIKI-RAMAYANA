@@ -1,0 +1,28 @@
+{
+  "createdAt": "2026-12-01T13:08:36.152Z",
+  "featureNames": [
+    "situationSimilarity",
+    "rootCauseSimilarity",
+    "contextSimilarity",
+    "emotionalSimilarity",
+    "characterActionRelevance",
+    "decisionSimilarity",
+    "consequenceSimilarity",
+    "lifePrincipleRelevance",
+    "evidenceSupport",
+    "bm25Normalized",
+    "denseE5Score",
+    "intentProfileScore",
+    "compatibilityMatch",
+    "contradictionPenalty"
+  ],
+  "totalRows": 135,
+  "positives": 32,
+  "negatives": 103,
+  "splits": {
+    "train": 91,
+    "val": 24,
+    "test": 20
+  },
+  "familyCount": 16
+}

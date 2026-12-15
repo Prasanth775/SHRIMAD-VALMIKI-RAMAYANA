@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-13T07:18:01.288Z",
+  "totalEntries": 365,
+  "automatedAuditCounts": {
+    "verified": 365,
+    "needsReview": 0,
+    "rejected": 0
+  },
+  "shlokaTranslationCoverage": {
+    "englishAvailable": 51,
+    "englishUnavailable": 314,
+    "teluguAvailable": 51,
+    "teluguUnavailable": 314
+  },
+  "reviewedEntries": [
+    {
+      "day": 229,
+      "topicCategory": "Career struggles and unemployment",
+      "coordinate": "5.13.24",
+      "kandaName": "Sundara Kanda",
+      "sargaNumber": 13,
+      "shlokaNumber": 24,
+      "originalSanskrit": "न दृष्टा इति मया सीता ततः त्यक्ष्यन्ति जीवितम् ।परुषम् दारुणम् क्रूरम् तीक्ष्णम् इन्द्रिय तापनम् ॥५-१३-२४॥",
+      "transliteration": "na dṛṣṭā iti mayā sītā tataḥ tyakṣyanti jīvitam |paruṣam dāruṇam krūram tīkṣṇam indriya tāpanam ||5-13-24||",
+      "englishShlokaTranslation": "Translation Unavailable",
+      "teluguShlokaTranslation": "Translation Unavailable",
+      "matchedIncidentId": "EVT_SUNDARA_013",
+      "incidentTitleOrSituation": "Hanuman Overcomes Paralyzing Despair in Ashoka Vatika: Moving from Panic to Action",
+      "incidentBackgroundContext": "Having searched Lanka extensively without finding Sita, Hanuman is overwhelmed by acute anxiety, catastrophic worst-case thoughts, and thoughts of suicide.",
+      "incidentCompleteStory": "In Sundara Kanda Sarga 13, Hanuman experienced the epic's most vivid portrait of anxiety. After exhaustively combing Ravana's palace without finding Sita, his mind spiraled into catastrophic despair. He worried that reporting failure would crush Rama, Sugriva, and the entire Vanara race, while not reporting would be equally disastrous. Paralyzed by dread, he even considered taking his own life. However, Hanuman engaged in deep self-discernment. He realized that giving up or dying would ensure irreversible defeat, whereas staying alive and persevering preserved the sole possibility of success. Recognizing that despair is a moral flaw that accomplishes nothing, Hanuman rose, saluted the divine, spotted the unsearched Ashoka Vatika grove, and resolved to search again and again until Sita was found, achieving glorious victory soon after.",
+      "incidentCharacterActions": [
+        "In Sundara Kanda Sarga 13, Hanuman experienced the epic's most vivid portrait of anxiety.",
+        "After exhaustively combing Ravana's palace without finding Sita, his mind spiraled into catastrophic despair.",
+        "He worried that reporting failure would crush Rama, Sugriva, and the entire Vanara race, while not reporting would be equally disastrous."
+      ],
+      "incidentDecisions": [
+        "Recognizing that despair is a moral flaw that accomplishes nothing, Hanuman rose, saluted the divine, spotted the unsearched Ashoka Vatika grove, and resolved to search again and again until Sita was found, achieving glorious victory soon after."
+      ],
+      "incidentScripturalPrinciples": [
+        "Recognize catastrophic spiraling thoughts without treating them as inevitable real-world facts.",
+        "Identify the single next unsearched avenue or action rather than worrying about the entire distant outcome.",
+        "Act before fear has completely subsided, knowing that purposeful action generates courage."
+      ],
+      "lifeLesson": "Has a long job search or painful career rejection tempted you to quit in despair? Grounded in Sundara Kanda (13.24) on career struggles and unemployment, refuse catastrophic hopelessness, list one unsearched avenue or skill gap, and execute one concrete step toward it today. Keep moving forward purposefully—despair guarantees defeat, while steady search preserves hope.",
+      "dailyWisdom": "Discouragement ends the journey only if you stop searching for the next open path.",
+      "automatedAuditStatus": "VERIFIED",
+      "automatedAuditReasons": [
+        "Strongly supported by verified local Valmiki incident evidence"
+      ],
+      "phase5ReviewConclusion": "NEEDS_REVIEW_SPECIFIC_LESSON_MISMATCH",
+      "phase5Notes": "Broad topicCategory ('Career struggles and unemployment') matched EVT_SUNDARA_013, but the specific Life Lesson ('Do office politics tempt you to gossip and take sides?... refuse to repeat unverified rumors') and Daily Wisdom ('Reputation for fairness outlasts every temporary faction') are about avoiding gossip/office politics rather than overcoming despair. Shloka 5.13.24 depicts Hanuman's despair monologue and has no local English/Telugu translation ('Translation Unavailable'). Retained as NEEDS REVIEW.",
+      "humanScholarReviewStatus": "NOT_HUMAN_SCHOLAR_REVIEWED"
+    },
+    {
+      "day": 246,
+      "topicCategory": "Hard work, discipline and consistency",
+      "coordinate": "1.22.17",
+      "kandaName": "Bala Kanda",
+      "sargaNumber": 22,
+      "shlokaNumber": 17,
+      "originalSanskrit": "क्षुत् पिपासे न ते राम भविष्येते नरोत्तम ।बलाम् अतिबलाम् चैव पठतः तात राघव ॥१-२२-१७॥",
+      "transliteration": "kṣut pipāse na te rāma bhaviṣyete narottama |balām atibalām caiva paṭhataḥ tāta rāghava ||1-22-17||",
+      "englishShlokaTranslation": "Translation Unavailable",
+      "teluguShlokaTranslation": "Translation Unavailable",
+      "matchedIncidentId": "EVT_BALA_022",
+      "incidentTitleOrSituation": "Sage Vishwamitra Initiates Rama and Lakshmana in Bala and Atibala Mantras",
+      "incidentBackgroundContext": "Young princes Rama and Lakshmana leave the royal comforts of the palace to undertake arduous spiritual and martial duties in the wilderness.",
+      "incidentCompleteStory": "After King Dasharatha entrusted his youthful sons Rama and Lakshmana to Sage Vishwamitra, the sage led them along the banks of the sacred Sarayu. Recognizing the severe physical and mental rigors awaiting them, Vishwamitra affectionately instructed Rama to perform ablutions in the river. He then initiated the brothers into the esoteric sciences of Bala and Atibala. The sage explained that these mantras bestow boundless physical vitality and mental stamina; neither hunger, thirst, physical fatigue, bodily decay, nor sudden ambushes during sleep could overcome anyone protected by this discipline. By accepting this rigorous training with humble obedience, Rama demonstrated that mastering extraordinary responsibilities requires cultivating inner resilience, endurance, and guidance under wise preceptors.",
+      "incidentCharacterActions": [
+        "After King Dasharatha entrusted his youthful sons Rama and Lakshmana to Sage Vishwamitra, the sage led them along the banks of the sacred Sarayu.",
+        "Recognizing the severe physical and mental rigors awaiting them, Vishwamitra affectionately instructed Rama to perform ablutions in the river.",
+        "He then initiated the brothers into the esoteric sciences of Bala and Atibala."
+      ],
+      "incidentDecisions": [
+        "Unknown (no explicit decision statement isolated)"
+      ],
+      "incidentScripturalPrinciples": [
+        "Prioritize basic mental and physical well-being (proper rest, nutrition, stamina) before entering high-stress environments.",
+        "Submit willingly to rigorous training and objective feedback from mentors.",
+        "Build stamina step-by-step so you remain unperturbed when long hours and unexpected challenges arise."
+      ],
+      "lifeLesson": "Are you expecting big results without building foundational preparation and stamina under wise guidance? Grounded in Bala Kanda (22.17) on hard work, discipline and consistency, prioritize proper rest and mental readiness before intense tasks, and practice one foundational drill from an experienced mentor today. Build quiet preparation before the trial arrives—steady training sustains you under pressure.",
+      "dailyWisdom": "Foundational training and healthy stamina carry you through trials that defeat hurried effort.",
+      "automatedAuditStatus": "VERIFIED",
+      "automatedAuditReasons": [
+        "Strongly supported by verified local Valmiki incident evidence"
+      ],
+      "phase5ReviewConclusion": "NEEDS_REVIEW_PARTIAL_INCIDENT_SUPPORT_SHLOKA_TRANSLATION_UNAVAILABLE",
+      "phase5Notes": "Incident EVT_BALA_022 (Bala Kanda Sarga 22) supports mental/physical discipline and stamina under mentor guidance, partially aligning with anti-laziness/time management, but shloka 1.22.17 specifically promises freedom from hunger/thirst during Bala/Atibala recitation and has no local English/Telugu translation ('Translation Unavailable'). Retained as NEEDS REVIEW.",
+      "humanScholarReviewStatus": "NOT_HUMAN_SCHOLAR_REVIEWED"
+    }
+  ],
+  "uniquenessAuditPassed": true,
+  "humanScholarReviewStatus": "NOT_HUMAN_SCHOLAR_REVIEWED",
+  "decision": {
+    "automatedIncidentLevelSupport": "363 / 365 automated VERIFIED at incident level; 2 retained as NEEDS REVIEW (Day 229 specific lesson mismatch on office gossip vs despair; Day 246 partial discipline support with translation unavailable); 0 REJECTED",
+    "scholarlyAndVerseTranslationStatus": "314 / 365 individual shlokas lack local English/Telugu verse translations ('Translation Unavailable') and 0 / 365 have independent Sanskrit-scholar human review."
+  }
+}

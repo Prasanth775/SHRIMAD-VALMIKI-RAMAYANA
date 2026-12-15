@@ -1,0 +1,365 @@
+{
+  "timestamp": "2026-12-01T13:08:39.272Z",
+  "trainingDurationMs": 131,
+  "datasetSizes": {
+    "train": 91,
+    "val": 24,
+    "test": 20
+  },
+  "models": {
+    "logistic_regression": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 0.75,
+            "recall": 1
+          },
+          {
+            "threshold": 0.4,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.5,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.6,
+            "precision": 1,
+            "recall": 1
+          },
+          {
+            "threshold": 0.7,
+            "precision": 1,
+            "recall": 0.8333
+          },
+          {
+            "threshold": 0.8,
+            "precision": 1,
+            "recall": 0.5
+          },
+          {
+            "threshold": 0.9,
+            "precision": 1,
+            "recall": 0.5
+          }
+        ],
+        "fpCases": [
+          {
+            "question": "Someone insulted me publicly at work and rage is clouding my judgment.",
+            "incidentId": "INC_069",
+            "prob": 0.5594
+          }
+        ],
+        "fnCases": []
+      },
+      "test": {
+        "accuracy": 0.95,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "confusionMatrix": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 15,
+          "fn": 1
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 1,
+            "recall": 1
+          },
+          {
+            "threshold": 0.4,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.5,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.6,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.7,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.8,
+            "precision": 1,
+            "recall": 0.4
+          },
+          {
+            "threshold": 0.9,
+            "precision": 1,
+            "recall": 0.4
+          }
+        ],
+        "fpCases": [],
+        "fnCases": [
+          {
+            "question": "My team members refuse to cooperate during a critical project launch.",
+            "incidentId": "INC_032",
+            "prob": 0.3849
+          }
+        ]
+      }
+    },
+    "mlp_cross_encoder": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.4,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.5,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.6,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.7,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.8,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.9,
+            "precision": 0.8571,
+            "recall": 1
+          }
+        ],
+        "fpCases": [
+          {
+            "question": "తప్పుడు లెక్కలు రాయమని బాస్ ఒత్తిడి చేస్తున్నారు, ధర్మం ప్రకారం ఏం చేయాలి?",
+            "incidentId": "INC_069",
+            "prob": 0.948
+          }
+        ],
+        "fnCases": []
+      },
+      "test": {
+        "accuracy": 0.9,
+        "precision": 1,
+        "recall": 0.6,
+        "f1": 0.75,
+        "confusionMatrix": {
+          "tp": 3,
+          "fp": 0,
+          "tn": 15,
+          "fn": 2
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.4,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.5,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.6,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.7,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.8,
+            "precision": 1,
+            "recall": 0.6
+          },
+          {
+            "threshold": 0.9,
+            "precision": 1,
+            "recall": 0.4
+          }
+        ],
+        "fpCases": [],
+        "fnCases": [
+          {
+            "question": "Keeping a solemn promise I made now requires great personal sacrifice.",
+            "incidentId": "INC_054",
+            "prob": 0.0417
+          },
+          {
+            "question": "Ichina maata nilabettukovadaniki chala kashtam vastondi, em cheyali?",
+            "incidentId": "INC_054",
+            "prob": 0.0361
+          }
+        ]
+      }
+    },
+    "boosted_stumps": {
+      "val": {
+        "accuracy": 0.9583,
+        "precision": 0.8571,
+        "recall": 1,
+        "f1": 0.9231,
+        "confusionMatrix": {
+          "tp": 6,
+          "fp": 1,
+          "tn": 17,
+          "fn": 0
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 0.4615,
+            "recall": 1
+          },
+          {
+            "threshold": 0.4,
+            "precision": 0.6667,
+            "recall": 1
+          },
+          {
+            "threshold": 0.5,
+            "precision": 0.8571,
+            "recall": 1
+          },
+          {
+            "threshold": 0.6,
+            "precision": 1,
+            "recall": 1
+          },
+          {
+            "threshold": 0.7,
+            "precision": 1,
+            "recall": 0.5
+          },
+          {
+            "threshold": 0.8,
+            "precision": 1,
+            "recall": 0.3333
+          },
+          {
+            "threshold": 0.9,
+            "precision": 1,
+            "recall": 0
+          }
+        ],
+        "fpCases": [
+          {
+            "question": "తప్పుడు లెక్కలు రాయమని బాస్ ఒత్తిడి చేస్తున్నారు, ధర్మం ప్రకారం ఏం చేయాలి?",
+            "incidentId": "INC_046",
+            "prob": 0.545
+          }
+        ],
+        "fnCases": []
+      },
+      "test": {
+        "accuracy": 0.95,
+        "precision": 1,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "confusionMatrix": {
+          "tp": 4,
+          "fp": 0,
+          "tn": 15,
+          "fn": 1
+        },
+        "prCurve": [
+          {
+            "threshold": 0.3,
+            "precision": 0.8,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.4,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.5,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.6,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.7,
+            "precision": 1,
+            "recall": 0.8
+          },
+          {
+            "threshold": 0.8,
+            "precision": 1,
+            "recall": 0.2
+          },
+          {
+            "threshold": 0.9,
+            "precision": 1,
+            "recall": 0
+          }
+        ],
+        "fpCases": [],
+        "fnCases": [
+          {
+            "question": "My team members refuse to cooperate during a critical project launch.",
+            "incidentId": "INC_032",
+            "prob": 0.2402
+          }
+        ]
+      }
+    }
+  },
+  "bestModelName": "logistic_regression"
+}

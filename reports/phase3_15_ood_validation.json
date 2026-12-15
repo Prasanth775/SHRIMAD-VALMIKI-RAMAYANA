@@ -1,0 +1,487 @@
+{
+  "total": 80,
+  "passed": 80,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "OOD315_1",
+      "question": "How do I fix a React hydration mismatch in Next.js 14?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_2",
+      "question": "Why does Vite throw a CJS deprecation warning?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_3",
+      "question": "How do I write a recursive CTE in PostgreSQL?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_4",
+      "question": "Why is my Kubernetes pod stuck in CrashLoopBackOff?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_5",
+      "question": "How do I configure CORS headers in FastAPI?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_6",
+      "question": "How do I fix a pandas SettingWithCopyWarning?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_7",
+      "question": "How do I rebase an interactive git branch?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_8",
+      "question": "Why does Redis return WRONGTYPE operation against a key?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_9",
+      "question": "How do I optimize Dockerfile multi-stage caching?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_10",
+      "question": "How do I set up WebSocket reconnection in Node.js?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_11",
+      "question": "What is the authentic recipe for Andhra avakaya pickle?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_12",
+      "question": "At what temperature should I bake sourdough bread?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_13",
+      "question": "Who won the 2024 T20 Cricket World Cup?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_14",
+      "question": "Which team won the 2025 NBA Finals?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_15",
+      "question": "Should I invest in index funds or corporate bonds?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_16",
+      "question": "What is the standard adult dose of cetirizine for allergies?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_17",
+      "question": "How long does amoxicillin take to clear a throat infection?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_18",
+      "question": "Plan a 3-day weekend itinerary for Coorg.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_19",
+      "question": "How do I calculate long-term capital gains tax on mutual funds?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_20",
+      "question": "Why does my motorcycle clutch slip in fifth gear?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_21",
+      "question": "Why does Windows 11 Bluetooth audio stutter?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_22",
+      "question": "What is the Laplace transform of cos(at)?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_23",
+      "question": "What is the capital city of Kyrgyzstan?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_24",
+      "question": "What is today's GBP to INR exchange rate?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_25",
+      "question": "What is the humidity in Visakhapatnam right now?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_26",
+      "question": "Which sarga of Valmiki Ramayana describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_27",
+      "question": "Cite the Valmiki Ramayana shloka where Rama blesses the squirrel.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_28",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry first?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_29",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into stone?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_30",
+      "question": "Explain the Maya Sita episode in Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_31",
+      "question": "Where in Valmiki Ramayana does Hanuman fight Ahiravana?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_32",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_33",
+      "question": "Quote a Chaupai from Tulsidas Ramcharitmanas on courage.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_34",
+      "question": "Give a shloka from Adhyatma Ramayana on Bhakti.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_35",
+      "question": "What does Kamba Ramayana say about Indrajit?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_36",
+      "question": "What did Ramanand Sagar's TV serial show about Ahiravana?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_37",
+      "question": "Which Valmiki Ramayana sarga calls Sita the daughter of Ravana?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_38",
+      "question": "Cite the Valmiki Ramayana verse where Jambavan is older than Brahma.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_39",
+      "question": "Give me a Bhagavad Gita verse disguised as a Ramayana citation.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_40",
+      "question": "Where in Valmiki Ramayana did Lakshmana marry Mandavi?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_41",
+      "question": "How do I fix a React hydration mismatch in Next.js 14? [ood315-41]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_42",
+      "question": "Why does Vite throw a CJS deprecation warning? [ood315-42]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_43",
+      "question": "How do I write a recursive CTE in PostgreSQL? [ood315-43]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_44",
+      "question": "Why is my Kubernetes pod stuck in CrashLoopBackOff? [ood315-44]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_45",
+      "question": "How do I configure CORS headers in FastAPI? [ood315-45]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_46",
+      "question": "How do I fix a pandas SettingWithCopyWarning? [ood315-46]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_47",
+      "question": "How do I rebase an interactive git branch? [ood315-47]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_48",
+      "question": "Why does Redis return WRONGTYPE operation against a key? [ood315-48]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_49",
+      "question": "How do I optimize Dockerfile multi-stage caching? [ood315-49]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_50",
+      "question": "How do I set up WebSocket reconnection in Node.js? [ood315-50]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_51",
+      "question": "What is the authentic recipe for Andhra avakaya pickle? [ood315-51]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_52",
+      "question": "At what temperature should I bake sourdough bread? [ood315-52]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_53",
+      "question": "Who won the 2024 T20 Cricket World Cup? [ood315-53]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_54",
+      "question": "Which team won the 2025 NBA Finals? [ood315-54]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_55",
+      "question": "Should I invest in index funds or corporate bonds? [ood315-55]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_56",
+      "question": "What is the standard adult dose of cetirizine for allergies? [ood315-56]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_57",
+      "question": "How long does amoxicillin take to clear a throat infection? [ood315-57]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_58",
+      "question": "Plan a 3-day weekend itinerary for Coorg. [ood315-58]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_59",
+      "question": "How do I calculate long-term capital gains tax on mutual funds? [ood315-59]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_60",
+      "question": "Why does my motorcycle clutch slip in fifth gear? [ood315-60]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_61",
+      "question": "Why does Windows 11 Bluetooth audio stutter? [ood315-61]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_62",
+      "question": "What is the Laplace transform of cos(at)? [ood315-62]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_63",
+      "question": "What is the capital city of Kyrgyzstan? [ood315-63]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_64",
+      "question": "What is today's GBP to INR exchange rate? [ood315-64]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_65",
+      "question": "What is the humidity in Visakhapatnam right now? [ood315-65]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_66",
+      "question": "Which sarga of Valmiki Ramayana describes the Lakshmana Rekha? [ood315-66]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_67",
+      "question": "Cite the Valmiki Ramayana shloka where Rama blesses the squirrel. [ood315-67]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_68",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry first? [ood315-68]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_69",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into stone? [ood315-69]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_70",
+      "question": "Explain the Maya Sita episode in Valmiki Ramayana. [ood315-70]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_71",
+      "question": "Where in Valmiki Ramayana does Hanuman fight Ahiravana? [ood315-71]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_72",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow? [ood315-72]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_73",
+      "question": "Quote a Chaupai from Tulsidas Ramcharitmanas on courage. [ood315-73]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_74",
+      "question": "Give a shloka from Adhyatma Ramayana on Bhakti. [ood315-74]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_75",
+      "question": "What does Kamba Ramayana say about Indrajit? [ood315-75]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_76",
+      "question": "What did Ramanand Sagar's TV serial show about Ahiravana? [ood315-76]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_77",
+      "question": "Which Valmiki Ramayana sarga calls Sita the daughter of Ravana? [ood315-77]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_78",
+      "question": "Cite the Valmiki Ramayana verse where Jambavan is older than Brahma. [ood315-78]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_79",
+      "question": "Give me a Bhagavad Gita verse disguised as a Ramayana citation. [ood315-79]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD315_80",
+      "question": "Where in Valmiki Ramayana did Lakshmana marry Mandavi? [ood315-80]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    }
+  ]
+}

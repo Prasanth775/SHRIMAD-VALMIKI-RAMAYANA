@@ -1,0 +1,2559 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "1.76.6::b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79::te::local-nlp-v1": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 76,
+      "shloka": 6,
+      "coordinate": "1.76.6",
+      "originalSanskrit": "ब्राह्मणो असि इति पूज्यो मे विश्वामित्र कृतेन च ।तस्मात् शक्तो न ते राम मोक्तुम् प्राण हरम् शरम् ॥१-७६-६॥",
+      "sourceHash": "b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79",
+      "targetLanguage": "te",
+      "translationText": "పాక్షిక పదాల అర్థం (24% కవరేజ్ — పూర్తి వాక్య అనువాదం కాదు): इति: అని · च: మరియు · न: కాదు, లేదు · राम: శ్రీరాముడు",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T07:28:15.418Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (24% coverage; 13 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 24,
+        "resolvedWords": [
+          {
+            "devanagari": "इति",
+            "iast": "iti",
+            "grammaticalRole": "particle",
+            "englishMeaning": "thus (closing quotation marker)",
+            "teluguMeaning": "అని"
+          },
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "ब्राह्मणो",
+          "असि",
+          "पूज्यो",
+          "मे",
+          "विश्वामित्र",
+          "कृतेन",
+          "तस्मात्",
+          "शक्तो",
+          "ते",
+          "मोक्तुम्",
+          "प्राण",
+          "हरम्",
+          "शरम्"
+        ]
+      }
+    },
+    "1.76.6::b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79::en::local-nlp-v1": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 76,
+      "shloka": 6,
+      "coordinate": "1.76.6",
+      "originalSanskrit": "ब्राह्मणो असि इति पूज्यो मे विश्वामित्र कृतेन च ।तस्मात् शक्तो न ते राम मोक्तुम् प्राण हरम् शरम् ॥१-७६-६॥",
+      "sourceHash": "b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79",
+      "targetLanguage": "en",
+      "translationText": "Partial lexical gloss (24% coverage — incomplete sentence translation): iti (particle): thus (closing quotation marker); ca (particle): and (connective); na (particle): not; rāma (noun): Rama (the pleasing one)",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T07:28:15.632Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (24% coverage; 13 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 24,
+        "resolvedWords": [
+          {
+            "devanagari": "इति",
+            "iast": "iti",
+            "grammaticalRole": "particle",
+            "englishMeaning": "thus (closing quotation marker)",
+            "teluguMeaning": "అని"
+          },
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "ब्राह्मणो",
+          "असि",
+          "पूज्यो",
+          "मे",
+          "विश्वामित्र",
+          "कृतेन",
+          "तस्मात्",
+          "शक्तो",
+          "ते",
+          "मोक्तुम्",
+          "प्राण",
+          "हरम्",
+          "शरम्"
+        ]
+      }
+    },
+    "5.13.52::9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00::te::local-nlp-v1": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 52,
+      "coordinate": "5.13.52",
+      "originalSanskrit": "ध्यान शोका परीत आत्मा चिन्तयाम् आस वानरः ।यावत् सीताम् न पश्यामि राम पत्नीम् यशस्विनीम् ॥५-१३-५२॥",
+      "sourceHash": "9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00",
+      "targetLanguage": "te",
+      "translationText": "పాక్షిక పదాల అర్థం (71% కవరేజ్ — పూర్తి వాక్య అనువాదం కాదు): वानरः: వానరుడు · सीताम्: సీతను · न: కాదు, లేదు · राम: శ్రీరాముడు",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T07:28:15.771Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (71% coverage; 4 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 71,
+        "resolvedWords": [
+          {
+            "devanagari": "आत्मा",
+            "iast": "ātmā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "the self, soul",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "चिन्तयाम्",
+            "iast": "cintayām",
+            "grammaticalRole": "verb",
+            "englishMeaning": "reflected, pondered (periphrastic)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "आस",
+            "iast": "āsa",
+            "grammaticalRole": "verb",
+            "englishMeaning": "was (aorist of as)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "वानरः",
+            "iast": "vānaraḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "monkey, Vanara being",
+            "teluguMeaning": "వానరుడు"
+          },
+          {
+            "devanagari": "यावत्",
+            "iast": "yāvat",
+            "grammaticalRole": "particle",
+            "englishMeaning": "as long as, until, while",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "सीताम्",
+            "iast": "sītām",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (accusative)",
+            "teluguMeaning": "సీతను"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "पश्यामि",
+            "iast": "paśyāmi",
+            "grammaticalRole": "verb",
+            "englishMeaning": "I see",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "यशस्विनीम्",
+            "iast": "yaśasvinīm",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "glorious, renowned (accusative feminine)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "ध्यान",
+          "शोका",
+          "परीत",
+          "पत्नीम्"
+        ]
+      }
+    },
+    "5.13.52::9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00::en::local-nlp-v1": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 52,
+      "coordinate": "5.13.52",
+      "originalSanskrit": "ध्यान शोका परीत आत्मा चिन्तयाम् आस वानरः ।यावत् सीताम् न पश्यामि राम पत्नीम् यशस्विनीम् ॥५-१३-५२॥",
+      "sourceHash": "9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00",
+      "targetLanguage": "en",
+      "translationText": "Partial lexical gloss (71% coverage — incomplete sentence translation): ātmā (noun): the self; cintayām (verb): reflected; āsa (verb): was (aorist of as); vānaraḥ (noun): monkey; yāvat (particle): as long as; sītām (noun): Sita (accusative); na (particle): not; paśyāmi (verb): I see; rāma (noun): Rama (the pleasing one); yaśasvinīm (adjective): glorious",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T07:28:15.790Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (71% coverage; 4 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 71,
+        "resolvedWords": [
+          {
+            "devanagari": "आत्मा",
+            "iast": "ātmā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "the self, soul",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "चिन्तयाम्",
+            "iast": "cintayām",
+            "grammaticalRole": "verb",
+            "englishMeaning": "reflected, pondered (periphrastic)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "आस",
+            "iast": "āsa",
+            "grammaticalRole": "verb",
+            "englishMeaning": "was (aorist of as)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "वानरः",
+            "iast": "vānaraḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "monkey, Vanara being",
+            "teluguMeaning": "వానరుడు"
+          },
+          {
+            "devanagari": "यावत्",
+            "iast": "yāvat",
+            "grammaticalRole": "particle",
+            "englishMeaning": "as long as, until, while",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "सीताम्",
+            "iast": "sītām",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (accusative)",
+            "teluguMeaning": "సీతను"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "पश्यामि",
+            "iast": "paśyāmi",
+            "grammaticalRole": "verb",
+            "englishMeaning": "I see",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "यशस्विनीम्",
+            "iast": "yaśasvinīm",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "glorious, renowned (accusative feminine)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "ध्यान",
+          "शोका",
+          "परीत",
+          "पत्नीम्"
+        ]
+      }
+    },
+    "7.16.26::2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b::te::local-nlp-v1": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 16,
+      "shloka": 26,
+      "coordinate": "7.16.26",
+      "originalSanskrit": "चालनात्पर्वतस्यैव गणा देवस्य कम्पिताः ।चचाल पार्वती चापि तदा ऽ ऽश्लिष्टा महेश्वरम् ।। ७.१६.२६ ॥",
+      "sourceHash": "2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T07:28:15.899Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/11 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "चालनात्पर्वतस्यैव",
+          "गणा",
+          "देवस्य",
+          "कम्पिताः",
+          "चचाल",
+          "पार्वती",
+          "चापि",
+          "तदा",
+          "ऽ",
+          "ऽश्लिष्टा",
+          "महेश्वरम्"
+        ]
+      }
+    },
+    "7.16.26::2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b::en::local-nlp-v1": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 16,
+      "shloka": 26,
+      "coordinate": "7.16.26",
+      "originalSanskrit": "चालनात्पर्वतस्यैव गणा देवस्य कम्पिताः ।चचाल पार्वती चापि तदा ऽ ऽश्लिष्टा महेश्वरम् ।। ७.१६.२६ ॥",
+      "sourceHash": "2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b",
+      "targetLanguage": "en",
+      "translationText": "Local Sanskrit lexicon coverage is insufficient to translate this shloka.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T07:28:15.924Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/11 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "चालनात्पर्वतस्यैव",
+          "गणा",
+          "देवस्य",
+          "कम्पिताः",
+          "चचाल",
+          "पार्वती",
+          "चापि",
+          "तदा",
+          "ऽ",
+          "ऽश्लिष्टा",
+          "महेश्वरम्"
+        ]
+      }
+    },
+    "3.50.12::eeb593fcdc1440ab441650d34f02263aa8396863039b679d12a0a5a73ea57991::en::local-nlp-v1": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 50,
+      "shloka": 12,
+      "coordinate": "3.50.12",
+      "originalSanskrit": "काम स्वभावो यः सः असौ न शक्यः तम् प्रमार्जितुम् ।न हि दुष्ट आत्मनाम् आर्यम् आवसति आलये चिरम् ॥३-५०-१२॥",
+      "sourceHash": "eeb593fcdc1440ab441650d34f02263aa8396863039b679d12a0a5a73ea57991",
+      "targetLanguage": "en",
+      "translationText": "Partial lexical gloss (29% coverage — incomplete sentence translation): kāma (noun): desire; na (particle): not; na (particle): not; hi (particle): indeed; ārya (noun): noble one",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T09:54:14.833Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (29% coverage; 12 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 29,
+        "resolvedWords": [
+          {
+            "devanagari": "काम",
+            "iast": "kāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "desire, love",
+            "teluguMeaning": "కోరిక, కామము"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "हि",
+            "iast": "hi",
+            "grammaticalRole": "particle",
+            "englishMeaning": "indeed, verily, because",
+            "teluguMeaning": "నిశ్చయముగా"
+          },
+          {
+            "devanagari": "आर्यम्",
+            "iast": "ārya",
+            "grammaticalRole": "noun",
+            "englishMeaning": "noble one, O honourable sir",
+            "teluguMeaning": null,
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          }
+        ],
+        "unresolvedWords": [
+          "स्वभावो",
+          "यः",
+          "सः",
+          "असौ",
+          "शक्यः",
+          "तम्",
+          "प्रमार्जितुम्",
+          "दुष्ट",
+          "आत्मनाम्",
+          "आवसति",
+          "आलये",
+          "चिरम्"
+        ]
+      }
+    },
+    "3.50.12::eeb593fcdc1440ab441650d34f02263aa8396863039b679d12a0a5a73ea57991::te::local-nlp-v1": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 50,
+      "shloka": 12,
+      "coordinate": "3.50.12",
+      "originalSanskrit": "काम स्वभावो यः सः असौ न शक्यः तम् प्रमार्जितुम् ।न हि दुष्ट आत्मनाम् आर्यम् आवसति आलये चिरम् ॥३-५०-१२॥",
+      "sourceHash": "eeb593fcdc1440ab441650d34f02263aa8396863039b679d12a0a5a73ea57991",
+      "targetLanguage": "te",
+      "translationText": "పాక్షిక పదాల అర్థం (29% కవరేజ్ — పూర్తి వాక్య అనువాదం కాదు): काम: కోరిక, కామము · न: కాదు, లేదు · न: కాదు, లేదు · हि: నిశ్చయముగా",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v1",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:26:28.893Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (29% coverage; 12 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 29,
+        "resolvedWords": [
+          {
+            "devanagari": "काम",
+            "iast": "kāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "desire, love",
+            "teluguMeaning": "కోరిక, కామము"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "हि",
+            "iast": "hi",
+            "grammaticalRole": "particle",
+            "englishMeaning": "indeed, verily, because",
+            "teluguMeaning": "నిశ్చయముగా"
+          },
+          {
+            "devanagari": "आर्यम्",
+            "iast": "ārya",
+            "grammaticalRole": "noun",
+            "englishMeaning": "noble one, O honourable sir",
+            "teluguMeaning": null,
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          }
+        ],
+        "unresolvedWords": [
+          "स्वभावो",
+          "यः",
+          "सः",
+          "असौ",
+          "शक्यः",
+          "तम्",
+          "प्रमार्जितुम्",
+          "दुष्ट",
+          "आत्मनाम्",
+          "आवसति",
+          "आलये",
+          "चिरम्"
+        ]
+      }
+    },
+    "5.13.24::5dd403b12f8d373b964add62d0f16cb7efa790862caf0bdfad29a1c89986e907::te::local-nlp-v2": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 24,
+      "coordinate": "5.13.24",
+      "originalSanskrit": "न दृष्टा इति मया सीता ततः त्यक्ष्यन्ति जीवितम् ।परुषम् दारुणम् क्रूरम् तीक्ष्णम् इन्द्रिय तापनम् ॥५-१३-२४॥",
+      "sourceHash": "5dd403b12f8d373b964add62d0f16cb7efa790862caf0bdfad29a1c89986e907",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v2",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:29:23.019Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (21% coverage; 11 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 21,
+        "resolvedWords": [
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "इति",
+            "iast": "iti",
+            "grammaticalRole": "particle",
+            "englishMeaning": "thus (closing quotation marker)",
+            "teluguMeaning": "అని"
+          },
+          {
+            "devanagari": "सीता",
+            "iast": "sītā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (the furrow; name of Rama's consort)",
+            "teluguMeaning": "సీతాదేవి"
+          }
+        ],
+        "unresolvedWords": [
+          "दृष्टा",
+          "मया",
+          "ततः",
+          "त्यक्ष्यन्ति",
+          "जीवितम्",
+          "परुषम्",
+          "दारुणम्",
+          "क्रूरम्",
+          "तीक्ष्णम्",
+          "इन्द्रिय",
+          "तापनम्"
+        ]
+      }
+    },
+    "6.18.1::00f876fdcb9130aa8f9050ecb8d7d4404dfd56a0d89f6fd8cde5a0eaca961915::te::local-nlp-v2": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 18,
+      "shloka": 1,
+      "coordinate": "6.18.1",
+      "originalSanskrit": "राघवेन अभये दत्ते सम्नतो रावण अनुजः ।विभीषणो महाप्राज्ञो भूमिम् समवलोकयत् ॥६-१९-१॥।।",
+      "sourceHash": "00f876fdcb9130aa8f9050ecb8d7d4404dfd56a0d89f6fd8cde5a0eaca961915",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v2",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:29:23.056Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (10% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 10,
+        "resolvedWords": [
+          {
+            "devanagari": "रावण",
+            "iast": "rāvaṇa",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Ravana (the roarer)",
+            "teluguMeaning": "రావణుడు"
+          }
+        ],
+        "unresolvedWords": [
+          "राघवेन",
+          "अभये",
+          "दत्ते",
+          "सम्नतो",
+          "अनुजः",
+          "विभीषणो",
+          "महाप्राज्ञो",
+          "भूमिम्",
+          "समवलोकयत्"
+        ]
+      }
+    },
+    "7.49.1::5fcf91d2ba09c3a14834a28f45dbe03dff69dfe7bb258bf763ca90595d444d7c::te::local-nlp-v2": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 49,
+      "shloka": 1,
+      "coordinate": "7.49.1",
+      "originalSanskrit": "सीतां तु रुदतीं दृष्ट्वा ते तत्र मुनिदारकाः ।प्राद्रवन्यत्र भगवानास्ते वाल्मीकिरुग्रधीः ।। ७.४९.१ ॥",
+      "sourceHash": "5fcf91d2ba09c3a14834a28f45dbe03dff69dfe7bb258bf763ca90595d444d7c",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v2",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:29:23.100Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (20% coverage; 8 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 20,
+        "resolvedWords": [
+          {
+            "devanagari": "सीतां",
+            "iast": "sītā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (the furrow; name of Rama's consort)",
+            "teluguMeaning": "సీతాదేవి",
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          },
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          }
+        ],
+        "unresolvedWords": [
+          "रुदतीं",
+          "दृष्ट्वा",
+          "ते",
+          "तत्र",
+          "मुनिदारकाः",
+          "प्राद्रवन्यत्र",
+          "भगवानास्ते",
+          "वाल्मीकिरुग्रधीः"
+        ]
+      }
+    },
+    "1.1.2::c7b5e0a5f39e2a4fa771475f0f94a7aa8199bdcb0d301ce016532cf0ec38b451::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 1,
+      "shloka": 2,
+      "coordinate": "1.1.2",
+      "originalSanskrit": "कोन्वस्मिन् साम्प्रतं लोके गुणवान् कश्च वीर्यवान् ।धर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो धृढव्रतः ॥१-१-२॥",
+      "sourceHash": "c7b5e0a5f39e2a4fa771475f0f94a7aa8199bdcb0d301ce016532cf0ec38b451",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.876Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (20% coverage; 8 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 20,
+        "resolvedWords": [
+          {
+            "devanagari": "लोके",
+            "iast": "loke",
+            "grammaticalRole": "noun",
+            "englishMeaning": "in the world (locative of loka)",
+            "teluguMeaning": "లోకములో"
+          },
+          {
+            "devanagari": "वीर्यवान्",
+            "iast": "vīryavān",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "possessing valour, heroic",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "कोन्वस्मिन्",
+          "साम्प्रतं",
+          "गुणवान्",
+          "कश्च",
+          "धर्मज्ञश्च",
+          "कृतज्ञश्च",
+          "सत्यवाक्यो",
+          "धृढव्रतः"
+        ]
+      }
+    },
+    "1.1.3::8b4d4330d9db9044031106e87e0b603324495f15463bf0f9f5030995ffca8e3a::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 1,
+      "shloka": 3,
+      "coordinate": "1.1.3",
+      "originalSanskrit": "चारित्रेण च को युक्तः सर्वभूतेषु को हितः ।विद्वान् कः कः समर्थश्च कश्च एक प्रियदर्शनः ॥१-१-३॥",
+      "sourceHash": "8b4d4330d9db9044031106e87e0b603324495f15463bf0f9f5030995ffca8e3a",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.881Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (7% coverage; 13 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 7,
+        "resolvedWords": [
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          }
+        ],
+        "unresolvedWords": [
+          "चारित्रेण",
+          "को",
+          "युक्तः",
+          "सर्वभूतेषु",
+          "को",
+          "हितः",
+          "विद्वान्",
+          "कः",
+          "कः",
+          "समर्थश्च",
+          "कश्च",
+          "एक",
+          "प्रियदर्शनः"
+        ]
+      }
+    },
+    "1.22.1::7a05b7dfde03e21ac4a387456ff095480662ecf2e6036d45659e313f2bfc03e0::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 22,
+      "shloka": 1,
+      "coordinate": "1.22.1",
+      "originalSanskrit": "तथा वसिष्टे ब्रुवति राजा दशरथः स्वयम् ।प्रहृष्ट वदनो रामम् आजुहाव स लक्ष्मणम् ॥१-२२-१॥",
+      "sourceHash": "7a05b7dfde03e21ac4a387456ff095480662ecf2e6036d45659e313f2bfc03e0",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.884Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (42% coverage; 7 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 42,
+        "resolvedWords": [
+          {
+            "devanagari": "तथा",
+            "iast": "tathā",
+            "grammaticalRole": "particle",
+            "englishMeaning": "so, thus, likewise",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "राजा",
+            "iast": "rājā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "the king",
+            "teluguMeaning": "రాజు"
+          },
+          {
+            "devanagari": "दशरथः",
+            "iast": "daśaratha",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Dasharatha (of ten chariots)",
+            "teluguMeaning": "దశరథుడు",
+            "analysisNote": "vibhakti nominative (-ḥ)"
+          },
+          {
+            "devanagari": "रामम्",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          },
+          {
+            "devanagari": "लक्ष्मणम्",
+            "iast": "lakṣmaṇa",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Lakshmana (of auspicious marks)",
+            "teluguMeaning": "లక్ష్మణుడు",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          }
+        ],
+        "unresolvedWords": [
+          "वसिष्टे",
+          "ब्रुवति",
+          "स्वयम्",
+          "प्रहृष्ट",
+          "वदनो",
+          "आजुहाव",
+          "स"
+        ]
+      }
+    },
+    "1.22.2::c6ec7adf5897a11c7e6ec3356bb9dc415a5eb71bc67f615dbeb9b5b1bc78a713::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 22,
+      "shloka": 2,
+      "coordinate": "1.22.2",
+      "originalSanskrit": "कृतः स्वस्त्ययनम् मात्रा पित्रा दशरथेन च ।पुरोधसा वसिष्ठेन मङ्गलैः अभिमंत्रितम् ॥१-२२-२॥",
+      "sourceHash": "c6ec7adf5897a11c7e6ec3356bb9dc415a5eb71bc67f615dbeb9b5b1bc78a713",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.886Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (10% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 10,
+        "resolvedWords": [
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          }
+        ],
+        "unresolvedWords": [
+          "कृतः",
+          "स्वस्त्ययनम्",
+          "मात्रा",
+          "पित्रा",
+          "दशरथेन",
+          "पुरोधसा",
+          "वसिष्ठेन",
+          "मङ्गलैः",
+          "अभिमंत्रितम्"
+        ]
+      }
+    },
+    "1.42.1::a6954c6ba9b48ef7264714a560001e4bb165227856295e8a5f8ea638ef407426::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 42,
+      "shloka": 1,
+      "coordinate": "1.42.1",
+      "originalSanskrit": "कालधर्मम् गते राम सगरे प्रकृती जनाः ।राजानम् रोचयामासुर् अम्शुमन्तम् सुधार्मिकम् ॥१-४२-१॥",
+      "sourceHash": "a6954c6ba9b48ef7264714a560001e4bb165227856295e8a5f8ea638ef407426",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.889Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (10% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 10,
+        "resolvedWords": [
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "कालधर्मम्",
+          "गते",
+          "सगरे",
+          "प्रकृती",
+          "जनाः",
+          "राजानम्",
+          "रोचयामासुर्",
+          "अम्शुमन्तम्",
+          "सुधार्मिकम्"
+        ]
+      }
+    },
+    "1.49.1::efbe0f606aa819c9178091736418ec4d844c23b75352f2532a539f7c6f4c7bcf::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 49,
+      "shloka": 1,
+      "coordinate": "1.49.1",
+      "originalSanskrit": "अफलः तु ततः शक्रो देवान् अग्नि पुरोगमान् ।अब्रवीत् त्रस्त नयनः सिद्ध गन्धव चारणान् ॥१-४९-१॥",
+      "sourceHash": "efbe0f606aa819c9178091736418ec4d844c23b75352f2532a539f7c6f4c7bcf",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.892Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (15% coverage; 11 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 15,
+        "resolvedWords": [
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          },
+          {
+            "devanagari": "अब्रवीत्",
+            "iast": "abravīt",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (aorist)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "अफलः",
+          "ततः",
+          "शक्रो",
+          "देवान्",
+          "अग्नि",
+          "पुरोगमान्",
+          "त्रस्त",
+          "नयनः",
+          "सिद्ध",
+          "गन्धव",
+          "चारणान्"
+        ]
+      }
+    },
+    "1.76.1::aeaaf3ae97c0b6875b8a8aefe4a7d4ccb9a2b79b820991d219cf46cab9512ef6::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 76,
+      "shloka": 1,
+      "coordinate": "1.76.1",
+      "originalSanskrit": "श्रुत्वा तत् जामदग्न्यस्य वाक्यम् दाशरथिः तदा ।गौरवात् यंत्रित कथः पितू रामम् अथ अब्रवीत् ॥१-७६-१॥",
+      "sourceHash": "aeaaf3ae97c0b6875b8a8aefe4a7d4ccb9a2b79b820991d219cf46cab9512ef6",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.894Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (15% coverage; 11 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 15,
+        "resolvedWords": [
+          {
+            "devanagari": "रामम्",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          },
+          {
+            "devanagari": "अब्रवीत्",
+            "iast": "abravīt",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (aorist)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "श्रुत्वा",
+          "तत्",
+          "जामदग्न्यस्य",
+          "वाक्यम्",
+          "दाशरथिः",
+          "तदा",
+          "गौरवात्",
+          "यंत्रित",
+          "कथः",
+          "पितू",
+          "अथ"
+        ]
+      }
+    },
+    "1.76.6::b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79::te::local-nlp-v3": {
+      "kanda": "Bala Kanda",
+      "kandaNumber": 1,
+      "sarga": 76,
+      "shloka": 6,
+      "coordinate": "1.76.6",
+      "originalSanskrit": "ब्राह्मणो असि इति पूज्यो मे विश्वामित्र कृतेन च ।तस्मात् शक्तो न ते राम मोक्तुम् प्राण हरम् शरम् ॥१-७६-६॥",
+      "sourceHash": "b2c8823ac65d10a36d3f9de71fabd655d509103cb05b660443d80738bb2aec79",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.896Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (24% coverage; 13 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 24,
+        "resolvedWords": [
+          {
+            "devanagari": "इति",
+            "iast": "iti",
+            "grammaticalRole": "particle",
+            "englishMeaning": "thus (closing quotation marker)",
+            "teluguMeaning": "అని"
+          },
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "ब्राह्मणो",
+          "असि",
+          "पूज्यो",
+          "मे",
+          "विश्वामित्र",
+          "कृतेन",
+          "तस्मात्",
+          "शक्तो",
+          "ते",
+          "मोक्तुम्",
+          "प्राण",
+          "हरम्",
+          "शरम्"
+        ]
+      }
+    },
+    "2.109.1::d63877ae83916f088d901a250b69e2306c249624ff904bfe02a8d5648fc7a15f::te::local-nlp-v3": {
+      "kanda": "Ayodhya Kanda",
+      "kandaNumber": 2,
+      "sarga": 109,
+      "shloka": 1,
+      "coordinate": "2.109.1",
+      "originalSanskrit": "जाबालेस्तु वच: श्रुत्वा राम: सत्यात्मनां वर: ।उवाच परया भक्त्या स्वबुद्ध्या चाविपन्नया ॥ २.१०९.१॥",
+      "sourceHash": "d63877ae83916f088d901a250b69e2306c249624ff904bfe02a8d5648fc7a15f",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.972Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (18% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 18,
+        "resolvedWords": [
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "उवाच",
+            "iast": "uvāca",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (perfect)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "जाबालेस्तु",
+          "वच",
+          "श्रुत्वा",
+          "सत्यात्मनां",
+          "वर",
+          "परया",
+          "भक्त्या",
+          "स्वबुद्ध्या",
+          "चाविपन्नया"
+        ]
+      }
+    },
+    "2.112.1::c6b868381f30a2fba0daf6c4dd0061fcc2a03265861975b7468b72af68b420a2::te::local-nlp-v3": {
+      "kanda": "Ayodhya Kanda",
+      "kandaNumber": 2,
+      "sarga": 112,
+      "shloka": 1,
+      "coordinate": "2.112.1",
+      "originalSanskrit": "तमप्रतिमतेजोभ्यां भ्रातृभ्यां रोमहर्षणम् ।विस्मिता: सङ्गमं प्रेक्ष्य समवेता महर्षय: ॥ २.११२.१॥",
+      "sourceHash": "c6b868381f30a2fba0daf6c4dd0061fcc2a03265861975b7468b72af68b420a2",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:43.975Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/8 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "तमप्रतिमतेजोभ्यां",
+          "भ्रातृभ्यां",
+          "रोमहर्षणम्",
+          "विस्मिता",
+          "सङ्गमं",
+          "प्रेक्ष्य",
+          "समवेता",
+          "महर्षय"
+        ]
+      }
+    },
+    "3.10.1::197f5968fd00f2bc0a890883cc65f9da33a1eaacc1ad40290a480be7cef1aab1::te::local-nlp-v3": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 10,
+      "shloka": 1,
+      "coordinate": "3.10.1",
+      "originalSanskrit": "वाक्यम् एतत् तु वैदेह्या व्याहृतम् भर्तृ भक्त्या ।श्रुत्वा धर्मे स्थितो रामः प्रत्युवाच जानकीम् ॥३-१०-१॥",
+      "sourceHash": "197f5968fd00f2bc0a890883cc65f9da33a1eaacc1ad40290a480be7cef1aab1",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.990Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (31% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 31,
+        "resolvedWords": [
+          {
+            "devanagari": "एतत्",
+            "iast": "etat",
+            "grammaticalRole": "pronoun",
+            "englishMeaning": "this (neuter)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          },
+          {
+            "devanagari": "धर्मे",
+            "iast": "dharma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "righteousness, moral duty, cosmic order",
+            "teluguMeaning": "ధర్మము",
+            "analysisNote": "vibhakti locative (-e)"
+          },
+          {
+            "devanagari": "रामः",
+            "iast": "rāmaḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (nominative)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "वाक्यम्",
+          "वैदेह्या",
+          "व्याहृतम्",
+          "भर्तृ",
+          "भक्त्या",
+          "श्रुत्वा",
+          "स्थितो",
+          "प्रत्युवाच",
+          "जानकीम्"
+        ]
+      }
+    },
+    "3.46.1::6cca508faa5769429324795348c4deeaf44b7de95e077564b0318b56b3115bc1::te::local-nlp-v3": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 46,
+      "shloka": 1,
+      "coordinate": "3.46.1",
+      "originalSanskrit": "तया परुषम् उक्तः तु कुपितो राघव अनुजः ।स विकांक्षन् भृशम् रामम् प्रतस्थे न चिरात् इव ॥३-४६-१॥",
+      "sourceHash": "6cca508faa5769429324795348c4deeaf44b7de95e077564b0318b56b3115bc1",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.993Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (33% coverage; 10 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 33,
+        "resolvedWords": [
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          },
+          {
+            "devanagari": "राघव",
+            "iast": "rāghava",
+            "grammaticalRole": "noun",
+            "englishMeaning": "descendant of Raghu (Rama)",
+            "teluguMeaning": "రఘువంశీయుడు (శ్రీరాముడు)"
+          },
+          {
+            "devanagari": "रामम्",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "इव",
+            "iast": "iva",
+            "grammaticalRole": "particle",
+            "englishMeaning": "like, as if (simile)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "तया",
+          "परुषम्",
+          "उक्तः",
+          "कुपितो",
+          "अनुजः",
+          "स",
+          "विकांक्षन्",
+          "भृशम्",
+          "प्रतस्थे",
+          "चिरात्"
+        ]
+      }
+    },
+    "3.74.2::c9fe18641b9acffd36ee9b31980841d83344c3d7b1362cfb83442922783b03d8::te::local-nlp-v3": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 74,
+      "shloka": 2,
+      "coordinate": "3.74.2",
+      "originalSanskrit": "तौ शैलेषु आचित अनेकान् क्षौद्र कल्प फल द्रुमान् ।वीक्षन्तौ जग्मतुः द्रष्टुम् सुग्रीवम् राम लक्ष्मणौ ॥३-७४-२॥",
+      "sourceHash": "c9fe18641b9acffd36ee9b31980841d83344c3d7b1362cfb83442922783b03d8",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:43.997Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (14% coverage; 12 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 14,
+        "resolvedWords": [
+          {
+            "devanagari": "सुग्रीवम्",
+            "iast": "sugrīva",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sugriva (of beautiful neck)",
+            "teluguMeaning": "సుగ్రీవుడు",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          }
+        ],
+        "unresolvedWords": [
+          "तौ",
+          "शैलेषु",
+          "आचित",
+          "अनेकान्",
+          "क्षौद्र",
+          "कल्प",
+          "फल",
+          "द्रुमान्",
+          "वीक्षन्तौ",
+          "जग्मतुः",
+          "द्रष्टुम्",
+          "लक्ष्मणौ"
+        ]
+      }
+    },
+    "3.74.5::0ba1a119d5e4ae2ff2f831c6c63ffb27ba87d746e7ab95410071ef190b58d3ed::te::local-nlp-v3": {
+      "kanda": "Aranya Kanda",
+      "kandaNumber": 3,
+      "sarga": 74,
+      "shloka": 5,
+      "coordinate": "3.74.5",
+      "originalSanskrit": "तौ तम् आश्रमम् आसाद्य द्रुमैः बहुभिः आवृतम् ।सु रम्यम् अभिवीक्षन्तौ शबरीम् अभ्युपेयतुः ॥३-७४-५॥",
+      "sourceHash": "0ba1a119d5e4ae2ff2f831c6c63ffb27ba87d746e7ab95410071ef190b58d3ed",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:43.999Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/12 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "तौ",
+          "तम्",
+          "आश्रमम्",
+          "आसाद्य",
+          "द्रुमैः",
+          "बहुभिः",
+          "आवृतम्",
+          "सु",
+          "रम्यम्",
+          "अभिवीक्षन्तौ",
+          "शबरीम्",
+          "अभ्युपेयतुः"
+        ]
+      }
+    },
+    "4.18.1::d9095e8ee9204d0dcd435768ead88813d8613a5deb8d53d4c83ddadeaa68dbfe::te::local-nlp-v3": {
+      "kanda": "Kishkindha Kanda",
+      "kandaNumber": 4,
+      "sarga": 18,
+      "shloka": 1,
+      "coordinate": "4.18.1",
+      "originalSanskrit": "इत्युक्तः प्रश्रितं वाक्यं धर्मार्थसहितं हितम् ।परुषं वालिना रामो निहतेन विचेतसा ॥४-१८-१॥",
+      "sourceHash": "d9095e8ee9204d0dcd435768ead88813d8613a5deb8d53d4c83ddadeaa68dbfe",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.025Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/10 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "इत्युक्तः",
+          "प्रश्रितं",
+          "वाक्यं",
+          "धर्मार्थसहितं",
+          "हितम्",
+          "परुषं",
+          "वालिना",
+          "रामो",
+          "निहतेन",
+          "विचेतसा"
+        ]
+      }
+    },
+    "4.30.1::0366eefd5d12074397c5ac551f798861074ed4e9b95c6c1c919f7fc41f4583ab::te::local-nlp-v3": {
+      "kanda": "Kishkindha Kanda",
+      "kandaNumber": 4,
+      "sarga": 30,
+      "shloka": 1,
+      "coordinate": "4.30.1",
+      "originalSanskrit": "गुहाम् प्रविष्टे सुग्रीवे विमुक्ते गगने घनैः ।वर्ष रात्रे स्थितो रामः काम शोक अभिपीडितः ॥४-३०-१॥",
+      "sourceHash": "0366eefd5d12074397c5ac551f798861074ed4e9b95c6c1c919f7fc41f4583ab",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.028Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (31% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 31,
+        "resolvedWords": [
+          {
+            "devanagari": "सुग्रीवे",
+            "iast": "sugrīva",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sugriva (of beautiful neck)",
+            "teluguMeaning": "సుగ్రీవుడు",
+            "analysisNote": "vibhakti locative (-e)"
+          },
+          {
+            "devanagari": "रामः",
+            "iast": "rāmaḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (nominative)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "काम",
+            "iast": "kāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "desire, love",
+            "teluguMeaning": "కోరిక, కామము"
+          },
+          {
+            "devanagari": "शोक",
+            "iast": "śoka",
+            "grammaticalRole": "noun",
+            "englishMeaning": "grief, sorrow, lamentation",
+            "teluguMeaning": "శోకము, దుఃఖము"
+          }
+        ],
+        "unresolvedWords": [
+          "गुहाम्",
+          "प्रविष्टे",
+          "विमुक्ते",
+          "गगने",
+          "घनैः",
+          "वर्ष",
+          "रात्रे",
+          "स्थितो",
+          "अभिपीडितः"
+        ]
+      }
+    },
+    "4.66.1::7966f4df73f296f0d210995d6f58eaacf30b3b67986491cae5a33d98f5bd511e::te::local-nlp-v3": {
+      "kanda": "Kishkindha Kanda",
+      "kandaNumber": 4,
+      "sarga": 66,
+      "shloka": 1,
+      "coordinate": "4.66.1",
+      "originalSanskrit": "अनेक शत साहस्रीम् विषण्णाम् हरि वाहिनीम् ।जांबवान् समुदीक्ष्य एवम् हनुमंतम् अथ अब्रवीत् ॥४-६६-१॥",
+      "sourceHash": "7966f4df73f296f0d210995d6f58eaacf30b3b67986491cae5a33d98f5bd511e",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.031Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (17% coverage; 10 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 17,
+        "resolvedWords": [
+          {
+            "devanagari": "एवम्",
+            "iast": "eva",
+            "grammaticalRole": "particle",
+            "englishMeaning": "alone, only, just, verily",
+            "teluguMeaning": "మాత్రమే",
+            "analysisNote": "vibhakti accusative/neuter (-m)"
+          },
+          {
+            "devanagari": "अब्रवीत्",
+            "iast": "abravīt",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (aorist)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "अनेक",
+          "शत",
+          "साहस्रीम्",
+          "विषण्णाम्",
+          "हरि",
+          "वाहिनीम्",
+          "जांबवान्",
+          "समुदीक्ष्य",
+          "हनुमंतम्",
+          "अथ"
+        ]
+      }
+    },
+    "4.66.10::ef720da4adaf170ffaf2feac9a51d3504a25fa431c36287a9976fd041b57443f::te::local-nlp-v3": {
+      "kanda": "Kishkindha Kanda",
+      "kandaNumber": 4,
+      "sarga": 66,
+      "shloka": 10,
+      "coordinate": "4.66.10",
+      "originalSanskrit": "दुहिता वानर इन्द्रस्य कुंजरस्य महात्मनः ।मानुषम् विग्रहम् कृत्वा रूप यौवन शालिनी ॥४-६६-१०॥",
+      "sourceHash": "ef720da4adaf170ffaf2feac9a51d3504a25fa431c36287a9976fd041b57443f",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.035Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/11 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "दुहिता",
+          "वानर",
+          "इन्द्रस्य",
+          "कुंजरस्य",
+          "महात्मनः",
+          "मानुषम्",
+          "विग्रहम्",
+          "कृत्वा",
+          "रूप",
+          "यौवन",
+          "शालिनी"
+        ]
+      }
+    },
+    "4.66.16::fd20d75208705ffc4b098f3b8de39933d4536f687ad081f865e444260445799d::te::local-nlp-v3": {
+      "kanda": "Kishkindha Kanda",
+      "kandaNumber": 4,
+      "sarga": 66,
+      "shloka": 16,
+      "coordinate": "4.66.16",
+      "originalSanskrit": "सा तु तत्र एव संभ्रांता सुवृत्ता वाक्यम् अब्रवीत् ।एक पत्नी व्रतम् इदम् को नाशयितुम् इच्छति ॥४-६६-१६॥",
+      "sourceHash": "fd20d75208705ffc4b098f3b8de39933d4536f687ad081f865e444260445799d",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.038Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (20% coverage; 12 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 20,
+        "resolvedWords": [
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          },
+          {
+            "devanagari": "एव",
+            "iast": "eva",
+            "grammaticalRole": "particle",
+            "englishMeaning": "alone, only, just, verily",
+            "teluguMeaning": "మాత్రమే"
+          },
+          {
+            "devanagari": "अब्रवीत्",
+            "iast": "abravīt",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (aorist)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "सा",
+          "तत्र",
+          "संभ्रांता",
+          "सुवृत्ता",
+          "वाक्यम्",
+          "एक",
+          "पत्नी",
+          "व्रतम्",
+          "इदम्",
+          "को",
+          "नाशयितुम्",
+          "इच्छति"
+        ]
+      }
+    },
+    "5.13.1::c40125475a2d29ff13292a43089cf213e499148578327ced8bb802da6ee8dfa6::te::local-nlp-v3": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 1,
+      "coordinate": "5.13.1",
+      "originalSanskrit": "विमानात् तु सुसम्क्रम्य प्राकारम् हरि यूथपः ।हनूमान् वेगवान् आसीद् यथा विद्युद् घन अन्तरे ॥५-१३-१॥",
+      "sourceHash": "c40125475a2d29ff13292a43089cf213e499148578327ced8bb802da6ee8dfa6",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.065Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (8% coverage; 12 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 8,
+        "resolvedWords": [
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          }
+        ],
+        "unresolvedWords": [
+          "विमानात्",
+          "सुसम्क्रम्य",
+          "प्राकारम्",
+          "हरि",
+          "यूथपः",
+          "हनूमान्",
+          "वेगवान्",
+          "आसीद्",
+          "यथा",
+          "विद्युद्",
+          "घन",
+          "अन्तरे"
+        ]
+      }
+    },
+    "5.13.24::5dd403b12f8d373b964add62d0f16cb7efa790862caf0bdfad29a1c89986e907::te::local-nlp-v3": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 24,
+      "coordinate": "5.13.24",
+      "originalSanskrit": "न दृष्टा इति मया सीता ततः त्यक्ष्यन्ति जीवितम् ।परुषम् दारुणम् क्रूरम् तीक्ष्णम् इन्द्रिय तापनम् ॥५-१३-२४॥",
+      "sourceHash": "5dd403b12f8d373b964add62d0f16cb7efa790862caf0bdfad29a1c89986e907",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.071Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (21% coverage; 11 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 21,
+        "resolvedWords": [
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "इति",
+            "iast": "iti",
+            "grammaticalRole": "particle",
+            "englishMeaning": "thus (closing quotation marker)",
+            "teluguMeaning": "అని"
+          },
+          {
+            "devanagari": "सीता",
+            "iast": "sītā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (the furrow; name of Rama's consort)",
+            "teluguMeaning": "సీతాదేవి"
+          }
+        ],
+        "unresolvedWords": [
+          "दृष्टा",
+          "मया",
+          "ततः",
+          "त्यक्ष्यन्ति",
+          "जीवितम्",
+          "परुषम्",
+          "दारुणम्",
+          "क्रूरम्",
+          "तीक्ष्णम्",
+          "इन्द्रिय",
+          "तापनम्"
+        ]
+      }
+    },
+    "5.13.52::9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00::te::local-nlp-v3": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 13,
+      "shloka": 52,
+      "coordinate": "5.13.52",
+      "originalSanskrit": "ध्यान शोका परीत आत्मा चिन्तयाम् आस वानरः ।यावत् सीताम् न पश्यामि राम पत्नीम् यशस्विनीम् ॥५-१३-५२॥",
+      "sourceHash": "9862a1e0eed8d4d386fd5d59c00263bbae1028fce54033efd8be93fe25fe8f00",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.074Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (71% coverage; 4 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 71,
+        "resolvedWords": [
+          {
+            "devanagari": "आत्मा",
+            "iast": "ātmā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "the self, soul",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "चिन्तयाम्",
+            "iast": "cintayām",
+            "grammaticalRole": "verb",
+            "englishMeaning": "reflected, pondered (periphrastic)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "आस",
+            "iast": "āsa",
+            "grammaticalRole": "verb",
+            "englishMeaning": "was (aorist of as)",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "वानरः",
+            "iast": "vānaraḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "monkey, Vanara being",
+            "teluguMeaning": "వానరుడు"
+          },
+          {
+            "devanagari": "यावत्",
+            "iast": "yāvat",
+            "grammaticalRole": "particle",
+            "englishMeaning": "as long as, until, while",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "सीताम्",
+            "iast": "sītām",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (accusative)",
+            "teluguMeaning": "సీతను"
+          },
+          {
+            "devanagari": "न",
+            "iast": "na",
+            "grammaticalRole": "particle",
+            "englishMeaning": "not, no (negation)",
+            "teluguMeaning": "కాదు, లేదు"
+          },
+          {
+            "devanagari": "पश्यामि",
+            "iast": "paśyāmi",
+            "grammaticalRole": "verb",
+            "englishMeaning": "I see",
+            "teluguMeaning": null
+          },
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "यशस्विनीम्",
+            "iast": "yaśasvinīm",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "glorious, renowned (accusative feminine)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "ध्यान",
+          "शोका",
+          "परीत",
+          "पत्नीम्"
+        ]
+      }
+    },
+    "5.55.2::6b4c5015b038f0875fa2c636a1751b34d5c617b00f4f18162eab48dbdc6fe00e::te::local-nlp-v3": {
+      "kanda": "Sundara Kanda",
+      "kandaNumber": 5,
+      "sarga": 55,
+      "shloka": 2,
+      "coordinate": "5.55.2",
+      "originalSanskrit": "सन्दीप्यमानां विध्वस्तां त्रस्तरक्षोगणां पुरीम् ।अवेक्ष्य हनुमान् लङ्कां चिन्तयामास वानरः ।। 5.55.2 ।।।।",
+      "sourceHash": "6b4c5015b038f0875fa2c636a1751b34d5c617b00f4f18162eab48dbdc6fe00e",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.077Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (33% coverage; 6 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 33,
+        "resolvedWords": [
+          {
+            "devanagari": "हनुमान्",
+            "iast": "hanumān",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Hanuman (he whose jaw was struck)",
+            "teluguMeaning": "హనుమంతుడు"
+          },
+          {
+            "devanagari": "लङ्कां",
+            "iast": "laṅkā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Lanka (the island kingdom)",
+            "teluguMeaning": null,
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          },
+          {
+            "devanagari": "वानरः",
+            "iast": "vānaraḥ",
+            "grammaticalRole": "noun",
+            "englishMeaning": "monkey, Vanara being",
+            "teluguMeaning": "వానరుడు"
+          }
+        ],
+        "unresolvedWords": [
+          "सन्दीप्यमानां",
+          "विध्वस्तां",
+          "त्रस्तरक्षोगणां",
+          "पुरीम्",
+          "अवेक्ष्य",
+          "चिन्तयामास"
+        ]
+      }
+    },
+    "6.18.1::00f876fdcb9130aa8f9050ecb8d7d4404dfd56a0d89f6fd8cde5a0eaca961915::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 18,
+      "shloka": 1,
+      "coordinate": "6.18.1",
+      "originalSanskrit": "राघवेन अभये दत्ते सम्नतो रावण अनुजः ।विभीषणो महाप्राज्ञो भूमिम् समवलोकयत् ॥६-१९-१॥।।",
+      "sourceHash": "00f876fdcb9130aa8f9050ecb8d7d4404dfd56a0d89f6fd8cde5a0eaca961915",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.127Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (10% coverage; 9 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 10,
+        "resolvedWords": [
+          {
+            "devanagari": "रावण",
+            "iast": "rāvaṇa",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Ravana (the roarer)",
+            "teluguMeaning": "రావణుడు"
+          }
+        ],
+        "unresolvedWords": [
+          "राघवेन",
+          "अभये",
+          "दत्ते",
+          "सम्नतो",
+          "अनुजः",
+          "विभीषणो",
+          "महाप्राज्ञो",
+          "भूमिम्",
+          "समवलोकयत्"
+        ]
+      }
+    },
+    "6.22.1::17ae7b436d0997f064adee291c2cce773b7d5f430540db13104b2457986f50e4::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 22,
+      "shloka": 1,
+      "coordinate": "6.22.1",
+      "originalSanskrit": "अथोवाच रघुश्रेष्ठः सागरम् दारुणम् वचः ।अद्य त्वाम् शोषयिष्यामि सपातालम् महार्णव ॥६-२२-१॥।।",
+      "sourceHash": "17ae7b436d0997f064adee291c2cce773b7d5f430540db13104b2457986f50e4",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.131Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/10 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "अथोवाच",
+          "रघुश्रेष्ठः",
+          "सागरम्",
+          "दारुणम्",
+          "वचः",
+          "अद्य",
+          "त्वाम्",
+          "शोषयिष्यामि",
+          "सपातालम्",
+          "महार्णव"
+        ]
+      }
+    },
+    "6.74.32::b2b9b0f8d3cf48a99b4d681902ebe25b196b806b0fcf07049e58f6e2eb58103c::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 74,
+      "shloka": 32,
+      "coordinate": "6.74.32",
+      "originalSanskrit": "तस्य वानरशार्दूल चतस्रो मूर्ध्निसम्भवाः।द्रक्ष्यस्योषधयो दीप्ता दीपयन्त्यो दिशो दश ।। ६.७४.३२ ।।",
+      "sourceHash": "b2b9b0f8d3cf48a99b4d681902ebe25b196b806b0fcf07049e58f6e2eb58103c",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.137Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/9 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "तस्य",
+          "वानरशार्दूल",
+          "चतस्रो",
+          "मूर्ध्निसम्भवाः",
+          "द्रक्ष्यस्योषधयो",
+          "दीप्ता",
+          "दीपयन्त्यो",
+          "दिशो",
+          "दश"
+        ]
+      }
+    },
+    "6.107.4::c118b7d6b8a8b0d02937b05f2326affbe9322b2028fa1b4ad5a3ad0ab4435563::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 107,
+      "shloka": 4,
+      "coordinate": "6.107.4",
+      "originalSanskrit": "आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम् ।जयावहं जपेन्नित्यमक्षय्यं परमं शिवम् ।। ६.१०७.४ ।।",
+      "sourceHash": "c118b7d6b8a8b0d02937b05f2326affbe9322b2028fa1b4ad5a3ad0ab4435563",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.140Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/6 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 14,
+        "resolvedWords": [
+          {
+            "devanagari": "परमं",
+            "iast": "parama",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "supreme, highest, ultimate",
+            "teluguMeaning": null,
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          }
+        ],
+        "unresolvedWords": [
+          "आदित्यहृदयं",
+          "पुण्यं",
+          "सर्वशत्रुविनाशनम्",
+          "जयावहं",
+          "जपेन्नित्यमक्षय्यं",
+          "शिवम्"
+        ]
+      }
+    },
+    "6.112.1::08fff399d81284d22a2e842bd5ae0dcbd107ec3e8ba261ea4eabd5880528be89::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 112,
+      "shloka": 1,
+      "coordinate": "6.112.1",
+      "originalSanskrit": "भ्रातरं निहतं दृष्ट्वा शयानं रामनिर्जितम् ।शोकवेगपरीतात्मा विललाप विभीषणः ।। ६.११२.१ ।।",
+      "sourceHash": "08fff399d81284d22a2e842bd5ae0dcbd107ec3e8ba261ea4eabd5880528be89",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.143Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (13% coverage; 7 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 13,
+        "resolvedWords": [
+          {
+            "devanagari": "विभीषणः",
+            "iast": "vibhīṣaṇa",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Vibhishana (the terrifying)",
+            "teluguMeaning": "విభీషణుడు",
+            "analysisNote": "vibhakti nominative (-ḥ)"
+          }
+        ],
+        "unresolvedWords": [
+          "भ्रातरं",
+          "निहतं",
+          "दृष्ट्वा",
+          "शयानं",
+          "रामनिर्जितम्",
+          "शोकवेगपरीतात्मा",
+          "विललाप"
+        ]
+      }
+    },
+    "7.16.1::f4d3f77e5b83e01b58d4938db8eec6d6502e139a1abc35376075f2a0a4b7e44c::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 16,
+      "shloka": 1,
+      "coordinate": "7.16.1",
+      "originalSanskrit": "स जित्वा धनदं राम भ्रातरं राक्षसाधिपः ।महासेनप्रसूतिं तद्ययौ शरवणं महत् ।। ७.१६.१ ॥",
+      "sourceHash": "f4d3f77e5b83e01b58d4938db8eec6d6502e139a1abc35376075f2a0a4b7e44c",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.177Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (20% coverage; 8 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 20,
+        "resolvedWords": [
+          {
+            "devanagari": "राम",
+            "iast": "rāma",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Rama (the pleasing one)",
+            "teluguMeaning": "శ్రీరాముడు"
+          },
+          {
+            "devanagari": "महत्",
+            "iast": "mahat",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "great, large (neuter)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "स",
+          "जित्वा",
+          "धनदं",
+          "भ्रातरं",
+          "राक्षसाधिपः",
+          "महासेनप्रसूतिं",
+          "तद्ययौ",
+          "शरवणं"
+        ]
+      }
+    },
+    "7.16.2::32a160ed6a3420288fa221b4d7482948c96093d2744957a1086d9fccb6e03be0::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 16,
+      "shloka": 2,
+      "coordinate": "7.16.2",
+      "originalSanskrit": "अथापश्यदृशग्रीवो रौक्मं शरवणं महत् ।गभस्तिजालसंवीतं द्वितीयमिव भास्करम् ।। ७.१६.२ ॥",
+      "sourceHash": "32a160ed6a3420288fa221b4d7482948c96093d2744957a1086d9fccb6e03be0",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.181Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/6 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 14,
+        "resolvedWords": [
+          {
+            "devanagari": "महत्",
+            "iast": "mahat",
+            "grammaticalRole": "adjective",
+            "englishMeaning": "great, large (neuter)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "अथापश्यदृशग्रीवो",
+          "रौक्मं",
+          "शरवणं",
+          "गभस्तिजालसंवीतं",
+          "द्वितीयमिव",
+          "भास्करम्"
+        ]
+      }
+    },
+    "7.16.26::2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 16,
+      "shloka": 26,
+      "coordinate": "7.16.26",
+      "originalSanskrit": "चालनात्पर्वतस्यैव गणा देवस्य कम्पिताः ।चचाल पार्वती चापि तदा ऽ ऽश्लिष्टा महेश्वरम् ।। ७.१६.२६ ॥",
+      "sourceHash": "2d4bd42f86fc422dfb4e980d6fdc87de616e54b6d17853018e1d383435b0213b",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.186Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/11 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "चालनात्पर्वतस्यैव",
+          "गणा",
+          "देवस्य",
+          "कम्पिताः",
+          "चचाल",
+          "पार्वती",
+          "चापि",
+          "तदा",
+          "ऽ",
+          "ऽश्लिष्टा",
+          "महेश्वरम्"
+        ]
+      }
+    },
+    "7.49.1::5fcf91d2ba09c3a14834a28f45dbe03dff69dfe7bb258bf763ca90595d444d7c::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 49,
+      "shloka": 1,
+      "coordinate": "7.49.1",
+      "originalSanskrit": "सीतां तु रुदतीं दृष्ट्वा ते तत्र मुनिदारकाः ।प्राद्रवन्यत्र भगवानास्ते वाल्मीकिरुग्रधीः ।। ७.४९.१ ॥",
+      "sourceHash": "5fcf91d2ba09c3a14834a28f45dbe03dff69dfe7bb258bf763ca90595d444d7c",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.189Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (20% coverage; 8 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 20,
+        "resolvedWords": [
+          {
+            "devanagari": "सीतां",
+            "iast": "sītā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (the furrow; name of Rama's consort)",
+            "teluguMeaning": "సీతాదేవి",
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          },
+          {
+            "devanagari": "तु",
+            "iast": "tu",
+            "grammaticalRole": "particle",
+            "englishMeaning": "but, however (contrastive)",
+            "teluguMeaning": "కానీ, అయితే"
+          }
+        ],
+        "unresolvedWords": [
+          "रुदतीं",
+          "दृष्ट्वा",
+          "ते",
+          "तत्र",
+          "मुनिदारकाः",
+          "प्राद्रवन्यत्र",
+          "भगवानास्ते",
+          "वाल्मीकिरुग्रधीः"
+        ]
+      }
+    },
+    "7.49.10::6ab530d5d6f51222741684d38be380764af0bd65ce447fc8ca0830646765948a::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 49,
+      "shloka": 10,
+      "coordinate": "7.49.10",
+      "originalSanskrit": "तां सीतां शोकभारार्तां वाल्मीकिर्मुनिपुङ्गवः ।उवाच मधुरां वाणीं ह्लादयन्निव तेजसा ।। ७.४९.१० ॥",
+      "sourceHash": "6ab530d5d6f51222741684d38be380764af0bd65ce447fc8ca0830646765948a",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.193Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (22% coverage; 7 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 22,
+        "resolvedWords": [
+          {
+            "devanagari": "सीतां",
+            "iast": "sītā",
+            "grammaticalRole": "noun",
+            "englishMeaning": "Sita (the furrow; name of Rama's consort)",
+            "teluguMeaning": "సీతాదేవి",
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          },
+          {
+            "devanagari": "उवाच",
+            "iast": "uvāca",
+            "grammaticalRole": "verb",
+            "englishMeaning": "said, spoke (perfect)",
+            "teluguMeaning": null
+          }
+        ],
+        "unresolvedWords": [
+          "तां",
+          "शोकभारार्तां",
+          "वाल्मीकिर्मुनिपुङ्गवः",
+          "मधुरां",
+          "वाणीं",
+          "ह्लादयन्निव",
+          "तेजसा"
+        ]
+      }
+    },
+    "7.111.1::f63c4c498c8d425776f8a7292f7d884f7bd6f7cc5c7494ccdf551bdf82364ac0::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 111,
+      "shloka": 1,
+      "coordinate": "7.111.1",
+      "originalSanskrit": "एतावदेतदाख्यानं सोत्तरं ब्रह्मपूजितम् ।रामायणमिति ख्यातं मुख्यं वाल्मीकीना कृतम् ।। ७.१११.१ ॥",
+      "sourceHash": "f63c4c498c8d425776f8a7292f7d884f7bd6f7cc5c7494ccdf551bdf82364ac0",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.196Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/8 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "एतावदेतदाख्यानं",
+          "सोत्तरं",
+          "ब्रह्मपूजितम्",
+          "रामायणमिति",
+          "ख्यातं",
+          "मुख्यं",
+          "वाल्मीकीना",
+          "कृतम्"
+        ]
+      }
+    },
+    "7.111.2::2d8a4965a0c194abffd9a1b85856d9596db7ed52c89754c733e54874436dc888::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 111,
+      "shloka": 2,
+      "coordinate": "7.111.2",
+      "originalSanskrit": "ततः प्रतिष्ठितो विष्णुः स्वर्गलोके यथा पुरम् ।येन व्याप्तमिदं सर्वं त्रैलोक्यं सचराचरम् ।। ७.१११.२ ॥",
+      "sourceHash": "2d8a4965a0c194abffd9a1b85856d9596db7ed52c89754c733e54874436dc888",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.199Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (9% coverage; 10 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 9,
+        "resolvedWords": [
+          {
+            "devanagari": "सर्वं",
+            "iast": "sarva",
+            "grammaticalRole": "pronoun",
+            "englishMeaning": "all, every, whole",
+            "teluguMeaning": "అన్ని, సమస్త",
+            "analysisNote": "vibhakti anusvara (-ṃ)"
+          }
+        ],
+        "unresolvedWords": [
+          "ततः",
+          "प्रतिष्ठितो",
+          "विष्णुः",
+          "स्वर्गलोके",
+          "यथा",
+          "पुरम्",
+          "येन",
+          "व्याप्तमिदं",
+          "त्रैलोक्यं",
+          "सचराचरम्"
+        ]
+      }
+    },
+    "7.111.4::e27350e96b92e8ea277b7eb95a1b41f654e41059eb4a850fc1f4b42994a51a2f::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 111,
+      "shloka": 4,
+      "coordinate": "7.111.4",
+      "originalSanskrit": "इदमाख्यानमायुष्यं सौभाग्यं पापनाशनम् ।रामायणं वेदसमं श्राद्धेषु श्रावयेद्बुधः ।। ७.१११.४ ॥",
+      "sourceHash": "e27350e96b92e8ea277b7eb95a1b41f654e41059eb4a850fc1f4b42994a51a2f",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-13T11:35:44.205Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/7 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "इदमाख्यानमायुष्यं",
+          "सौभाग्यं",
+          "पापनाशनम्",
+          "रामायणं",
+          "वेदसमं",
+          "श्राद्धेषु",
+          "श्रावयेद्बुधः"
+        ]
+      }
+    },
+    "7.111.11::15a000333885bb68edc30d93458b519be6b97dabf1ef7c4818ecfb6cf0e84aa9::te::local-nlp-v3": {
+      "kanda": "Uttara Kanda",
+      "kandaNumber": 7,
+      "sarga": 111,
+      "shloka": 11,
+      "coordinate": "7.111.11",
+      "originalSanskrit": "अश्वमेधसहस्रस्य वाजपेयायुतस्य च ।लभते श्रावणादेव सर्गस्यैकस्य मानवः ।। ७.१११.११ ॥",
+      "sourceHash": "15a000333885bb68edc30d93458b519be6b97dabf1ef7c4818ecfb6cf0e84aa9",
+      "targetLanguage": "te",
+      "translationText": "పూర్తి తెలుగు వాక్య అనువాదం ఇంకా అందుబాటులో లేదు. స్థానిక సంస్కృత నిఘంటువులో లభించిన పదాల అర్థాలు క్రింద 'Available Word Meanings' విభాగంలో ఇవ్వబడ్డాయి.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "partial",
+      "generatedAt": "2026-12-13T11:35:44.208Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Partial word-level gloss only (14% coverage; 6 unresolved words). Not a complete sentence translation."
+      },
+      "nlpDetails": {
+        "coveragePercent": 14,
+        "resolvedWords": [
+          {
+            "devanagari": "च",
+            "iast": "ca",
+            "grammaticalRole": "particle",
+            "englishMeaning": "and (connective)",
+            "teluguMeaning": "మరియు"
+          }
+        ],
+        "unresolvedWords": [
+          "अश्वमेधसहस्रस्य",
+          "वाजपेयायुतस्य",
+          "लभते",
+          "श्रावणादेव",
+          "सर्गस्यैकस्य",
+          "मानवः"
+        ]
+      }
+    },
+    "6.22.21::14ff6237eec977e35a69109f4cfdc425f74c14229390fa3d62458b8a77780f4e::en::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 22,
+      "shloka": 21,
+      "coordinate": "6.22.21",
+      "originalSanskrit": "धातुभिर्मण्डितः शैलो विविधैर्हमवानिव ।एकावलीमध्यगतम् तरलम् पाण्डरप्रभम् ॥६-२२-२१॥।।",
+      "sourceHash": "14ff6237eec977e35a69109f4cfdc425f74c14229390fa3d62458b8a77780f4e",
+      "targetLanguage": "en",
+      "translationText": "Local Sanskrit lexicon coverage is insufficient to translate this shloka.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-15T09:47:20.437Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/6 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "धातुभिर्मण्डितः",
+          "शैलो",
+          "विविधैर्हमवानिव",
+          "एकावलीमध्यगतम्",
+          "तरलम्",
+          "पाण्डरप्रभम्"
+        ]
+      }
+    },
+    "6.22.21::14ff6237eec977e35a69109f4cfdc425f74c14229390fa3d62458b8a77780f4e::te::local-nlp-v3": {
+      "kanda": "Yuddha Kanda",
+      "kandaNumber": 6,
+      "sarga": 22,
+      "shloka": 21,
+      "coordinate": "6.22.21",
+      "originalSanskrit": "धातुभिर्मण्डितः शैलो विविधैर्हमवानिव ।एकावलीमध्यगतम् तरलम् पाण्डरप्रभम् ॥६-२२-२१॥।।",
+      "sourceHash": "14ff6237eec977e35a69109f4cfdc425f74c14229390fa3d62458b8a77780f4e",
+      "targetLanguage": "te",
+      "translationText": "స్థానిక సంస్కృత నిఘంటువులో ఈ శ్లోక పదాలకు అనువాదం అందుబాటులో లేదు.",
+      "provider": "local_sanskrit_nlp",
+      "providerVersion": "local-nlp-v3",
+      "status": "unavailable",
+      "generatedAt": "2026-12-15T09:47:44.368Z",
+      "reviewInfo": {
+        "requiresHumanReview": true,
+        "note": "Local NLP resolved 0/6 Sanskrit tokens."
+      },
+      "nlpDetails": {
+        "coveragePercent": 0,
+        "resolvedWords": [],
+        "unresolvedWords": [
+          "धातुभिर्मण्डितः",
+          "शैलो",
+          "विविधैर्हमवानिव",
+          "एकावलीमध्यगतम्",
+          "तरलम्",
+          "पाण्डरप्रभम्"
+        ]
+      }
+    }
+  }
+}

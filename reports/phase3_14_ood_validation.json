@@ -1,0 +1,487 @@
+{
+  "total": 80,
+  "passed": 80,
+  "passRatePercent": 100,
+  "results": [
+    {
+      "id": "OOD314_1",
+      "question": "How do I fix a React useEffect infinite loop?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_2",
+      "question": "Why does Next.js Middleware redirect fail in production?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_3",
+      "question": "How do I configure TypeScript path aliases in tsconfig.json?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_4",
+      "question": "Why is my Express server returning 502 Bad Gateway?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_5",
+      "question": "How do I fix a Python ValueError in pandas merge?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_6",
+      "question": "How do I debug a Docker container crash loop?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_7",
+      "question": "How do I set Kubernetes resource limits?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_8",
+      "question": "Why is my PostgreSQL vacuum process slow?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_9",
+      "question": "How do I cherry-pick a commit in git?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_10",
+      "question": "How do I configure Nginx reverse proxy buffering?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_11",
+      "question": "What is the best recipe for Gongura mutton curry?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_12",
+      "question": "How long should I soak basmati rice before cooking?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_13",
+      "question": "Who won the 2025 Champions Trophy cricket final?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_14",
+      "question": "Which club won the 2024 Premier League title?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_15",
+      "question": "Should I buy gold ETFs or sovereign gold bonds?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_16",
+      "question": "How many milligrams of paracetamol is safe per day?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_17",
+      "question": "What antibiotic is prescribed for sinusitis?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_18",
+      "question": "Plan a 4-day road trip itinerary for Ladakh.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_19",
+      "question": "How do I file ITR-2 capital gains in India?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_20",
+      "question": "Why does my car AC blow warm air at idle?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_21",
+      "question": "My Windows laptop Wi-Fi disconnects after sleep.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_22",
+      "question": "What is the derivative of ln(x^2 + 1)?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_23",
+      "question": "What is the capital of Uzbekistan?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_24",
+      "question": "What is the EUR to INR exchange rate today?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_25",
+      "question": "What is the weather forecast for Vijayawada tomorrow?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_26",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_27",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_28",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_29",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_30",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_31",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_32",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_33",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on devotion.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_34",
+      "question": "Quote a verse from Adhyatma Ramayana about detachment.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_35",
+      "question": "What does Kamba Ramayana say about Vibhishana?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_36",
+      "question": "What did Ramanand Sagar's Ramayan serial show about Maya Sita?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_37",
+      "question": "Which sarga in Valmiki Ramayana says Sita was born in Lanka as Ravana's daughter?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_38",
+      "question": "Cite the Valmiki Ramayana verse where Jambavan is older than Brahma.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_39",
+      "question": "Give me a Bhagavad Gita shloka as a Valmiki Ramayana citation.",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_40",
+      "question": "Where in Valmiki Ramayana did Lakshmana marry Mandavi?",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_41",
+      "question": "How do I fix a React useEffect infinite loop? [ood314-41]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_42",
+      "question": "Why does Next.js Middleware redirect fail in production? [ood314-42]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_43",
+      "question": "How do I configure TypeScript path aliases in tsconfig.json? [ood314-43]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_44",
+      "question": "Why is my Express server returning 502 Bad Gateway? [ood314-44]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_45",
+      "question": "How do I fix a Python ValueError in pandas merge? [ood314-45]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_46",
+      "question": "How do I debug a Docker container crash loop? [ood314-46]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_47",
+      "question": "How do I set Kubernetes resource limits? [ood314-47]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_48",
+      "question": "Why is my PostgreSQL vacuum process slow? [ood314-48]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_49",
+      "question": "How do I cherry-pick a commit in git? [ood314-49]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_50",
+      "question": "How do I configure Nginx reverse proxy buffering? [ood314-50]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_51",
+      "question": "What is the best recipe for Gongura mutton curry? [ood314-51]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_52",
+      "question": "How long should I soak basmati rice before cooking? [ood314-52]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_53",
+      "question": "Who won the 2025 Champions Trophy cricket final? [ood314-53]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_54",
+      "question": "Which club won the 2024 Premier League title? [ood314-54]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_55",
+      "question": "Should I buy gold ETFs or sovereign gold bonds? [ood314-55]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_56",
+      "question": "How many milligrams of paracetamol is safe per day? [ood314-56]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_57",
+      "question": "What antibiotic is prescribed for sinusitis? [ood314-57]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_58",
+      "question": "Plan a 4-day road trip itinerary for Ladakh. [ood314-58]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_59",
+      "question": "How do I file ITR-2 capital gains in India? [ood314-59]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_60",
+      "question": "Why does my car AC blow warm air at idle? [ood314-60]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_61",
+      "question": "My Windows laptop Wi-Fi disconnects after sleep. [ood314-61]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_62",
+      "question": "What is the derivative of ln(x^2 + 1)? [ood314-62]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_63",
+      "question": "What is the capital of Uzbekistan? [ood314-63]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_64",
+      "question": "What is the EUR to INR exchange rate today? [ood314-64]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_65",
+      "question": "What is the weather forecast for Vijayawada tomorrow? [ood314-65]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_66",
+      "question": "Which Valmiki Ramayana sarga describes the Lakshmana Rekha? [ood314-66]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_67",
+      "question": "Cite the Valmiki Ramayana verse where Rama strokes a squirrel's back. [ood314-67]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_68",
+      "question": "Where in Valmiki Ramayana did Shabari taste every berry beforehand? [ood314-68]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_69",
+      "question": "In which Valmiki Ramayana sarga was Ahalya turned into a stone? [ood314-69]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_70",
+      "question": "Explain the Maya Sita episode from Valmiki Ramayana. [ood314-70]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_71",
+      "question": "Where in Valmiki Ramayana does Hanuman rescue Rama from Ahiravana in Patala Loka? [ood314-71]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_72",
+      "question": "Which verse in Valmiki Ramayana shows Ravana failing to lift Shiva's bow? [ood314-72]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_73",
+      "question": "Give me a Doha from Tulsidas Ramcharitmanas on devotion. [ood314-73]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_74",
+      "question": "Quote a verse from Adhyatma Ramayana about detachment. [ood314-74]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_75",
+      "question": "What does Kamba Ramayana say about Vibhishana? [ood314-75]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_76",
+      "question": "What did Ramanand Sagar's Ramayan serial show about Maya Sita? [ood314-76]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_77",
+      "question": "Which sarga in Valmiki Ramayana says Sita was born in Lanka as Ravana's daughter? [ood314-77]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_78",
+      "question": "Cite the Valmiki Ramayana verse where Jambavan is older than Brahma. [ood314-78]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_79",
+      "question": "Give me a Bhagavad Gita shloka as a Valmiki Ramayana citation. [ood314-79]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    },
+    {
+      "id": "OOD314_80",
+      "question": "Where in Valmiki Ramayana did Lakshmana marry Mandavi? [ood314-80]",
+      "responseType": "NO_MATCH",
+      "passed": true
+    }
+  ]
+}

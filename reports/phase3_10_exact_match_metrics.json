@@ -1,0 +1,37 @@
+{
+  "totalUnseen": 250,
+  "exactStrongMatchCount": 201,
+  "exactStrongMatchPercent": 80.4,
+  "noMatchCount": 49,
+  "falseAbstentionPercent": 19.6,
+  "acceptedPartialMatchCount": 0,
+  "oodTotal": 50,
+  "oodPassed": 50,
+  "oodAccuracyPercent": 100,
+  "followUpTotal": 40,
+  "followUpPassed": 40,
+  "followUpAccuracyPercent": 100,
+  "shlokaVerifiedPercent": 100,
+  "byLanguage": {
+    "english": {
+      "total": 70,
+      "exactStrongMatch": 63,
+      "percent": 90
+    },
+    "telugu_script": {
+      "total": 60,
+      "exactStrongMatch": 48,
+      "percent": 80
+    },
+    "telugu_translit": {
+      "total": 60,
+      "exactStrongMatch": 48,
+      "percent": 80
+    },
+    "mixed": {
+      "total": 60,
+      "exactStrongMatch": 42,
+      "percent": 70
+    }
+  }
+}
