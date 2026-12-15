@@ -1,5 +1,5 @@
-import { getAllComprehensiveEvents } from "d:/ramayana-gpt/lib/incidents/comprehensive-seven-kanda-index";
-import { searchRamayana, convertComprehensiveEventToRecord } from "d:/ramayana-gpt/lib/retrieval";
+import { getAllComprehensiveEvents } from "../lib/incidents/comprehensive-seven-kanda-index";
+import { searchRamayana, convertComprehensiveEventToRecord } from "../lib/retrieval";
 
 const evt = getAllComprehensiveEvents().find(e => e.id === "EVT_SUNDARA_013");
 console.log("EVT_SUNDARA_013 sargas:", evt?.sargas);

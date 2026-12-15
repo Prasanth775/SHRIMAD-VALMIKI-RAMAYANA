@@ -157,7 +157,7 @@ async function main() {
     controlAbstentionRate: `${ctrlAbstained.length} / ${ctrlRows.length}`,
   };
 
-  fs.writeFileSync("d:/ramayana-gpt/reports/family_55_evaluation.json", JSON.stringify({ summary, results }, null, 2), "utf8");
+  fs.writeFileSync("reports/family_55_evaluation.json", JSON.stringify({ summary, results }, null, 2), "utf8");
   console.log("Family 55 Eval Summary:", JSON.stringify(summary, null, 2));
   for (const r of results) {
     console.log(`${r.id} [${r.relCategory}|${r.lang}] -> ${r.finalClassification} | sit=${r.situationType} | inc=${r.topIncidentId || "-"} (${r.shlokaRef || "-"})`);

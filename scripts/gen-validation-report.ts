@@ -1,8 +1,8 @@
 import fs from "fs";
 
-const eval220 = JSON.parse(fs.readFileSync("d:/ramayana-gpt/reports/independent_220_evaluation.json", "utf8"));
-const mlV1 = JSON.parse(fs.readFileSync("d:/ramayana-gpt/reports/ml_training_metrics.json", "utf8"));
-const mlV2 = JSON.parse(fs.readFileSync("d:/ramayana-gpt/reports/ml_training_metrics_v2.json", "utf8"));
+const eval220 = JSON.parse(fs.readFileSync("reports/independent_220_evaluation.json", "utf8"));
+const mlV1 = JSON.parse(fs.readFileSync("reports/ml_training_metrics.json", "utf8"));
+const mlV2 = JSON.parse(fs.readFileSync("reports/ml_training_metrics_v2.json", "utf8"));
 
 const s = eval220.summary;
 const lines: string[] = [];
@@ -65,5 +65,5 @@ for (const r of eval220.rows) {
   lines.push(`| ${r.id} | ${r.group} | ${r.category} | ${r.lang} | ${r.finalClassification} | ${r.internalCandidateLabel} | ${r.incidentId || "-"} | ${r.shlokaRef || "-"} | ${verdict} | ${qEsc} |`);
 }
 
-fs.writeFileSync("d:/ramayana-gpt/reports/independent_semantic_validation_report.md", lines.join("\n"), "utf8");
+fs.writeFileSync("reports/independent_semantic_validation_report.md", lines.join("\n"), "utf8");
 console.log("Wrote reports/independent_semantic_validation_report.md with", eval220.rows.length, "rows.");

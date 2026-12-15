@@ -91,7 +91,7 @@ async function main() {
     noMatchAndClarificationOnControls: `${nonDirectControls.length - falsePositivesOnNonDirect.length} / ${nonDirectControls.length}`,
   };
 
-  fs.writeFileSync("d:/ramayana-gpt/reports/strict_unseen_evaluation.json", JSON.stringify({ summary, rows }, null, 2), "utf8");
+  fs.writeFileSync("reports/strict_unseen_evaluation.json", JSON.stringify({ summary, rows }, null, 2), "utf8");
   console.log("Strict Unseen Eval Summary:", JSON.stringify(summary, null, 2));
   for (const r of rows) {
     console.log(`${r.id} [${r.group}|${r.lang}] -> ${r.finalClassification} (${r.shlokaStatus || "-"}) inc=${r.incidentId || "-"} shloka=${r.shlokaRef || "-"}`);
